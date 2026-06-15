@@ -1,0 +1,124 @@
+{
+  "title": "My Belongings",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#212121"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'My Belongings'. Use a green and orange theme with a light yellow background. Slides: Title, In the Bag (picture description), Where Are They? (prepositions), Read and Answer (The Ball), Write Sentences (fill-in), Make Words (scrambled), Vocabulary Practice, Summary, Key Terms, Closing. Keep language simple and visual.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "My Belongings",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful room with a bag, cupboard, basket, and a cat.",
+      "notes": "Welcome, class! Today we will learn about belongings and where things are kept. Look at the picture of Sagun's room."
+    },
+    {
+      "layout": "bullets",
+      "title": "In the Bag",
+      "bullets": [
+        "This is Sagun's room.",
+        "There are many things in her room.",
+        "Look at the picture and read."
+      ],
+      "visual": "Sagun's room with a bag, cage, bucket, and cowshed labeled.",
+      "notes": "Let's look at the picture of Sagun's room. Can you see the bag? The cage? The bucket? The cowshed? We will read about where things are."
+    },
+    {
+      "layout": "two_column",
+      "title": "Where Are They?",
+      "columns": [
+        [
+          "The book is in the bag.",
+          "The cat is in the cupboard.",
+          "The bananas are in the basket."
+        ],
+        [
+          "in the circle",
+          "in the cage",
+          "in the bucket",
+          "in the cowshed"
+        ]
+      ],
+      "visual": "Illustrations of a book in a bag, a cat in a cupboard, bananas in a basket.",
+      "notes": "Let's read these sentences. The book is in the bag. The cat is in the cupboard. The bananas are in the basket. Now, where are these things? Point to the circle, cage, bucket, cowshed."
+    },
+    {
+      "layout": "section",
+      "title": "Read and Answer: The Ball",
+      "notes": "Now we will read about Rita's ball. Listen carefully and then answer the questions."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Ball",
+      "bullets": [
+        "Rita has a ball.",
+        "The ball has two colours.",
+        "The ball is in the box.",
+        "The box is in the cupboard.",
+        "The cupboard is in the room."
+      ],
+      "visual": "A ball with two colors inside a box, which is inside a cupboard, which is inside a room.",
+      "notes": "Let's read together. Rita has a ball. The ball has two colours. Where is the ball? It is in the box. Where is the box? In the cupboard. Where is the cupboard? In the room."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences",
+      "bullets": [
+        "1. Rita has a ________.",
+        "2. The ball has ________ colours.",
+        "3. The ball is ________ the box.",
+        "4. The box is ________ the cupboard."
+      ],
+      "visual": "A worksheet with blanks to fill in.",
+      "notes": "Now let's write the missing words. Number 1: Rita has a ball. Number 2: The ball has two colours. Number 3: The ball is in the box. Number 4: The box is in the cupboard."
+    },
+    {
+      "layout": "bullets",
+      "title": "Make Words",
+      "bullets": [
+        "rofo → roof",
+        "bursh → brush",
+        "paly → play"
+      ],
+      "visual": "Scrambled letters next to correct words.",
+      "notes": "Let's unscramble these words. r-o-f-o spells roof. b-u-r-s-h spells brush. p-a-l-y spells play. Good job!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Vocabulary Practice",
+      "bullets": [
+        "bag, cage, bucket, cowshed",
+        "circle, cupboard, basket",
+        "ball, box, room",
+        "roof, brush, play"
+      ],
+      "visual": "Pictures of each vocabulary word.",
+      "notes": "Let's review the new words. Say them with me: bag, cage, bucket, cowshed, circle, cupboard, basket, ball, box, room, roof, brush, play."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "We learned about belongings in a room.",
+        "We practiced where things are (in, on, under).",
+        "We read about Rita's ball.",
+        "We wrote sentences and made words."
+      ],
+      "visual": "A collage of lesson images.",
+      "notes": "Today we learned many things. We saw Sagun's room and where things are. We read about Rita's ball. We wrote sentences and made words from scrambled letters."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "Keep practicing at home!",
+        "Look around your room and say where things are."
+      ],
+      "notes": "You did a wonderful job today! Remember to practice using the words we learned. Look at your own room and tell someone where your belongings are. See you next time!"
+    }
+  ]
+}

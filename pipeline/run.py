@@ -15,6 +15,8 @@ scales to many PDFs. Run from the project root:
     python pipeline/run.py class8/science --stage outline  # just detect lessons
     python pipeline/run.py class8/science --only 6         # only lesson #6
     python pipeline/run.py class8/science --force          # ignore cached outputs
+    python pipeline/run.py class1/english --ocr-only       # dump PDF text to ocr/<pdf>.md
+    python pipeline/run.py class1/english --ocr-only --force-ocr --ocr-lang nep  # Nepali OCR
 
 A "book" is any folder that directly holds a PDF (or report.md). Nest freely:
 classes/<class>/<subject>/ — outputs are generated INSIDE that subject folder.
@@ -86,22 +88,54 @@ def course_meta(class_dir: Path, sniff_text: str) -> dict:
         m = H.detect_course_meta(sniff_text.splitlines())
     m.setdefault("grade", "")
     m.setdefault("subject", "the subject")
+    m.setdefault("language", "")
     return m
+
+
+# Language plumbing: a meta.json "language" may be a name ("Nepali") or a code
+# ("nep"). We map it to Tesseract OCR code(s) and to a human name for prompts.
+_LANG_CODES = {
+    "english": "eng", "eng": "eng", "en": "eng",
+    "nepali": "nep", "nep": "nep", "ne": "nep",
+    "hindi": "hin", "hin": "hin",
+    "mathematics": "eng", "math": "eng", "maths": "eng",
+}
+_LANG_NAMES = {"eng": "English", "nep": "Nepali", "hin": "Hindi"}
+
+
+def ocr_code(language: str, default: str = "eng+nep") -> str:
+    """Map a meta.json language (name or code) to a Tesseract language code."""
+    if not language:
+        return default
+    key = language.strip().lower()
+    return _LANG_CODES.get(key, key)
+
+
+def lang_display(language: str) -> str:
+    """Human language name used in the prompts; defaults to English."""
+    if not language:
+        return "English"
+    key = language.strip().lower()
+    return _LANG_NAMES.get(_LANG_CODES.get(key, key), language.strip())
 
 
 # --------------------------------------------------------------------------- #
 # Stage 1 — outline (lesson detection)
 # --------------------------------------------------------------------------- #
 def ai_outline_pdf(doc, class_dir, work_dir, client, cfg):
-    """Scanned-book outline: OCR'd front matter -> DeepSeek -> clean units.
+    """Hybrid outline: AI reads the (OCR'd) TOC text and returns the ordered unit
+    titles; deterministic body-location + offset calibration then pins each
+    unit's real page (so garbled printed page numbers don't matter).
 
-    Also auto-writes meta.json (grade/subject) and units.json (editable, 1-based
-    start pages) so subsequent runs are deterministic and need no API call.
+    Auto-writes meta.json (grade/subject/language) and units.json (editable,
+    1-based start pages) ONLY IF ABSENT — so re-runs are deterministic and free,
+    and manual edits are never clobbered. Only the TOC pages are sent (not all
+    front matter), which keeps the call cheap.
     """
     import pdf_extract as PDF
 
     system = load_template("outline_pdf.txt")
-    payload = PDF.front_matter_text(doc, cfg.get("outline_pdf_pages", 14))
+    payload = PDF.toc_payload_text(doc, cfg.get("outline_pdf_pages", 12))
     reply = client.chat(system, payload, temperature=cfg.get("outline_temperature", 0.0),
                         max_tokens=4096, json_mode=True)
     data = H.extract_json(reply)
@@ -110,26 +144,62 @@ def ai_outline_pdf(doc, class_dir, work_dir, client, cfg):
 
     ai_units = [u for u in data.get("units", []) if isinstance(u, dict) and u.get("title")]
     if len(ai_units) < 2:
-        raise DeepSeekError("AI outline found fewer than 2 chapters in the front matter")
+        raise DeepSeekError("AI outline found fewer than 2 units in the front matter")
     units = PDF.units_from_ai(doc, ai_units)
+    if len(units) < 2:
+        raise DeepSeekError("AI outline titles could not be located in the book body")
 
-    # Persist meta.json (only if the user hasn't provided one).
+    # Persist meta.json (grade/subject/language) if the user hasn't provided one.
     meta_path = class_dir / "meta.json"
     if not meta_path.exists():
-        grade = str(data.get("grade", "")).strip()
-        subject = str(data.get("subject", "")).strip()
-        if grade or subject:
-            H.write_text(meta_path, json.dumps({"grade": grade, "subject": subject}) + "\n")
-            print(f"  wrote meta.json  (grade {grade or '?'}, {subject or '?'})")
+        m = {k: str(data.get(k, "")).strip() for k in ("grade", "subject", "language")}
+        m = {k: v for k, v in m.items() if v}
+        if m:
+            H.write_text(meta_path, json.dumps(m, ensure_ascii=False) + "\n")
+            print(f"  wrote meta.json  {m}")
 
-    # Persist an editable units.json (1-based start pages) for stable re-runs.
-    rows = [{"title": u["title"], "start_page": u["start_page"] + 1} for u in units]
-    H.write_text(class_dir / "units.json", json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
+    # Editable units.json starting point — only if absent (never overwrite manual).
+    units_path = class_dir / "units.json"
+    if not units_path.exists():
+        rows = [{"title": u["title"], "start_page": u["start_page"] + 1} for u in units]
+        H.write_text(units_path, json.dumps(rows, indent=2, ensure_ascii=False) + "\n")
+        print(f"  wrote units.json  ({len(rows)} editable unit boundaries)")
     return units
+
+
+def _print_units(units) -> None:
+    for u in units:
+        n = u["end_page"] - u["start_page"] + 1
+        print(f"    {u['index']:>2}. {u['title']}  "
+              f"(pages {u['start_page']+1}-{u['end_page']+1}, {n}p)")
+
+
+def _better_units(ai_units, rules_units, page_count):
+    """Pick the outline that more plausibly spans the whole book."""
+    import pdf_extract as PDF
+
+    cands = [u for u in (ai_units, rules_units) if u]
+    if not cands:
+        return []
+
+    def key(u):
+        first, last = u[0]["start_page"], u[-1]["end_page"]
+        coverage = (last - first + 1) / max(1, page_count)
+        return (PDF.units_cover_book(u, page_count), round(coverage, 3), len(u))
+
+    return max(cands, key=key)
 
 
 def outline_pdf(doc, class_dir, work_dir, force, dry_run, fallback_pages_per_unit=0,
                 scanned=False, client=None, cfg=None):
+    """Detect units (hybrid): manual override > cache > rules (free) > AI fall-up.
+
+    Rules run first whenever the book has usable text (0 tokens). If that parse
+    looks incomplete (units_cover_book), we fall UP to the AI outline, which
+    reads the TOC semantically and then pins pages deterministically. Scanned /
+    garbled-text books skip rules and go straight to AI. units.json always wins;
+    outline.json caches the chosen result.
+    """
     import pdf_extract as PDF
 
     out_path = work_dir / "outline.json"
@@ -138,7 +208,8 @@ def outline_pdf(doc, class_dir, work_dir, force, dry_run, fallback_pages_per_uni
     if override.exists():
         units = PDF.units_from_override(doc, json.loads(override.read_text("utf-8")))
         H.write_text(out_path, json.dumps(units, indent=2))
-        print(f"  using units.json override -> {len(units)} units")
+        print(f"  using units.json override -> {len(units)} units:")
+        _print_units(units)
         return units
 
     if out_path.exists() and not force:
@@ -146,25 +217,51 @@ def outline_pdf(doc, class_dir, work_dir, force, dry_run, fallback_pages_per_uni
         print(f"  cached outline -> {len(units)} units (use --force to redo)")
         return units
 
-    # Scanned books: the OCR'd Contents page is too noisy for rule-based parsing,
-    # so have the model read the front matter. Needs a real run (no API in dry-run).
-    if scanned and client is not None:
-        print("  scanned PDF -> AI outline from OCR'd front matter")
-        units = ai_outline_pdf(doc, class_dir, work_dir, client, cfg)
-        H.write_text(out_path, json.dumps(units, indent=2))
-        print(f"  detected {len(units)} units (AI) -> wrote units.json + meta.json:")
-    elif scanned and client is None:
-        print("  scanned PDF + --dry-run: AI outline needs a real run; "
-              "showing a rough fixed-section preview instead")
-        return PDF._fixed_chunk_units(doc, fallback_pages_per_unit or 16)
-    else:
-        units = PDF.detect_units(doc, fallback_pages_per_unit)  # deterministic, 0 tokens
-        H.write_text(out_path, json.dumps(units, indent=2))
-        print(f"  detected {len(units)} units from PDF structure (0 tokens):")
+    # 1) Rules first (deterministic, 0 tokens) when there is usable text.
+    rules_units = []
+    if not scanned:
+        try:
+            rules_units = PDF.detect_units(doc, 0)
+        except ValueError:
+            rules_units = []
+        if rules_units and PDF.units_cover_book(rules_units, doc.page_count):
+            H.write_text(out_path, json.dumps(rules_units, indent=2))
+            print(f"  detected {len(rules_units)} units from PDF structure (0 tokens):")
+            _print_units(rules_units)
+            return rules_units
+        print(f"  rule-based parse looks incomplete ({len(rules_units)} units) -> "
+              f"{'AI fall-up' if client is not None else 'AI unavailable'}")
 
-    for u in units:
-        n = u["end_page"] - u["start_page"] + 1
-        print(f"    {u['index']:>2}. {u['title']}  (pages {u['start_page']+1}-{u['end_page']+1}, {n}p)")
+    # 2) AI hybrid fall-up (semantic units + deterministic page-pin).
+    if client is not None:
+        if scanned:
+            print("  scanned/garbled PDF -> AI outline from OCR'd TOC")
+        try:
+            ai_units = ai_outline_pdf(doc, class_dir, work_dir, client, cfg)
+        except DeepSeekError as e:
+            print(f"  AI outline failed: {e}")
+            ai_units = []
+        best = _better_units(ai_units, rules_units, doc.page_count)
+        if best:
+            H.write_text(out_path, json.dumps(best, indent=2))
+            print(f"  using {'AI' if best is ai_units else 'rule-based'} outline "
+                  f"-> {len(best)} units:")
+            _print_units(best)
+            return best
+
+    # 3) No client (dry-run) or everything failed -> rules, else fixed sections.
+    if rules_units:
+        H.write_text(out_path, json.dumps(rules_units, indent=2))
+        print(f"  using rule-based outline -> {len(rules_units)} units:")
+        _print_units(rules_units)
+        return rules_units
+    if dry_run:
+        print("  dry-run: AI outline needs a real run; showing a fixed-section preview")
+        return PDF._fixed_chunk_units(doc, fallback_pages_per_unit or 16)
+    units = PDF._fixed_chunk_units(doc, fallback_pages_per_unit or 16)
+    H.write_text(out_path, json.dumps(units, indent=2))
+    print(f"  no parseable TOC -> {len(units)} fixed sections")
+    _print_units(units)
     return units
 
 
@@ -229,6 +326,7 @@ def stage_content(lessons, get_raw, cfg, client, struct_dir, meta, dry_run, forc
             system = template.format(
                 subject=meta["subject"], grade=meta["grade"],
                 title=L["title"], part=p, parts=parts,
+                language=lang_display(meta.get("language", "")),
             )
             cleaned = client.chat(system, chunk, temperature=cfg["clean_temperature"],
                                   max_tokens=cfg["clean_max_output_tokens"])
@@ -296,7 +394,8 @@ def stage_slides(lessons, get_raw, cfg, client, struct_dir, slides_dir, meta,
         else:
             core = H.read_text(content_path)
         system = slides_tpl.format(
-            subject=meta["subject"], grade=meta["grade"], title=L["title"], slide_count=limit
+            subject=meta["subject"], grade=meta["grade"], title=L["title"], slide_count=limit,
+            language=lang_display(meta.get("language", "")),
         )
         reply = client.chat(system, core, temperature=cfg["slides_temperature"],
                             max_tokens=cfg["slides_max_output_tokens"], json_mode=True)
@@ -360,6 +459,51 @@ def book_label(root: Path, book_dir: Path) -> str:
         return book_dir.name
 
 
+def export_ocr_markdown(book_dir: Path, root: Path, args, cfg: dict) -> None:
+    """Dump every PDF page's text to a single markdown file under <book>/ocr/.
+
+    A standalone export (no API, no outline/content/slides) so you can read or
+    hand-correct the raw text. Uses the PDF's own text layer when it has one;
+    otherwise (or with --force-ocr) it OCRs, optionally in another language via
+    --ocr-lang (e.g. 'nep' for Nepali). OCR'd pages are cached per-language in
+    _work/ocr/<lang>/ so re-runs are fast.
+    """
+    import pdf_extract as PDF
+
+    kind, src = find_source(book_dir)
+    label = book_label(root, book_dir)
+    print("=" * 70)
+    if kind != "pdf":
+        print(f"Book: {label}  |  no PDF found -> nothing to OCR (skipped)")
+        return
+
+    doc = PDF.open_pdf(src)
+    lang = args.ocr_lang or cfg.get("ocr_language", "eng")
+    work_dir = book_dir / "_work"
+
+    use_ocr = args.force_ocr or PDF.needs_ocr(doc)
+    if use_ocr:
+        PDF.enable_ocr(doc, work_dir, lang, cfg.get("ocr_dpi", 300), force=args.force_ocr)
+        how = f"OCR (lang: {lang}{', forced' if args.force_ocr else ''})"
+    else:
+        how = f"PDF text layer (add --force-ocr to OCR in '{lang}')"
+    print(f"Book: {label}  |  Source: {src.name} ({doc.page_count} pages)  |  {how}")
+
+    sections = []
+    for p in range(doc.page_count):
+        text = PDF.page_text(doc, p).strip()
+        sections.append(f"## Page {p + 1}\n\n{text}\n")
+    md = f"# {src.stem} — OCR export\n\n" + "\n".join(sections)
+
+    out_path = book_dir / "ocr" / f"{src.stem}.md"
+    H.write_text(out_path, md)
+    try:
+        shown = out_path.relative_to(root)
+    except ValueError:
+        shown = out_path
+    print(f"  wrote {shown}  ({doc.page_count} pages, {len(md):,} chars)")
+
+
 def process_book(book_dir: Path, root: Path, args, cfg: dict, client) -> None:
     """Run the requested stages for a single self-contained book folder."""
     kind, src = find_source(book_dir)
@@ -372,17 +516,33 @@ def process_book(book_dir: Path, root: Path, args, cfg: dict, client) -> None:
     if kind == "pdf":
         import pdf_extract as PDF
         doc = PDF.open_pdf(src)
-        scanned = PDF.needs_ocr(doc)
+
+        # Resolve the OCR language before touching a scanned page (its text sniff
+        # is empty): prefer --ocr-lang, then meta.json language, then config.
+        pre_meta = {}
+        mp = book_dir / "meta.json"
+        if mp.exists():
+            pre_meta = json.loads(mp.read_text(encoding="utf-8"))
+        ocr_lang = args.ocr_lang or ocr_code(pre_meta.get("language", ""),
+                                             cfg.get("ocr_language", "eng+nep"))
+
+        no_text = PDF.needs_ocr(doc)
+        garbled = (not no_text) and PDF.text_layer_garbled(doc)
+        scanned = no_text or garbled
         if scanned:
-            PDF.enable_ocr(doc, work_dir, cfg.get("ocr_language", "eng"), cfg.get("ocr_dpi", 300))
-            print("Scanned/image-only PDF detected -> OCR enabled "
-                  "(first run is slow; text cached in _work/ocr/).")
+            PDF.enable_ocr(doc, work_dir, ocr_lang, cfg.get("ocr_dpi", 300), force=garbled)
+            why = ("no text layer" if no_text
+                   else "unusable text layer (legacy font encoding); forcing OCR")
+            print(f"Scanned PDF: {why} -> OCR enabled (lang {ocr_lang}; "
+                  "first run is slow, text cached in _work/ocr/).")
+
         print(f"Source: {src.name}  ({doc.page_count} pages)  |  Model: {cfg['model']}  |  dry-run: {args.dry_run}")
         print("\nStage 1: outline")
         lessons = outline_pdf(doc, book_dir, work_dir, args.force, args.dry_run,
                               cfg.get("fallback_pages_per_unit", 0), scanned, client, cfg)
         meta = course_meta(book_dir, PDF.page_text(doc, 0) + "\n" + PDF.page_text(doc, 1))
-        print(f"Book: {label}  |  Grade {meta['grade'] or '?'}  |  {meta['subject']}")
+        print(f"Book: {label}  |  Grade {meta['grade'] or '?'}  |  {meta['subject']}  "
+              f"|  {lang_display(meta.get('language', ''))}")
         get_raw = lambda L: PDF.unit_pages_text(doc, L)
     else:
         lines = H.read_lines(src)
@@ -426,6 +586,15 @@ def main() -> int:
     ap.add_argument("--only", type=int, default=0, help="process only this lesson number")
     ap.add_argument("--force", action="store_true", help="ignore cached outputs and regenerate")
     ap.add_argument("--dry-run", action="store_true", help="plan only; make no API calls")
+    ap.add_argument("--ocr-only", action="store_true",
+                    help="just extract each PDF page's text to <subject>/ocr/<pdf>.md and "
+                         "stop (no outline/content/slides, no API calls)")
+    ap.add_argument("--force-ocr", action="store_true",
+                    help="OCR every page even if the PDF already has a text layer "
+                         "(use with --ocr-lang to re-OCR a digital PDF in another language)")
+    ap.add_argument("--ocr-lang", default=None,
+                    help="Tesseract OCR language(s), e.g. 'nep' for Nepali or 'eng+nep' for "
+                         "a mixed book. Default: config ocr_language ('eng').")
     ap.add_argument("--config", default=str(PIPELINE_DIR / "config.json"))
     args = ap.parse_args()
 
@@ -451,17 +620,34 @@ def main() -> int:
         ap.error("provide a book/class name (e.g. class8 or class8/science) or --all")
         return 2
 
+    if args.ocr_only:
+        print(f"OCR export for {len(books)} book(s): "
+              f"{', '.join(book_label(root, b) for b in books)}")
+        for b in books:
+            export_ocr_markdown(b, root, args, cfg)
+        print("=" * 70)
+        print("OCR export complete. No API calls were made.")
+        return 0
+
     client = None if args.dry_run else make_client(cfg)
 
     print(f"Processing {len(books)} book(s): {', '.join(book_label(root, b) for b in books)}")
+    failures = []
     for b in books:
-        process_book(b, root, args, cfg, client)
+        try:
+            process_book(b, root, args, cfg, client)
+        except (Exception, SystemExit) as e:   # KeyboardInterrupt still propagates
+            failures.append(book_label(root, b))
+            print(f"!! {book_label(root, b)} FAILED: {e}")
 
     print("=" * 70)
     if client is not None:
         print(f"Done. Usage: {client.usage_summary()}")
     else:
         print("Dry run complete. No API calls were made.")
+    if failures:
+        print(f"FAILED ({len(failures)}/{len(books)}): {', '.join(failures)}")
+        return 1
     return 0
 
 

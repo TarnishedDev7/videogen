@@ -18,8 +18,8 @@
 
   "slides_source": "content",
 
-  "ocr_language": "eng",
+  "ocr_language": "eng+nep",
   "ocr_dpi": 300,
   "fallback_pages_per_unit": 16,
-  "outline_pdf_pages": 14
+  "outline_pdf_pages": 12
 }

@@ -1,0 +1,119 @@
+{
+  "title": "Birds in the Tree",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'Birds in the Tree'. The theme is nature-inspired with green primary, orange accent, and light yellow background. Slides: Title, Look at the Picture, Meet the Birds, The Sparrow, Sparrow's Diet, Sparrow's Actions, Sparrow's Nest, Write About the Picture, Check Your Understanding, Closing. Use simple language and colorful visuals of birds and a tree.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Birds in the Tree",
+      "subtitle": "English — Grade 1",
+      "visual": "A big tree with colorful birds perched on branches",
+      "notes": "Welcome, class! Today we will learn about birds that live in a tree. Let's look at the picture and read together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Look at the Picture",
+      "bullets": [
+        "This is a big tree.",
+        "Many birds live in it.",
+        "Colour and write their names."
+      ],
+      "visual": "Illustration of a big tree with a sparrow, peacock, dove, and crow",
+      "notes": "Point to the picture. Ask students to identify the birds they see. Then we will colour and write their names."
+    },
+    {
+      "layout": "two_column",
+      "title": "Meet the Birds",
+      "columns": [
+        [
+          "a sparrow",
+          "a peacock",
+          "a dove"
+        ],
+        [
+          "a crow"
+        ]
+      ],
+      "visual": "Four labeled bird images: sparrow, peacock, dove, crow",
+      "notes": "Let's name the birds: sparrow, peacock, dove, and crow. Repeat after me."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Sparrow",
+      "bullets": [
+        "Sparrow is a small bird.",
+        "It has a short tail.",
+        "It is brown in colour."
+      ],
+      "visual": "A brown sparrow with a short tail",
+      "notes": "Now let's learn about the sparrow. It is small, brown, and has a short tail."
+    },
+    {
+      "layout": "bullets",
+      "title": "Sparrow's Diet",
+      "bullets": [
+        "It eats seeds and fruits."
+      ],
+      "visual": "A sparrow eating seeds and fruits",
+      "notes": "What does the sparrow eat? It eats seeds and fruits."
+    },
+    {
+      "layout": "bullets",
+      "title": "Sparrow's Actions",
+      "bullets": [
+        "It chirps and dances."
+      ],
+      "visual": "A sparrow chirping and dancing on a branch",
+      "notes": "The sparrow chirps and dances. Let's chirp like a sparrow!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Sparrow's Nest",
+      "bullets": [
+        "It makes a nest in our house."
+      ],
+      "visual": "A sparrow's nest on a ledge of a house",
+      "notes": "Where does the sparrow make its nest? It makes a nest in our house."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write About the Picture",
+      "bullets": [
+        "What is a sparrow?",
+        "What does the sparrow eat?",
+        "What does the sparrow do?",
+        "Where does the sparrow make its nest?"
+      ],
+      "visual": "The big tree picture with birds",
+      "notes": "Now write three sentences about the picture. Answer these questions in your notebook."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "Name four birds from the tree.",
+        "What colour is a sparrow?",
+        "What does a sparrow eat?",
+        "Where does a sparrow make its nest?"
+      ],
+      "visual": "Quick quiz with bird images",
+      "notes": "Let's see what you remember. Can you name the birds? What colour is the sparrow? What does it eat? Where does it make its nest?"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned about birds in a tree.",
+        "We know the sparrow is small, brown, eats seeds and fruits, chirps, dances, and makes a nest in our house."
+      ],
+      "visual": "Happy children with birds",
+      "notes": "Today we learned about birds in a tree, especially the sparrow. You did a wonderful job! Keep observing birds around you."
+    }
+  ]
+}

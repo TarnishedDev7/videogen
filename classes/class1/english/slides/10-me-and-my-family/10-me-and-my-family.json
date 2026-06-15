@@ -1,0 +1,119 @@
+{
+  "title": "Me and My Family",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6B6B",
+    "accent": "#4ECDC4",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'Me and My Family'. Theme: playful, colorful (primary #FF6B6B, accent #4ECDC4). Slides: Title, 'Head and Shoulders' song, body parts vocabulary, 'The Doll' reading comprehension, family members, my family, family activities, summary, and closing. Use simple language, images of body parts and family.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Me and My Family",
+      "subtitle": "English — Grade 1",
+      "visual": "A happy family with parents and children holding hands",
+      "notes": "Welcome to today's lesson. We will learn about body parts and family."
+    },
+    {
+      "layout": "section",
+      "title": "Let's Sing!",
+      "notes": "Let's sing the 'Head and Shoulders' song together. Point to each body part as we sing."
+    },
+    {
+      "layout": "bullets",
+      "title": "Head and Shoulders Song",
+      "bullets": [
+        "Head and shoulders, knees and toes",
+        "Knees and toes",
+        "And eyes and ears and mouth and nose",
+        "Head and shoulders, knees and toes"
+      ],
+      "visual": "Child pointing to head, shoulders, knees, toes, eyes, ears, mouth, nose",
+      "notes": "Sing the song with actions. Encourage students to touch each body part."
+    },
+    {
+      "layout": "two_column",
+      "title": "Body Parts",
+      "columns": [
+        [
+          "Head",
+          "Hand",
+          "Leg",
+          "Stomach"
+        ],
+        [
+          "Shoulders",
+          "Knees",
+          "Toes",
+          "Nose"
+        ]
+      ],
+      "visual": "Labeled diagram of a child showing body parts",
+      "notes": "These are the body parts we learned in the song. Can you point to your head? Your hands?"
+    },
+    {
+      "layout": "bullets",
+      "title": "The Doll",
+      "bullets": [
+        "This is my doll.",
+        "The doll has a head.",
+        "The doll has two hands."
+      ],
+      "visual": "A colorful doll with a head and two hands",
+      "notes": "Let's read about a doll. The doll has a head and two hands."
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer the Questions",
+      "bullets": [
+        "1. This is my ____. (a. doll, b. ball, c. book)",
+        "2. The doll has a ____. (a. nose, b. head, c. neck)",
+        "3. The doll has two ____. (a. legs, b. hands, c. feet)"
+      ],
+      "visual": "Three multiple-choice questions with images of doll, ball, book",
+      "notes": "Let's answer together. Number 1: This is my doll. Number 2: The doll has a head. Number 3: The doll has two hands."
+    },
+    {
+      "layout": "section",
+      "title": "My Family",
+      "notes": "Now we will talk about family. Who is in your family?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Family Members",
+      "bullets": [
+        "Father",
+        "Mother",
+        "Brother",
+        "Sister",
+        "Baby"
+      ],
+      "visual": "Cartoon family with father, mother, brother, sister, and baby",
+      "notes": "These are common family members. Point to each one as we say them."
+    },
+    {
+      "layout": "bullets",
+      "title": "Complete the Sentences",
+      "bullets": [
+        "1. There is a ____ on the tree.",
+        "2. There is a ____ in the nest.",
+        "3. There are ____ in the nest."
+      ],
+      "visual": "A tree with a bird and a nest with eggs",
+      "notes": "Look at the picture. Let's complete the sentences together. There is a bird on the tree. There is a nest in the tree. There are eggs in the nest."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We sang Head and Shoulders",
+        "We learned body parts",
+        "We read about a doll",
+        "We talked about family"
+      ],
+      "notes": "Today we learned about body parts and family. Sing the song at home and tell your family about the doll. Well done!"
+    }
+  ]
+}

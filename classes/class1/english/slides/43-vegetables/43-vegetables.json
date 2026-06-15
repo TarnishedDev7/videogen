@@ -1,0 +1,133 @@
+{
+  "title": "Vegetables",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson on Vegetables. Use a bright, child-friendly theme with green primary and orange accent. The deck covers: why vegetables are good for health, common vegetables (onion, cucumber, tomato, cauliflower, potato, pumpkin), a fill-in-the-letters activity, a pumpkin's self-description (shape, colour, type), and writing sentences about a vegetable. Slides include title, objectives, vocabulary, activities, and summary. Keep language simple and visuals engaging.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Vegetables",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful assortment of fresh vegetables (onion, cucumber, tomato, cauliflower, potato, pumpkin) on a wooden table.",
+      "notes": "Welcome, class! Today we will learn about vegetables. Vegetables are healthy and we eat them every day. Let's look at some common vegetables."
+    },
+    {
+      "layout": "bullets",
+      "title": "Why Vegetables Are Good for Us",
+      "bullets": [
+        "We eat vegetables every day.",
+        "Eating vegetables is good for our health.",
+        "They give us energy and help us grow.",
+        "Vegetables come in many colors and shapes."
+      ],
+      "visual": "A happy child eating a salad with a big smile.",
+      "notes": "Vegetables are very important for our body. They keep us healthy and strong. Can you name some vegetables you eat at home?"
+    },
+    {
+      "layout": "section",
+      "title": "Our Vegetable Friends",
+      "notes": "Let's meet some vegetables. I will show you pictures and say their names. Repeat after me."
+    },
+    {
+      "layout": "two_column",
+      "title": "Vegetables We Know",
+      "columns": [
+        [
+          "an onion",
+          "a cucumber",
+          "a tomato"
+        ],
+        [
+          "a cauliflower",
+          "a potato",
+          "a pumpkin"
+        ]
+      ],
+      "visual": "Six labeled pictures: onion, cucumber, tomato, cauliflower, potato, pumpkin.",
+      "notes": "Look at these vegetables. Point to each one as I say its name: onion, cucumber, tomato, cauliflower, potato, pumpkin. Can you say them with me?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Fill in the Missing Letters",
+      "bullets": [
+        "t _ m _ t o",
+        "o n _ o n",
+        "p _ m p k _ n",
+        "c u c _ m b _ r",
+        "p _ t _ t o",
+        "c a u l _ f l o w _ r"
+      ],
+      "visual": "A worksheet with vegetable pictures and blanks for letters.",
+      "notes": "Now let's practice writing. Look at the pictures and fill in the missing letters. For example, 't o m a t o' has missing letters. Can you complete the words?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Meet the Pumpkin",
+      "bullets": [
+        "I am a pumpkin.",
+        "I am round in shape.",
+        "I am green and yellow in colour.",
+        "I am a vegetable.",
+        "People like me a lot."
+      ],
+      "visual": "A big pumpkin with a friendly face, green and yellow colors.",
+      "notes": "Listen to the pumpkin talk. It says: 'I am a pumpkin. I am round. I am green and yellow. I am a vegetable. People like me.' Let's read together."
+    },
+    {
+      "layout": "two_column",
+      "title": "Describe a Vegetable",
+      "columns": [
+        [
+          "What is it?",
+          "What shape is it?"
+        ],
+        [
+          "What colour is it?",
+          "Is it a vegetable or a fruit?"
+        ]
+      ],
+      "visual": "A picture of a tomato (or any vegetable) with arrows pointing to its shape and color.",
+      "notes": "Look at this picture. Let's answer the questions: What is it? What shape is it? What colour is it? Is it a vegetable or a fruit? Write three sentences about it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Writing Sentences",
+      "bullets": [
+        "It is a tomato.",
+        "It is round in shape.",
+        "It is red in colour.",
+        "It is a vegetable."
+      ],
+      "visual": "A child writing in a notebook with a tomato picture nearby.",
+      "notes": "Here is an example. You can write similar sentences for any vegetable. Try writing about a cucumber or a pumpkin."
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Review",
+      "bullets": [
+        "We eat vegetables every day.",
+        "Vegetables are good for health.",
+        "Onion, cucumber, tomato, cauliflower, potato, pumpkin.",
+        "A pumpkin is round, green and yellow.",
+        "We can describe vegetables by shape and colour."
+      ],
+      "visual": "A collage of all six vegetables with labels.",
+      "notes": "Great job today! Let's remember what we learned: vegetables are healthy, we know their names, and we can describe them. Keep eating vegetables every day!"
+    },
+    {
+      "layout": "closing",
+      "title": "Thank You, Vegetables!",
+      "bullets": [
+        "Eat vegetables every day.",
+        "They help us grow strong.",
+        "Practice naming and describing them."
+      ],
+      "notes": "Today we learned about vegetables: why they are good for us, their names, and how to describe them. Remember to eat your vegetables and stay healthy! See you next time."
+    }
+  ]
+}

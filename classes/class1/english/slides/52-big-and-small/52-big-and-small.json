@@ -1,0 +1,127 @@
+{
+  "title": "Big and Small",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide educational deck for Grade 1 English students about the concept of big and small. The theme uses green primary, orange accent, white background, and dark text. Slides include: title, talking about pictures, vocabulary (fat, big, tall, thin, small, short), reading comprehension (The Elephant and Deer), answering questions, writing missing letters, writing sentences, summary, and closing. Use simple language and engaging visuals.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Big and Small",
+      "subtitle": "English — Grade 1",
+      "visual": "A big elephant and a small deer standing side by side in a jungle",
+      "notes": "Welcome, class! Today we will learn about big and small. Look at the pictures and see how we compare sizes."
+    },
+    {
+      "layout": "section",
+      "title": "Let's Talk About the Picture",
+      "notes": "Look at the picture on the page. Can you point to something big? Can you point to something small? Let's describe what we see."
+    },
+    {
+      "layout": "bullets",
+      "title": "Words for Size",
+      "bullets": [
+        "fat",
+        "big",
+        "tall",
+        "thin",
+        "small",
+        "short"
+      ],
+      "visual": "Illustrations of a fat pig, big elephant, tall giraffe, thin snake, small mouse, short rabbit",
+      "notes": "These are words we use to describe size. Repeat after me: fat, big, tall, thin, small, short."
+    },
+    {
+      "layout": "two_column",
+      "title": "The Elephant and Deer",
+      "columns": [
+        [
+          "The elephant is big.",
+          "It has a big body."
+        ],
+        [
+          "The deer is small.",
+          "It has a small body."
+        ]
+      ],
+      "visual": "An elephant and a deer in a jungle setting",
+      "notes": "Let's read about the elephant and deer. The elephant is big. The deer is small. They both live in the jungle."
+    },
+    {
+      "layout": "bullets",
+      "title": "Where Do They Live?",
+      "bullets": [
+        "They live in the jungle.",
+        "They eat grass and leaves.",
+        "They both are wild animals."
+      ],
+      "visual": "A jungle scene with grass and leaves",
+      "notes": "The elephant and deer live in the jungle. They eat grass and leaves. They are both wild animals."
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer the Questions",
+      "bullets": [
+        "1. Who is big?",
+        "2. Who is small?",
+        "3. Where do they live?",
+        "4. What do they eat?"
+      ],
+      "visual": "Question marks with pictures of elephant and deer",
+      "notes": "Let's answer these questions together. Who is big? The elephant. Who is small? The deer. Where do they live? In the jungle. What do they eat? Grass and leaves."
+    },
+    {
+      "layout": "two_column",
+      "title": "Write Missing Letters",
+      "columns": [
+        [
+          "b _ _ k",
+          "t _ _ e"
+        ],
+        [
+          "h _ n"
+        ]
+      ],
+      "visual": "Pictures of a book, tree, and hen with missing letters",
+      "notes": "Look at the pictures and write the missing letters. For book, the missing letters are 'oo'. For tree, missing 'r'. For hen, missing 'e'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences",
+      "bullets": [
+        "1. book: I have a book.",
+        "2. tree: The tree is tall.",
+        "3. hen: The hen is small."
+      ],
+      "visual": "A book, a tree, and a hen with example sentences",
+      "notes": "Now let's write sentences using these words. For book: I have a book. For tree: The tree is tall. For hen: The hen is small."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "Big and small are sizes.",
+        "Elephant is big, deer is small.",
+        "They live in the jungle.",
+        "They eat grass and leaves.",
+        "We learned new words: fat, big, tall, thin, small, short."
+      ],
+      "visual": "A collage of all vocabulary words and the elephant and deer",
+      "notes": "Today we learned about big and small. We read about the elephant and deer. We also learned new words to describe size."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "You learned about big and small.",
+        "You can describe things using size words.",
+        "Keep practicing!"
+      ],
+      "notes": "You did a wonderful job today! Remember to look around and find things that are big and small. Practice using the words we learned. See you next time!"
+    }
+  ]
+}

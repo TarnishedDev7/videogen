@@ -1,0 +1,123 @@
+{
+  "title": "Birds and Animals",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide educational deck for Grade 1 English on the topic 'Birds and Animals'. The theme uses green primary, orange accent, white background, and dark text. Slides include: title, song about finding animals, animal names, tiger introduction, tiger details, questions about tiger, writing practice, picture description, summary, and closing. Use simple language, fun visuals, and speaker notes for teachers.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Birds and Animals",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful collage of a tiger, bear, hen, and cow in a playful scene",
+      "notes": "Welcome, class! Today we will learn about birds and animals. Let's start with a fun song."
+    },
+    {
+      "layout": "section",
+      "title": "Listen and Sing!",
+      "notes": "Let's sing the song together. I found a cow! How? I found a bear! Where? I found a hen! When? Repeat after me."
+    },
+    {
+      "layout": "bullets",
+      "title": "Animal Names",
+      "bullets": [
+        "Cow",
+        "Bear",
+        "Hen",
+        "Tiger"
+      ],
+      "visual": "Pictures of a cow, bear, hen, and tiger with labels",
+      "notes": "These are the animals from our song. Can you name them? Point to each picture and say the name."
+    },
+    {
+      "layout": "section",
+      "title": "The Tiger",
+      "notes": "Now let's learn about a special animal: the tiger. Listen carefully."
+    },
+    {
+      "layout": "bullets",
+      "title": "All About the Tiger",
+      "bullets": [
+        "This is a tiger.",
+        "The tiger eats meat.",
+        "The tiger has a strong body.",
+        "The tiger lives in the jungle.",
+        "The tiger is a wild animal."
+      ],
+      "visual": "A large picture of a tiger in the jungle",
+      "notes": "Read each sentence with me. The tiger is a wild animal. It lives in the jungle and eats meat."
+    },
+    {
+      "layout": "bullets",
+      "title": "Questions About the Tiger",
+      "bullets": [
+        "What is this? This is a tiger.",
+        "Where does the tiger live? The tiger lives in the jungle.",
+        "What does the tiger eat? The tiger eats meat.",
+        "Is the tiger a wild animal? Yes, it is."
+      ],
+      "visual": "Question marks and a tiger icon",
+      "notes": "Let's answer these questions together. I will ask, and you will answer."
+    },
+    {
+      "layout": "two_column",
+      "title": "Write Animal Names",
+      "columns": [
+        [
+          "Cow",
+          "Bear"
+        ],
+        [
+          "Hen",
+          "Tiger"
+        ]
+      ],
+      "visual": "Blank lines next to each animal picture for writing practice",
+      "notes": "Now write the names of these animals. Look at the picture and write the word."
+    },
+    {
+      "layout": "two_column",
+      "title": "Look and Write",
+      "columns": [
+        [
+          "Three words:",
+          "1. tiger",
+          "2. jungle",
+          "3. strong"
+        ],
+        [
+          "Two sentences:",
+          "1. The tiger is wild.",
+          "2. It lives in the jungle."
+        ]
+      ],
+      "visual": "A picture of a tiger in the jungle with labels",
+      "notes": "Look at the picture. Write three words you see. Then write two sentences about the picture."
+    },
+    {
+      "layout": "bullets",
+      "title": "What We Learned",
+      "bullets": [
+        "Animals: cow, bear, hen, tiger",
+        "The tiger is a wild animal.",
+        "It lives in the jungle.",
+        "It eats meat and has a strong body."
+      ],
+      "visual": "Icons of a cow, bear, hen, and tiger with a checkmark",
+      "notes": "Great job! Today we learned about animals and especially the tiger. Can you remember one fact about the tiger?"
+    },
+    {
+      "layout": "closing",
+      "title": "Goodbye!",
+      "bullets": [
+        "Keep practicing animal names.",
+        "Sing the song at home."
+      ],
+      "notes": "You did wonderful today! Practice naming animals and singing the song. See you next time!"
+    }
+  ]
+}

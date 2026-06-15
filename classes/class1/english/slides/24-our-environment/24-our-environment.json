@@ -1,0 +1,116 @@
+{
+  "title": "Our Environment",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English on 'Our Environment'. Theme: green and orange, clean and child-friendly. Slides: Title, On the Table (prepositions), The Bird is on the Branch, The Girl is on the Mat, The Frog is on the Leaf, Where is the Cat?, The Story Book, Colour the Ball on the Box, Write Three Sentences, Closing. Use simple language and visuals like objects on surfaces.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Our Environment",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful outdoor scene with a tree, a house, a cat, and children playing",
+      "notes": "Welcome, class! Today we will learn about our environment and how to describe where things are using words like 'on', 'in', and 'under'."
+    },
+    {
+      "layout": "bullets",
+      "title": "On the Table",
+      "bullets": [
+        "on the roof",
+        "on the cupboard",
+        "on the table",
+        "on the book"
+      ],
+      "visual": "A picture of a table with a book on it, a cupboard with a toy on top, and a roof with a bird",
+      "notes": "Look at the picture. We use 'on' when something is on top of something else. For example, the book is on the table."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Bird is on the Branch",
+      "bullets": [
+        "The bird is on the branch.",
+        "The girl is on the mat.",
+        "The frog is on the leaf."
+      ],
+      "visual": "A bird sitting on a tree branch",
+      "notes": "Read these sentences. The bird is on the branch. The girl is on the mat. The frog is on the leaf. All use 'on' to show position."
+    },
+    {
+      "layout": "bullets",
+      "title": "Where is the Cat?",
+      "bullets": [
+        "Where is the cat?",
+        "The cat is on the roof.",
+        "The cat is under the table.",
+        "The cat is in the box."
+      ],
+      "visual": "A cat on a roof, under a table, and in a box",
+      "notes": "Let's ask and answer. Where is the cat? It can be on the roof, under the table, or in the box. We use different words for different positions."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Story Book",
+      "bullets": [
+        "This is a book.",
+        "The book is on the chair.",
+        "There are many stories in the book.",
+        "Children like to read stories."
+      ],
+      "visual": "A storybook on a chair",
+      "notes": "Read about the story book. The book is on the chair. It has stories. Children like to read stories."
+    },
+    {
+      "layout": "two_column",
+      "title": "Colour the Ball on the Box",
+      "columns": [
+        [
+          "Colour the ball on the box."
+        ],
+        [
+          "Write three sentences."
+        ]
+      ],
+      "visual": "A drawing of a ball on top of a box, with crayons nearby",
+      "notes": "Now let's do an activity. Colour the ball that is on the box. Then write three sentences about where things are."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "1. Is this a book? a. yes  b. no",
+        "2. The book is ___ the chair. a. in  b. on  c. under",
+        "3. The book has ___ a. songs  b. stories  c. poems",
+        "4. Children like to read ___ a. stories  b. songs  c. books"
+      ],
+      "visual": "A book on a chair with question marks",
+      "notes": "Let's answer these questions together. Number 1: yes, it is a book. Number 2: on the chair. Number 3: stories. Number 4: stories."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "1. The cat is on the mat.",
+        "2. The book is on the table.",
+        "3. The bird is on the branch."
+      ],
+      "visual": "Three pictures: cat on mat, book on table, bird on branch",
+      "notes": "Here are three example sentences. Try to write your own sentences about where things are in your classroom."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned to use 'on', 'in', and 'under'.",
+        "We read about the bird, the girl, and the frog.",
+        "We answered questions about the story book.",
+        "We wrote sentences about our environment."
+      ],
+      "visual": "A happy sun and children waving",
+      "notes": "Today we learned how to describe where things are using words like on, in, and under. Keep practicing at home! Goodbye!"
+    }
+  ]
+}

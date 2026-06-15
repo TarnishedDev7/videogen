@@ -1,0 +1,101 @@
+{
+  "title": "Alphabet Aa to Ee",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English lesson on the alphabet (Aa to Ee). The theme is bright and playful with green primary, orange accent, light yellow background, and dark text. Slides: Title, Why Learn the Alphabet, Aa (apple, ant, aeroplane), Bb (ball, book, banana), Cc (cat, cap, cup), Dd (dog, doll, door), Ee (elephant, eye, ear), Review Aa-Ee (words and matching), Recap, Closing. Use simple language, colorful visuals, and speaker notes for teachers.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Alphabet Aa to Ee",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful banner with letters A, B, C, D, E and corresponding pictures (apple, ball, cat, dog, elephant)",
+      "notes": "Welcome to our alphabet lesson! Today we will learn the first five letters: A, B, C, D, and E. Let's have fun with sounds and words."
+    },
+    {
+      "layout": "bullets",
+      "title": "Why Learn the Alphabet?",
+      "bullets": [
+        "Letters help us read and write",
+        "Each letter has a sound",
+        "Words are made from letters",
+        "We can name things around us"
+      ],
+      "visual": "A child pointing to alphabet blocks",
+      "notes": "The alphabet is the foundation of reading and writing. Knowing letters helps us understand words and communicate."
+    },
+    {
+      "layout": "section",
+      "title": "Letter Aa",
+      "notes": "Let's learn the first letter: Aa. It makes the sound /a/ as in apple."
+    },
+    {
+      "layout": "two_column",
+      "title": "Aa Words",
+      "columns": [
+        [
+          "apple",
+          "ant",
+          "aeroplane"
+        ]
+      ],
+      "visual": "Pictures of an apple, an ant, and an aeroplane",
+      "notes": "Repeat after me: apple, ant, aeroplane. All start with Aa. Can you think of more Aa words?"
+    },
+    {
+      "layout": "section",
+      "title": "Letter Bb",
+      "notes": "Now let's learn Bb. It makes the sound /b/ as in ball."
+    },
+    {
+      "layout": "two_column",
+      "title": "Bb Words",
+      "columns": [
+        [
+          "ball",
+          "book",
+          "banana"
+        ]
+      ],
+      "visual": "Pictures of a ball, a book, and a banana",
+      "notes": "Say the words: ball, book, banana. Notice the /b/ sound at the beginning."
+    },
+    {
+      "layout": "section",
+      "title": "Letter Cc",
+      "notes": "Next is Cc. It makes the /k/ sound as in cat."
+    },
+    {
+      "layout": "two_column",
+      "title": "Cc Words",
+      "columns": [
+        [
+          "cat",
+          "cap",
+          "cup"
+        ]
+      ],
+      "visual": "Pictures of a cat, a cap, and a cup",
+      "notes": "Listen and repeat: cat, cap, cup. All start with Cc."
+    },
+    {
+      "layout": "section",
+      "title": "Letter Dd",
+      "notes": "Now letter Dd. It makes the /d/ sound as in dog."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned Aa, Bb, Cc, Dd, Ee",
+        "We can say words that start with these letters",
+        "Practice at home with your family"
+      ],
+      "notes": "Today we learned the first five letters of the alphabet. Keep practicing the sounds and words. Next time we will learn more letters!"
+    }
+  ]
+}

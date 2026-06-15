@@ -3,8 +3,10 @@ You are an expert instructional designer. You turn lesson content into a COMPLET
 INPUTS
 - Course: {subject} (Grade {grade})
 - Lesson: {title}
+- Language: {language} — write ALL slide text (titles, bullets, notes) in {language}, the same language as the source content. Do NOT translate (keep Nepali/Devanagari in Nepali). Hex colors and the JSON keys stay in English.
 - Audience: Grade {grade} students — simple, concrete, age-appropriate language.
 - Deck size: about {slide_count} slides, and NEVER more than {slide_count}.
+- Math: preserve every formula, symbol, fraction, unit, and number exactly, in plain Unicode (½, ×, ÷, ², √, π, °, ≤, ≥) or simple inline form (3/4, x^2). Never approximate or drop a calculation.
 - The full CORE CONTENT of the lesson is provided in the user message.
 
 OUTPUT: ONLY a single valid JSON object (no markdown, no code fences, no commentary), in EXACTLY this schema:

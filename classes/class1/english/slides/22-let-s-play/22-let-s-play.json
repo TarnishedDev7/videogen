@@ -1,0 +1,134 @@
+{
+  "title": "Let's Play",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English students on the topic 'Let's Play'. The theme should be bright and playful with green primary and orange accent colors. Slides include: title, jungle animals playing games, sports vocabulary (football, skipping, volleyball, cricket, swing, basketball), favorite game discussion, reading comprehension 'The Playground', comprehension questions, writing sentences about a playground picture, vocabulary recap, and a closing summary. Use simple language and engaging visuals.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Let's Play",
+      "subtitle": "English — Grade 1",
+      "visual": "Children playing in a colorful playground with a swing, slide, and ball",
+      "notes": "Welcome, class! Today we are going to talk about games and playing. Look at the picture. What do you see? Let's learn new words and read a story about friends playing."
+    },
+    {
+      "layout": "bullets",
+      "title": "Animals in the Jungle",
+      "bullets": [
+        "This is a jungle.",
+        "Many animals live there.",
+        "They are playing games.",
+        "Look at the picture and read."
+      ],
+      "visual": "A jungle scene with animals playing football, skipping, and swinging",
+      "notes": "Let's look at this jungle picture. There are many animals. They are playing different games. Can you name some animals? What games are they playing?"
+    },
+    {
+      "layout": "two_column",
+      "title": "Games We Play",
+      "columns": [
+        [
+          "football",
+          "skipping",
+          "volleyball"
+        ],
+        [
+          "cricket",
+          "swing",
+          "basketball"
+        ]
+      ],
+      "visual": "Illustrations of children playing each sport: football, skipping, volleyball, cricket, swing, basketball",
+      "notes": "Here are some games we can play. Repeat after me: football, skipping, volleyball, cricket, swing, basketball. Which one do you like?"
+    },
+    {
+      "layout": "bullets",
+      "title": "My Favorite Game",
+      "bullets": [
+        "Which game do you like to play?",
+        "I like to play ________.",
+        "Fill in the blank with your favorite game."
+      ],
+      "visual": "A child thinking with speech bubble showing a game",
+      "notes": "Now, think about your favorite game. I will ask you: 'Which game do you like to play?' You can answer: 'I like to play football.' Let's practice."
+    },
+    {
+      "layout": "section",
+      "title": "The Playground",
+      "notes": "Let's read a short story about friends playing in the playground. Listen carefully."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read and Answer",
+      "bullets": [
+        "Juma has two friends.",
+        "Their names are Lakpa and Sonu.",
+        "They like to play on the swing.",
+        "They like to play in the playground."
+      ],
+      "visual": "Three children playing on a swing in a playground",
+      "notes": "Read the sentences with me. Juma has two friends. Their names are Lakpa and Sonu. They like to play on the swing. They like to play in the playground."
+    },
+    {
+      "layout": "bullets",
+      "title": "Comprehension Questions",
+      "bullets": [
+        "1. Juma has ______ friends.",
+        "2. Their names are ______ and ______.",
+        "3. They like to play on the ______.",
+        "4. They like to play in the ______."
+      ],
+      "visual": "A worksheet with blanks to fill",
+      "notes": "Let's answer these questions together. Number one: Juma has two friends. Number two: Their names are Lakpa and Sonu. Number three: They like to play on the swing. Number four: They like to play in the playground."
+    },
+    {
+      "layout": "two_column",
+      "title": "Write Three Sentences",
+      "columns": [
+        [
+          "Look at the picture.",
+          "Write three sentences."
+        ],
+        [
+          "1. _________________",
+          "2. _________________",
+          "3. _________________"
+        ]
+      ],
+      "visual": "A picture of a playground with children playing on a slide, swing, and seesaw",
+      "notes": "Now look at this picture. Can you write three sentences about it? For example: 'The children are playing on the slide.' Try to write your own sentences."
+    },
+    {
+      "layout": "bullets",
+      "title": "Words We Learned",
+      "bullets": [
+        "jungle",
+        "football",
+        "skipping",
+        "volleyball",
+        "cricket",
+        "swing",
+        "basketball",
+        "playground"
+      ],
+      "visual": "Word cards with pictures for each vocabulary word",
+      "notes": "Let's review the new words. Repeat after me: jungle, football, skipping, volleyball, cricket, swing, basketball, playground. Great job!"
+    },
+    {
+      "layout": "closing",
+      "title": "Let's Play!",
+      "bullets": [
+        "We learned about games.",
+        "We read a story about friends.",
+        "We wrote sentences.",
+        "Keep playing and learning!"
+      ],
+      "notes": "Today we learned about different games, read a story about Juma and his friends, and practiced writing sentences. Remember to play and have fun while learning. See you next time!"
+    }
+  ]
+}

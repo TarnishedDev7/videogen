@@ -1,0 +1,127 @@
+{
+  "title": "Seven Days",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#F0F8FF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'Seven Days'. Theme: blue and yellow, child-friendly. Slides: title, song lyrics, days of week, school days, holiday, yesterday/today/tomorrow, ordering days, summary, closing. Use simple language and visuals like calendars and children.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Seven Days",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful calendar showing a week with smiling sun and moon",
+      "notes": "Welcome, class! Today we will learn about the seven days of the week. Let's sing a song together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Listen and Sing",
+      "bullets": [
+        "Sunday is a school day.",
+        "And Monday and Tuesday.",
+        "We come to school on Wednesday.",
+        "Thursday and Friday.",
+        "But Saturday, Saturday",
+        "Saturday is a holiday."
+      ],
+      "visual": "Children singing in a classroom with a week chart",
+      "notes": "Let's listen to the song about the days. Repeat after me. Clap on each day name."
+    },
+    {
+      "layout": "bullets",
+      "title": "Days of the Week",
+      "bullets": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "visual": "A train with each car labeled with a day of the week",
+      "notes": "There are seven days in a week. Let's name them together: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday."
+    },
+    {
+      "layout": "bullets",
+      "title": "School Days",
+      "bullets": [
+        "Sunday is a school day.",
+        "Monday is a school day.",
+        "Tuesday is a school day.",
+        "Wednesday is a school day.",
+        "Thursday is a school day.",
+        "Friday is a school day."
+      ],
+      "visual": "Children walking to school with backpacks, each day labeled",
+      "notes": "From Sunday to Friday, we go to school. That's six days of school each week."
+    },
+    {
+      "layout": "section",
+      "title": "Saturday is a Holiday!",
+      "notes": "Saturday is special because we do not go to school. It is a holiday. What do you like to do on Saturday?"
+    },
+    {
+      "layout": "two_column",
+      "title": "Yesterday, Today, Tomorrow",
+      "columns": [
+        [
+          "Yesterday was ...",
+          "Today is ...",
+          "Tomorrow is ..."
+        ]
+      ],
+      "visual": "A timeline with three boxes: yesterday, today, tomorrow",
+      "notes": "We can talk about days in the past, present, and future. Yesterday is the day before today. Tomorrow is the day after today."
+    },
+    {
+      "layout": "bullets",
+      "title": "Complete the Sentences",
+      "bullets": [
+        "Yesterday was ________.",
+        "Today is ________.",
+        "Tomorrow is ________."
+      ],
+      "visual": "A blank calendar with arrows pointing to yesterday, today, tomorrow",
+      "notes": "Let's fill in the blanks. Think about what day it is today. Then say yesterday and tomorrow."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write the Days in Order",
+      "bullets": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "visual": "A blank list with numbers 1 to 7 and spaces to write days",
+      "notes": "Now let's put the days in the correct order. Start with Sunday, then Monday, and so on."
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Review",
+      "bullets": [
+        "There are 7 days in a week.",
+        "Sunday to Friday are school days.",
+        "Saturday is a holiday.",
+        "We can say yesterday, today, tomorrow."
+      ],
+      "visual": "A week chart with a star on Saturday",
+      "notes": "Great job! Remember: seven days, six school days, and one holiday. Practice at home."
+    },
+    {
+      "layout": "closing",
+      "title": "Goodbye!",
+      "bullets": [
+        "Keep singing the days song!"
+      ],
+      "notes": "Today we learned the seven days, which are school days, and that Saturday is a holiday. Keep practicing with your family. See you tomorrow!"
+    }
+  ]
+}

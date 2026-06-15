@@ -1,0 +1,145 @@
+{
+  "title": "Letters Ff – Jj",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FFC107",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English covering letters Ff to Jj. The theme is bright and playful with green primary, yellow accent, white background, dark text. Slides: Title, Ff Introduction, Ff Words & Writing, Gg Introduction, Gg Words & Writing, Hh Introduction, Hh Words & Writing, Ii Introduction, Jj Introduction, Summary & Review. Each slide includes simple visuals like letters, pictures of objects, and matching activities.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Letters Ff – Jj",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful banner with letters F, G, H, I, J and corresponding pictures (fish, goat, horse, ice cream, jug).",
+      "notes": "Welcome, class! Today we will learn the letters F, G, H, I, and J. Let's have fun with words and pictures."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Ff",
+      "bullets": [
+        "Ff says /f/ as in 'fish'",
+        "Words: flower, flag, face, fee",
+        "Funny froggie hops and stops!",
+        "Trace and write Ff"
+      ],
+      "visual": "Large uppercase F and lowercase f, with pictures of a fish, flower, and flag.",
+      "notes": "Let's start with letter F. The sound is /f/. Look at the pictures: fish, flower, flag. Can you say them? Now let's trace Ff in the air."
+    },
+    {
+      "layout": "two_column",
+      "title": "Ff Words & Writing",
+      "columns": [
+        [
+          "Read: face, fee",
+          "Copy: f, a, c, e",
+          "Colour pictures that start with f"
+        ],
+        [
+          "Write Ff",
+          "Say the words: fish, flag, flower"
+        ]
+      ],
+      "visual": "A worksheet-style layout with dotted letters and pictures of a face, fee (money), and a fish.",
+      "notes": "Practice reading 'face' and 'fee'. Then copy the letters. Colour only the pictures that begin with f. Good job!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Gg",
+      "bullets": [
+        "Gg says /g/ as in 'goat'",
+        "Words: glass, goat, grapes, egg, bag",
+        "Tick pictures that begin with g",
+        "Trace and write Gg"
+      ],
+      "visual": "Large G and g with pictures of a goat, glass, and grapes.",
+      "notes": "Now letter G. The sound is /g/. See the goat, glass, and grapes. Can you find words that start with g? Let's write Gg."
+    },
+    {
+      "layout": "two_column",
+      "title": "Gg Words & Writing",
+      "columns": [
+        [
+          "Read: egg, bag",
+          "Copy: e, g, g; b, a, g",
+          "Colour g's in the grid"
+        ],
+        [
+          "Say: glass, goat, grapes",
+          "Write Gg"
+        ]
+      ],
+      "visual": "Dotted words 'egg' and 'bag' with pictures, and a grid of letters with many g's to colour.",
+      "notes": "Read 'egg' and 'bag'. Notice the g at the end. Copy the letters. Then find and colour all the g's in the grid. Great!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Hh",
+      "bullets": [
+        "Hh says /h/ as in 'house'",
+        "Words: house, horse, hand, he, head",
+        "Match uppercase and lowercase letters",
+        "Trace and write Hh"
+      ],
+      "visual": "Large H and h with pictures of a house, horse, and hand.",
+      "notes": "Letter H makes the /h/ sound. Look at house, horse, hand. Let's match big H with small h. Then write Hh."
+    },
+    {
+      "layout": "two_column",
+      "title": "Hh Words & Writing",
+      "columns": [
+        [
+          "Read: he, head, ghee",
+          "Copy: h, e; h, e, a, d",
+          "Colour boxes with H or h"
+        ],
+        [
+          "Say: house, horse, hand",
+          "Write Hh"
+        ]
+      ],
+      "visual": "Dotted words 'he', 'head', and a grid with letters to colour H/h.",
+      "notes": "Read 'he' and 'head'. The word 'ghee' also has h. Copy the letters. Colour the boxes that have H or h. Well done!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Ii",
+      "bullets": [
+        "Ii says /i/ as in 'ink'",
+        "Words: ice cream, ink, iron, dice, big",
+        "Colour pictures that start with I or i",
+        "Trace and write Ii"
+      ],
+      "visual": "Large I and i with pictures of ice cream, ink, and iron.",
+      "notes": "Letter I sounds like /i/ in 'ink'. See ice cream, ink, iron. Colour the pictures that start with I or i. Let's write Ii."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Jj",
+      "bullets": [
+        "Jj says /j/ as in 'jug'",
+        "Words: jug, joker, jam, Jay, Junu",
+        "Rhyme: Jay and Junu jumped the rope",
+        "Trace and write Jj"
+      ],
+      "visual": "Large J and j with pictures of a jug, joker, and jam.",
+      "notes": "Last new letter: Jj. The sound is /j/. Look at jug, joker, jam. Listen to the rhyme about Jay and Junu. Write Jj."
+    },
+    {
+      "layout": "closing",
+      "title": "Summary & Review",
+      "bullets": [
+        "Ff: fish, flower, flag",
+        "Gg: goat, glass, grapes",
+        "Hh: house, horse, hand",
+        "Ii: ice cream, ink, iron",
+        "Jj: jug, joker, jam",
+        "Write the first letter: _ish, _oat, _ouse, _ce cream, _ug"
+      ],
+      "visual": "A collage of all the pictures from previous slides with letters F, G, H, I, J.",
+      "notes": "Great job today! We learned F, G, H, I, J. Can you say the first letter for each word? Practice at home. See you next time!"
+    }
+  ]
+}

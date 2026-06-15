@@ -1,0 +1,136 @@
+{
+  "title": "Me and My Family",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English lesson 'Me and My Family'. Use a bright, child-friendly theme with green and orange accents. Slides include: title, greetings (good morning, hello, goodbye), introductions (name, family members: father, mother, brother, sister, uncle, aunt, nephew, niece, grandparents), animal sounds, and a closing summary. Each slide has simple text, large visuals, and teacher notes for interactive activities.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Me and My Family",
+      "subtitle": "English — Grade 1",
+      "visual": "A happy family standing together with a bright sun and green grass",
+      "notes": "Welcome students to the lesson. Today we will learn about greetings, family members, and animal sounds. Let's start with a song!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Greetings",
+      "bullets": [
+        "Good morning",
+        "Good afternoon",
+        "Good night",
+        "Hello! / Hi!",
+        "Bye bye / Goodbye"
+      ],
+      "visual": "A clock showing morning, afternoon, and night with corresponding greetings",
+      "notes": "Practice each greeting with the class. Have students wave and say the greetings to each other."
+    },
+    {
+      "layout": "bullets",
+      "title": "Introducing Yourself",
+      "bullets": [
+        "Hello, everyone. I am Gita.",
+        "What's your name?",
+        "My name is Nima.",
+        "My name is Rahul."
+      ],
+      "visual": "Three children with speech bubbles saying their names",
+      "notes": "Ask each student to introduce themselves using the pattern. Encourage them to say 'My name is...'"
+    },
+    {
+      "layout": "bullets",
+      "title": "My Family",
+      "bullets": [
+        "He is my father.",
+        "She is my mother.",
+        "He is my brother.",
+        "She is my sister.",
+        "I love them all."
+      ],
+      "visual": "A family tree with father, mother, brother, sister and a heart",
+      "notes": "Point to each family member and have students repeat. Ask students to name their own family members."
+    },
+    {
+      "layout": "bullets",
+      "title": "More Family",
+      "bullets": [
+        "He is my uncle.",
+        "She is my aunt.",
+        "He is my nephew.",
+        "She is my niece.",
+        "I love them all."
+      ],
+      "visual": "Illustrations of uncle, aunt, nephew, niece with labels",
+      "notes": "Explain that uncle is father's brother or mother's brother, aunt is father's sister or mother's sister. Nephew and niece are children of siblings."
+    },
+    {
+      "layout": "bullets",
+      "title": "Grandparents",
+      "bullets": [
+        "He is my grandfather.",
+        "She is my grandmother.",
+        "He is my uncle.",
+        "She is my aunt.",
+        "I love them all."
+      ],
+      "visual": "A picture of grandparents with grandchildren",
+      "notes": "Teach the words grandfather and grandmother. Ask students if they have grandparents and what they call them."
+    },
+    {
+      "layout": "bullets",
+      "title": "Animal Sounds",
+      "bullets": [
+        "Cow says moo moo",
+        "Goat says maa maa",
+        "Dog says bow wow",
+        "Cat says meow meow",
+        "All animals say hello."
+      ],
+      "visual": "A farm scene with cow, goat, dog, cat and speech bubbles with sounds",
+      "notes": "Make the sounds together with the class. Have students act out the animals."
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Sing!",
+      "bullets": [
+        "Johnny Johnny! Yes, Papa.",
+        "Eating sugar? No, Papa.",
+        "Telling a lie? No, Papa.",
+        "Open your mouth. Ha ha ha!",
+        "Two big apples under a tree.",
+        "One is for you and one is for me."
+      ],
+      "visual": "Children singing with musical notes around them",
+      "notes": "Sing the songs with actions. Encourage students to join in and clap."
+    },
+    {
+      "layout": "bullets",
+      "title": "Goodbye",
+      "bullets": [
+        "Bye bye. Goodbye.",
+        "I can clap my hands.",
+        "Hello, Maya! How are you?",
+        "Fine, thanks. What about you?"
+      ],
+      "visual": "Children waving goodbye with a smiling sun",
+      "notes": "Practice the goodbye phrases. Sing the 'Hello, Maya' song and ask students to respond."
+    },
+    {
+      "layout": "closing",
+      "title": "What We Learned",
+      "bullets": [
+        "Greetings: Good morning, hello, goodbye",
+        "Introducing ourselves: My name is...",
+        "Family: father, mother, brother, sister",
+        "More family: uncle, aunt, nephew, niece, grandparents",
+        "Animal sounds: cow, goat, dog, cat"
+      ],
+      "visual": "A collage of all the key images from the lesson",
+      "notes": "Review all the topics covered. Ask students to share one thing they learned. Encourage them to practice at home with their family."
+    }
+  ]
+}

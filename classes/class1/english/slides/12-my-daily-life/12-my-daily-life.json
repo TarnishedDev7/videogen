@@ -1,0 +1,81 @@
+{
+  "title": "My Daily Life",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English students on 'My Daily Life'. The theme uses green primary, orange accent, white background, and dark text. Slides include: title, daily activities, washing hands, eating and drinking, cleaning plates, washing face, brushing teeth, combing hair, cutting nails, and a closing recap. Use simple language and child-friendly visuals.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "My Daily Life",
+      "subtitle": "English — Grade 1",
+      "visual": "A cheerful child brushing teeth in front of a mirror",
+      "notes": "Welcome, class! Today we will learn about our daily life activities, especially taking care of ourselves."
+    },
+    {
+      "layout": "bullets",
+      "title": "Daily Activities",
+      "bullets": [
+        "Wash your hands",
+        "Eat food",
+        "Drink water",
+        "Clean plates",
+        "Wash your face",
+        "Brush your teeth",
+        "Comb your hair",
+        "Cut your nails"
+      ],
+      "visual": "A cartoon sequence of a child doing each activity",
+      "notes": "These are things we do every day. Let's learn them one by one."
+    },
+    {
+      "layout": "section",
+      "title": "Wash Your Hands",
+      "notes": "Always wash your hands before eating and after using the toilet. It keeps germs away."
+    },
+    {
+      "layout": "section",
+      "title": "Eat Food & Drink Water",
+      "notes": "Eating healthy food and drinking water gives us energy to play and learn."
+    },
+    {
+      "layout": "section",
+      "title": "Clean Plates",
+      "notes": "After eating, we should clean our plates. It is a good habit."
+    },
+    {
+      "layout": "section",
+      "title": "Wash Your Face",
+      "notes": "Washing your face in the morning and at night keeps it clean and fresh."
+    },
+    {
+      "layout": "section",
+      "title": "Brush Your Teeth",
+      "notes": "Brush your teeth twice a day to keep them strong and healthy."
+    },
+    {
+      "layout": "section",
+      "title": "Comb Your Hair",
+      "notes": "Combing your hair makes it neat and tidy."
+    },
+    {
+      "layout": "section",
+      "title": "Cut Your Nails",
+      "notes": "Keep your nails short to avoid dirt and germs."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned daily activities",
+        "Wash hands, eat, drink, clean",
+        "Wash face, brush teeth, comb hair, cut nails"
+      ],
+      "notes": "Today we learned about our daily life. Remember to do these activities every day to stay clean and healthy."
+    }
+  ]
+}

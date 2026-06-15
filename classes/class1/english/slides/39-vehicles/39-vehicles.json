@@ -1,0 +1,130 @@
+{
+  "title": "Vehicles",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#1E90FF",
+    "accent": "#FFD700",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English on the topic 'Vehicles'. The theme uses blue primary, gold accent, white background, and dark text. Slides include: title, talking about a picture (bus, van, car, aeroplane, bicycle, tempo), matching activity, comprehension questions about a bicycle, reading the bicycle passage, writing sentences, and a closing summary. Use simple language and colorful visuals of vehicles.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Vehicles",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful collage of different vehicles: bus, van, car, aeroplane, bicycle, tempo",
+      "notes": "Welcome to our lesson on vehicles. Today we will learn about different types of vehicles and read a story about a bicycle."
+    },
+    {
+      "layout": "bullets",
+      "title": "Talk About the Picture",
+      "bullets": [
+        "Look at the picture with many vehicles.",
+        "Can you name them?",
+        "Bus, van, car, aeroplane, bicycle, tempo."
+      ],
+      "visual": "A picture showing a bus, van, car, aeroplane, bicycle, and tempo",
+      "notes": "Let's look at the picture together. Point to each vehicle and say its name. Repeat after me: bus, van, car, aeroplane, bicycle, tempo."
+    },
+    {
+      "layout": "two_column",
+      "title": "Match the Vehicles",
+      "columns": [
+        [
+          "Bus",
+          "Van",
+          "Car",
+          "Aeroplane",
+          "Bicycle",
+          "Tempo"
+        ],
+        [
+          "Image of bus",
+          "Image of van",
+          "Image of car",
+          "Image of aeroplane",
+          "Image of bicycle",
+          "Image of tempo"
+        ]
+      ],
+      "visual": "Two columns: left side with vehicle names, right side with corresponding images to match",
+      "notes": "Now let's match the names to the pictures. Draw a line from each word to the correct picture."
+    },
+    {
+      "layout": "bullets",
+      "title": "Questions About the Bicycle",
+      "bullets": [
+        "Who has a bicycle?",
+        "What colour is the bicycle?",
+        "How many wheels does it have?",
+        "Can a bicycle go fast?"
+      ],
+      "visual": "A red bicycle with two wheels",
+      "notes": "Let's think about a bicycle. I will ask you some questions. Listen carefully and raise your hand to answer."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read and Answer: The Bicycle",
+      "bullets": [
+        "My papa has a bicycle.",
+        "The bicycle is red.",
+        "The bicycle has two wheels.",
+        "The bicycle can go fast."
+      ],
+      "visual": "A red bicycle with a person riding it",
+      "notes": "Let's read the passage together. Follow along with your finger. Now, can you answer the questions we saw earlier?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Answers",
+      "bullets": [
+        "Papa has a bicycle.",
+        "The bicycle is red.",
+        "It has two wheels.",
+        "Yes, it can go fast."
+      ],
+      "visual": "Checkmarks next to each answer",
+      "notes": "Here are the answers. Check if you got them right. Good job!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "Look at the picture of vehicles.",
+        "Write three sentences about it.",
+        "Example: I see a bus.",
+        "The bus is big.",
+        "The bus can carry many people."
+      ],
+      "visual": "A picture with multiple vehicles (bus, car, bicycle, etc.)",
+      "notes": "Now it's your turn to write. Look at the picture and write three sentences. You can start with 'I see...'"
+    },
+    {
+      "layout": "section",
+      "title": "Let's Review",
+      "notes": "We have learned many things about vehicles. Let's review what we know."
+    },
+    {
+      "layout": "bullets",
+      "title": "Vehicles We Learned",
+      "bullets": [
+        "Bus, van, car, aeroplane, bicycle, tempo",
+        "A bicycle has two wheels and can go fast.",
+        "Vehicles help us travel."
+      ],
+      "visual": "All six vehicles shown together",
+      "notes": "We learned the names of six vehicles: bus, van, car, aeroplane, bicycle, and tempo. We also read about a red bicycle."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Work!",
+      "bullets": [
+        "You can name many vehicles.",
+        "You can read about a bicycle.",
+        "You can write sentences."
+      ],
+      "notes": "Today we talked about vehicles, matched names to pictures, read a story, and wrote sentences. You did a wonderful job! Keep practicing at home."
+    }
+  ]
+}

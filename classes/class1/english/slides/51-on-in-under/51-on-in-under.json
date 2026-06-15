@@ -1,0 +1,140 @@
+{
+  "title": "On/In/Under",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson on prepositions 'on', 'in', 'under'. Use a bright, cheerful theme with green and orange. Slides include: title, objectives, examples with animals, practice questions, and a story about a vegetable garden. Visuals should show simple scenes like a bird on an elephant, a rat in a hole, a cat under an elephant, and a rabbit in various positions. Speaker notes guide the teacher to ask questions and encourage student participation.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "On / In / Under",
+      "subtitle": "English — Grade 1",
+      "visual": "A bird on an elephant, a rat in a hole, a cat under an elephant",
+      "notes": "Welcome, class! Today we will learn three special words: on, in, and under. These words tell us where things are."
+    },
+    {
+      "layout": "bullets",
+      "title": "Why Learn On, In, Under?",
+      "bullets": [
+        "They help us describe where things are.",
+        "We use them every day.",
+        "Example: 'The book is on the table.'",
+        "Example: 'The pencil is in the box.'",
+        "Example: 'The cat is under the chair.'"
+      ],
+      "visual": "A book on a table, a pencil in a box, a cat under a chair",
+      "notes": "Knowing these words helps you tell others where to find things. Let's practice!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Lesson Objectives",
+      "bullets": [
+        "Understand the meaning of on, in, and under.",
+        "Use on, in, and under in sentences.",
+        "Answer questions about pictures using these words."
+      ],
+      "visual": "Three icons: a ball on a box, a ball in a box, a ball under a box",
+      "notes": "By the end of this lesson, you will be able to use these words correctly."
+    },
+    {
+      "layout": "two_column",
+      "title": "On",
+      "columns": [
+        [
+          "The bird is on the elephant."
+        ],
+        [
+          "The book is on the table."
+        ]
+      ],
+      "visual": "A bird sitting on top of an elephant; a book on a table",
+      "notes": "On means something is above and touching something else. The bird touches the elephant's back."
+    },
+    {
+      "layout": "two_column",
+      "title": "In",
+      "columns": [
+        [
+          "The rat is in the hole."
+        ],
+        [
+          "The pencil is in the box."
+        ]
+      ],
+      "visual": "A rat inside a hole; a pencil inside a box",
+      "notes": "In means something is inside something else. The rat is inside the hole."
+    },
+    {
+      "layout": "two_column",
+      "title": "Under",
+      "columns": [
+        [
+          "The cat is under the elephant."
+        ],
+        [
+          "The ball is under the chair."
+        ]
+      ],
+      "visual": "A cat lying under an elephant; a ball under a chair",
+      "notes": "Under means something is below something else. The cat is below the elephant."
+    },
+    {
+      "layout": "bullets",
+      "title": "Where is the Rabbit?",
+      "bullets": [
+        "The rabbit is on the table.",
+        "The rabbit is under the tree.",
+        "The rabbit is on the mat.",
+        "The rabbit is in the burrow.",
+        "The rabbit is under the table.",
+        "The rabbit is in the hole."
+      ],
+      "visual": "A rabbit in different positions: on a table, under a tree, on a mat, in a burrow, under a table, in a hole",
+      "notes": "Look at each picture. Can you say where the rabbit is? Use on, in, or under."
+    },
+    {
+      "layout": "two_column",
+      "title": "A Vegetable Garden",
+      "columns": [
+        [
+          "The girl is in the garden."
+        ],
+        [
+          "A rabbit comes to her."
+        ],
+        [
+          "He asks for a carrot."
+        ]
+      ],
+      "visual": "A girl standing in a garden with vegetables; a rabbit approaching",
+      "notes": "Let's read a short story. The girl is in a vegetable garden. A rabbit comes and asks for a carrot."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "1. Where is the girl? (in the garden)",
+        "2. Who comes to the girl? (a rabbit)",
+        "3. What does the rabbit ask for? (a carrot)",
+        "4. The rabbit says 'Thanks'. What does the girl say? ('You are welcome.')"
+      ],
+      "visual": "The girl giving a carrot to the rabbit",
+      "notes": "Let's answer together. Point to the picture if you need help."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned on, in, and under.",
+        "We can describe where things are.",
+        "Practice at home!"
+      ],
+      "visual": "A happy teacher and students",
+      "notes": "Today we learned how to use on, in, and under. Keep practicing by describing where your toys are. See you next time!"
+    }
+  ]
+}

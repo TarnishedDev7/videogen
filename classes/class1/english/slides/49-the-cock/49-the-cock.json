@@ -1,0 +1,131 @@
+{
+  "title": "The Cock",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6F00",
+    "accent": "#FFB300",
+    "background": "#FFF8E1",
+    "text": "#212121"
+  },
+  "master_prompt": "Create a 10-slide educational deck for Grade 1 English students about 'The Cock'. The theme uses warm colors (primary #FF6F00, accent #FFB300, background #FFF8E1, text #212121). Slides cover: title, discussing birds, identifying the cock, reading about the cock, its appearance, its actions, its diet, its sound, writing sentences, and a summary. Use simple language and visuals like pictures of birds and a cock.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "The Cock",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful rooster standing in a farmyard",
+      "notes": "Welcome, class! Today we will learn about a bird called the cock. Look at this picture. It is a cock, also known as a rooster."
+    },
+    {
+      "layout": "bullets",
+      "title": "Birds We Know",
+      "bullets": [
+        "cock",
+        "parrot",
+        "duck",
+        "pigeon"
+      ],
+      "visual": "Pictures of a cock, parrot, duck, and pigeon side by side",
+      "notes": "Let's look at different birds. Can you name them? We have a cock, a parrot, a duck, and a pigeon. Today we focus on the cock."
+    },
+    {
+      "layout": "two_column",
+      "title": "Identify the Cock",
+      "columns": [
+        [
+          "a duck",
+          "a cock",
+          "a pigeon",
+          "a parrot"
+        ]
+      ],
+      "visual": "Four pictures: duck, cock, pigeon, parrot with labels",
+      "notes": "Point to the cock. Colour its name. The cock is the bird that crows in the morning."
+    },
+    {
+      "layout": "bullets",
+      "title": "Reading: The Cock",
+      "bullets": [
+        "This is a cock.",
+        "The cock runs very fast.",
+        "The cock is red and black.",
+        "The cock eats grains.",
+        "The cock says kukhuri kaa."
+      ],
+      "visual": "A cock running in a field",
+      "notes": "Let's read together. This is a cock. It runs fast. It is red and black. It eats grains. It says 'kukhuri kaa'."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Does the Cock Look Like?",
+      "bullets": [
+        "The cock is red and black.",
+        "It has a red comb on its head.",
+        "It has a long tail.",
+        "It has strong legs."
+      ],
+      "visual": "Diagram of a cock with labels: comb, tail, legs",
+      "notes": "The cock has beautiful colors. It is red and black. It has a red comb on its head, a long tail, and strong legs."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Does the Cock Do?",
+      "bullets": [
+        "The cock runs very fast.",
+        "It crows in the morning.",
+        "It wakes people up."
+      ],
+      "visual": "A cock crowing at sunrise",
+      "notes": "The cock runs fast and crows loudly in the morning. It helps wake people up."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Does the Cock Eat?",
+      "bullets": [
+        "The cock eats grains.",
+        "It also eats seeds and insects."
+      ],
+      "visual": "A cock pecking grains on the ground",
+      "notes": "The cock likes to eat grains. It also eats seeds and small insects."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Does the Cock Say?",
+      "bullets": [
+        "The cock says 'kukhuri kaa'.",
+        "It crows: cock-a-doodle-doo!"
+      ],
+      "visual": "Speech bubble with 'kukhuri kaa' and 'cock-a-doodle-doo'",
+      "notes": "The cock makes a sound. In English, we say 'cock-a-doodle-doo'. In Nepali, it says 'kukhuri kaa'."
+    },
+    {
+      "layout": "two_column",
+      "title": "Let's Write!",
+      "columns": [
+        [
+          "Make words:",
+          "dcuk → duck",
+          "pegoin → pigeon",
+          "prraot → parrot"
+        ],
+        [
+          "Write two sentences about the cock."
+        ]
+      ],
+      "visual": "Word puzzles and blank lines for writing",
+      "notes": "Let's practice. Unscramble the letters to make bird names. Then write two sentences about the cock."
+    },
+    {
+      "layout": "closing",
+      "title": "We Learned About the Cock!",
+      "bullets": [
+        "The cock is a bird.",
+        "It is red and black.",
+        "It runs fast and eats grains.",
+        "It says 'kukhuri kaa'."
+      ],
+      "visual": "A happy cock with a checkmark",
+      "notes": "Great job today! We learned that the cock is a bird that is red and black, runs fast, eats grains, and says 'kukhuri kaa'. Can you remember what it says?"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Assessment 8: Reading and Speaking",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 8. The theme is bright and child-friendly with blue and orange accents. Slides cover listening, pair speaking, reading comprehension, and writing about a picture. Titles include: Title, Listening, Pair Questions, Reading Passage, Comprehension Q1, Comprehension Q2, Comprehension Q3, Comprehension Q4, Writing Task, and Closing.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 8",
+      "subtitle": "Reading and Speaking",
+      "visual": "A group of happy children reading and talking together",
+      "notes": "Welcome to Assessment 8. Today we will practice listening, speaking, reading, and writing. Let's start!"
+    },
+    {
+      "layout": "bullets",
+      "title": "1. Listen and Tick",
+      "bullets": [
+        "Your teacher will say a word",
+        "Look at the pictures",
+        "Tick (✓) the correct picture"
+      ],
+      "visual": "A worksheet with two pictures side by side and a tick mark on one",
+      "notes": "Teacher says a word (e.g., 'rice'). Students find the picture of rice and tick it."
+    },
+    {
+      "layout": "bullets",
+      "title": "2. Ask and Answer in Pairs",
+      "bullets": [
+        "What is your name?",
+        "Who are there in your family?",
+        "What does your father do?",
+        "What does your mother do?"
+      ],
+      "visual": "Two children facing each other and talking",
+      "notes": "Work with a partner. Ask each other these questions and answer. Practice speaking clearly."
+    },
+    {
+      "layout": "bullets",
+      "title": "3. Read the Passage",
+      "bullets": [
+        "Dipu eats rice and curry.",
+        "Mina drinks juice.",
+        "Padam eats an egg.",
+        "Sunita drinks milk.",
+        "I like all of them."
+      ],
+      "visual": "A simple illustrated paragraph with pictures of each food/drink",
+      "notes": "Read the sentences together. Point to each character and what they eat or drink."
+    },
+    {
+      "layout": "bullets",
+      "title": "Question a: What does Dipu eat?",
+      "bullets": [
+        "Dipu eats rice and curry."
+      ],
+      "visual": "Picture of Dipu with a plate of rice and curry",
+      "notes": "Ask the question. Students answer: Dipu eats rice and curry."
+    },
+    {
+      "layout": "bullets",
+      "title": "Question b: Who drinks water?",
+      "bullets": [
+        "Nobody drinks water in the passage."
+      ],
+      "visual": "A glass of water with a question mark",
+      "notes": "Look at the passage. No one drinks water. So the answer is 'No one' or 'Nobody'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Question c: What does Padam eat?",
+      "bullets": [
+        "Padam eats an egg."
+      ],
+      "visual": "Picture of Padam holding an egg",
+      "notes": "Padam eats an egg. Students should find and say the sentence."
+    },
+    {
+      "layout": "bullets",
+      "title": "Question d: Who likes all of them?",
+      "bullets": [
+        "I (the speaker) like all of them."
+      ],
+      "visual": "A child pointing to all the characters",
+      "notes": "The last sentence says 'I like all of them.' So the speaker likes all the foods."
+    },
+    {
+      "layout": "bullets",
+      "title": "4. Discuss and Write",
+      "bullets": [
+        "Look at the picture",
+        "Talk with your partner",
+        "Write four sentences about it"
+      ],
+      "visual": "A colorful scene with a family or children playing",
+      "notes": "Discuss what you see. Then write four sentences describing the picture. Use full stops and capital letters."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Work!",
+      "bullets": [
+        "We listened and ticked pictures",
+        "We asked and answered questions",
+        "We read a passage and answered",
+        "We discussed and wrote sentences"
+      ],
+      "visual": "A star or a trophy",
+      "notes": "Today we practiced many skills. Keep reading and speaking English every day. Well done!"
+    }
+  ]
+}

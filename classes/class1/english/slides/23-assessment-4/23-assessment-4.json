@@ -1,0 +1,145 @@
+{
+  "title": "Assessment 4",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FFC107",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 4. The deck covers classroom commands, polite requests, describing a person (Rita), and writing sentences. Use a clean, colorful theme with green primary and yellow accent. Slides include: title, commands, polite requests, ask and answer, talk about classroom, Rita's introduction, comprehension check, vocabulary, writing sentences, and closing. Keep language simple and visuals engaging for young learners.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 4",
+      "subtitle": "English — Grade 1",
+      "visual": "A cheerful classroom scene with children and a teacher",
+      "notes": "Welcome to our English assessment. Today we will practice commands, polite requests, and learn about Rita."
+    },
+    {
+      "layout": "bullets",
+      "title": "Classroom Commands",
+      "bullets": [
+        "Come here.",
+        "Sit down.",
+        "Stand up.",
+        "Make a line.",
+        "Look up."
+      ],
+      "visual": "Illustrations of each command: a child coming, sitting, standing, lining up, looking up",
+      "notes": "Let's practice these commands. Repeat after me: Come here, sit down, stand up, make a line, look up."
+    },
+    {
+      "layout": "bullets",
+      "title": "Polite Requests",
+      "bullets": [
+        "May I sit down, madam?",
+        "May I come in, madam?",
+        "May I go to toilet, madam?",
+        "May I draw, madam?"
+      ],
+      "visual": "A child raising hand and asking politely",
+      "notes": "We use 'May I' to ask politely. Practice these requests with your partner."
+    },
+    {
+      "layout": "two_column",
+      "title": "Ask and Answer",
+      "columns": [
+        [
+          "Ask: What is your name?"
+        ],
+        [
+          "Answer: My name is ..."
+        ]
+      ],
+      "visual": "Two children talking to each other",
+      "notes": "Work with a friend. Ask and answer questions about names and age."
+    },
+    {
+      "layout": "bullets",
+      "title": "Talk About the Classroom",
+      "bullets": [
+        "Point to a chair.",
+        "Point to a book.",
+        "Point to a desk.",
+        "Point to a bag."
+      ],
+      "visual": "A classroom with labeled objects",
+      "notes": "Look around and name things in the classroom. Can you point to a chair? A book?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Meet Rita",
+      "bullets": [
+        "Hello everyone! I am Rita.",
+        "I am a girl.",
+        "I am five years old.",
+        "I read in class one."
+      ],
+      "visual": "A picture of a smiling girl named Rita",
+      "notes": "This is Rita. She is introducing herself. Let's read together."
+    },
+    {
+      "layout": "two_column",
+      "title": "Comprehension Check",
+      "columns": [
+        [
+          "Rita is a ...",
+          "a. boy",
+          "b. teacher",
+          "c. girl"
+        ],
+        [
+          "She is ... years old.",
+          "a. three",
+          "b. five",
+          "c. six"
+        ]
+      ],
+      "visual": "Check marks next to correct answers",
+      "notes": "Read the questions and tick the correct answer. Rita is a girl. She is five years old."
+    },
+    {
+      "layout": "two_column",
+      "title": "More About Rita",
+      "columns": [
+        [
+          "She reads in class ...",
+          "a. one",
+          "b. two",
+          "c. three"
+        ],
+        [
+          "She is a ...",
+          "girl",
+          "drinking",
+          "sitting on a"
+        ]
+      ],
+      "visual": "Rita reading a book in a classroom",
+      "notes": "Rita reads in class one. Complete the sentences about Rita."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "I am ...",
+        "I am ... years old.",
+        "I read in class ..."
+      ],
+      "visual": "A blank notebook with a pencil",
+      "notes": "Now write three sentences about yourself. Use the pattern we learned."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We practiced commands and polite requests.",
+        "We learned about Rita.",
+        "We wrote sentences about ourselves."
+      ],
+      "visual": "A star or a trophy",
+      "notes": "You did wonderful work today. Keep practicing English every day!"
+    }
+  ]
+}

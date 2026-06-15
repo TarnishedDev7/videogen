@@ -1,0 +1,135 @@
+{
+  "title": "Hobbies and Interests",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6B35",
+    "accent": "#004E89",
+    "background": "#FFF4E6",
+    "text": "#1A1A2E"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English on Hobbies and Interests. Use a warm, playful theme with orange primary (#FF6B35), blue accent (#004E89), and light background (#FFF4E6). Slides: Title, What Are Hobbies?, I Like... (Action Words), I Like Fruits (Animals' Likes), What Do You Like? (Asking Others), Reading: Painting (Saru & Sagar), Answer Questions (Comprehension), Make Words & Sentences, Recap: Hobbies We Learned, Closing. Include simple visuals like children dancing, reading, drawing, and a painting scene.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Hobbies and Interests",
+      "subtitle": "English — Grade 1",
+      "visual": "A collage of children doing different hobbies: dancing, reading, drawing, playing, jumping",
+      "notes": "Welcome, class! Today we will learn about hobbies and interests. Hobbies are things we like to do for fun. Let's look at some examples."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Are Hobbies?",
+      "bullets": [
+        "Hobbies are fun activities we enjoy",
+        "We do them in our free time",
+        "Examples: dance, read, draw, play, jump"
+      ],
+      "visual": "Icons of a dancing person, a book, a paintbrush, a ball, and a jumping stick figure",
+      "notes": "A hobby is something you like to do when you have free time. It makes you happy. Look at these pictures: dancing, reading, drawing, playing, and jumping."
+    },
+    {
+      "layout": "two_column",
+      "title": "I Like to ...",
+      "columns": [
+        [
+          "dance",
+          "read",
+          "draw"
+        ],
+        [
+          "play",
+          "jump"
+        ]
+      ],
+      "visual": "Each word paired with a simple icon: dancer, book, paintbrush, ball, jumping child",
+      "notes": "We can say 'I like to dance' or 'I like to read'. These are action words. Let's practice saying them together."
+    },
+    {
+      "layout": "bullets",
+      "title": "I Like Fruits (Animals' Likes)",
+      "bullets": [
+        "I like bones. (dog)",
+        "I like fruits. (monkey)",
+        "I like grass. (cow)",
+        "I like corn. (chicken)",
+        "I like milk. (cat)"
+      ],
+      "visual": "Each bullet with a small animal icon: dog, monkey, cow, chicken, cat",
+      "notes": "Different animals like different foods. A dog likes bones, a monkey likes fruits, a cow likes grass, a chicken likes corn, and a cat likes milk. What do you like?"
+    },
+    {
+      "layout": "bullets",
+      "title": "What Do You Like?",
+      "bullets": [
+        "Ask your friend: 'What do you like?'",
+        "Answer: 'I like ...'",
+        "Example: 'I like fruits.'"
+      ],
+      "visual": "Two children talking with speech bubbles: one says 'What do you like?' and the other says 'I like fruits.'",
+      "notes": "Now let's practice asking and answering. Turn to your partner and ask 'What do you like?' Then answer with something you like."
+    },
+    {
+      "layout": "bullets",
+      "title": "Reading: Painting",
+      "bullets": [
+        "Saru likes to paint. She paints a house.",
+        "Sagar likes to paint too. He paints a tree.",
+        "They both like painting."
+      ],
+      "visual": "A child painting a house and another painting a tree, with paintbrushes and colors",
+      "notes": "Let's read about Saru and Sagar. Saru likes to paint a house. Sagar likes to paint a tree. They both enjoy painting. Painting is a hobby."
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer Questions",
+      "bullets": [
+        "1. What does Saru like? → She likes to paint.",
+        "2. What does Saru paint? → She paints a house.",
+        "3. What does Sagar paint? → He paints a tree.",
+        "4. What do they both like? → They both like painting."
+      ],
+      "visual": "A simple Q&A format with checkmarks next to each answer",
+      "notes": "Let's answer the questions together. Saru likes to paint. She paints a house. Sagar paints a tree. They both like painting. Good job!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Make Words & Sentences",
+      "columns": [
+        [
+          "swim",
+          "picture",
+          "draw"
+        ],
+        [
+          "1. I like to swim.",
+          "2. I like to draw a picture.",
+          "3. I like to draw."
+        ]
+      ],
+      "visual": "Left column: words with icons (swimmer, picture frame, pencil). Right column: sentences with matching icons.",
+      "notes": "Let's make words from the jumbled letters. 'siwm' is 'swim', 'pciture' is 'picture', 'darw' is 'draw'. Now write sentences: I like to swim. I like to draw a picture. I like to draw."
+    },
+    {
+      "layout": "bullets",
+      "title": "Recap: Hobbies We Learned",
+      "bullets": [
+        "Dance, read, draw, play, jump",
+        "Painting (Saru and Sagar)",
+        "Swim, picture, draw",
+        "Ask: 'What do you like?'"
+      ],
+      "visual": "A collage of all hobby icons from previous slides",
+      "notes": "Today we learned many hobbies: dance, read, draw, play, jump, and painting. We also learned how to ask and answer about likes. Great work!"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "Keep exploring your hobbies!",
+        "Practice saying 'I like to ...'"
+      ],
+      "visual": "Children waving with hobby items around them",
+      "notes": "You did a wonderful job today. Remember, hobbies are fun things you like to do. Keep practicing and enjoy your hobbies. See you next time!"
+    }
+  ]
+}

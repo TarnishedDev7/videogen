@@ -1,0 +1,147 @@
+{
+  "title": "I See with My Eyes",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'I See with My Eyes' about the five senses and sense organs. Use a clean, colorful theme with green primary and orange accent. Slides: Title, We Have Five Senses, Sense Organs (eye, ear, nose, tongue, skin), I See with My Eyes, I Smell with My Nose, I Listen with My Ears, I Taste with My Tongue, I Feel with My Skin, Mango Tree (read and answer), Summary. Use simple language, large text, and fun visuals like cartoon body parts.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "I See with My Eyes",
+      "subtitle": "English — Grade 1",
+      "visual": "A cartoon child pointing to their eyes, with icons of a nose, ear, tongue, and hand around them.",
+      "notes": "Welcome, class! Today we will learn about our five senses and the body parts we use to sense the world."
+    },
+    {
+      "layout": "bullets",
+      "title": "We Have Five Senses",
+      "bullets": [
+        "We use our senses every day.",
+        "Senses help us learn about things.",
+        "We have five senses.",
+        "Each sense uses a special body part."
+      ],
+      "visual": "A child touching a flower, smelling it, looking at it, etc.",
+      "notes": "Our five senses are sight, smell, hearing, taste, and touch. Each sense is important."
+    },
+    {
+      "layout": "bullets",
+      "title": "Our Sense Organs",
+      "bullets": [
+        "Eye – I see",
+        "Ear – I listen",
+        "Nose – I smell",
+        "Tongue – I taste",
+        "Skin – I feel"
+      ],
+      "visual": "A diagram of a face with labels: eye, ear, nose, tongue, and a hand for skin.",
+      "notes": "These are our sense organs. They help us use our senses."
+    },
+    {
+      "layout": "two_column",
+      "title": "I See with My Eyes",
+      "columns": [
+        [
+          "I see with my eyes.",
+          "I see colors, shapes, and sizes."
+        ],
+        [
+          "My eyes help me see the world.",
+          "I can see a mango tree."
+        ]
+      ],
+      "visual": "A big eye and a colorful scene with a mango tree.",
+      "notes": "Our eyes let us see things around us. What do you see outside?"
+    },
+    {
+      "layout": "two_column",
+      "title": "I Smell with My Nose",
+      "columns": [
+        [
+          "I smell with my nose.",
+          "I smell flowers and food."
+        ],
+        [
+          "My nose can tell good smells from bad smells."
+        ]
+      ],
+      "visual": "A cartoon nose smelling a flower.",
+      "notes": "Your nose helps you smell things. Can you smell something now?"
+    },
+    {
+      "layout": "two_column",
+      "title": "I Listen with My Ears",
+      "columns": [
+        [
+          "I listen with my ears.",
+          "I hear sounds like music and talking."
+        ],
+        [
+          "My ears help me hear the world."
+        ]
+      ],
+      "visual": "A cartoon ear with sound waves coming in.",
+      "notes": "We use our ears to hear. Listen carefully to the sounds around you."
+    },
+    {
+      "layout": "two_column",
+      "title": "I Taste with My Tongue",
+      "columns": [
+        [
+          "I taste with my tongue.",
+          "I taste sweet, sour, salty, and bitter."
+        ],
+        [
+          "My tongue helps me enjoy food."
+        ]
+      ],
+      "visual": "A cartoon tongue with different taste zones labeled.",
+      "notes": "Your tongue lets you taste different flavors. What is your favorite taste?"
+    },
+    {
+      "layout": "two_column",
+      "title": "I Feel with My Skin",
+      "columns": [
+        [
+          "I feel with my skin.",
+          "I feel hot, cold, soft, and hard."
+        ],
+        [
+          "My skin covers my whole body."
+        ]
+      ],
+      "visual": "A hand touching different textures: soft cotton, rough sandpaper, smooth glass.",
+      "notes": "Your skin helps you feel things. Is this table smooth or rough?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Mango Tree",
+      "bullets": [
+        "This is a mango tree.",
+        "It is big.",
+        "It is green.",
+        "Write three sentences about it."
+      ],
+      "visual": "A big green mango tree with mangoes hanging.",
+      "notes": "Look at the mango tree. Can you describe it? Use your eyes to see its color and size."
+    },
+    {
+      "layout": "closing",
+      "title": "We Learned About Our Senses",
+      "bullets": [
+        "We have five senses.",
+        "Sense organs: eyes, ears, nose, tongue, skin.",
+        "I see with my eyes.",
+        "I smell with my nose.",
+        "I listen with my ears.",
+        "I taste with my tongue and feel with my skin."
+      ],
+      "visual": "A happy child with all five sense organs highlighted.",
+      "notes": "Great job today! We learned about our five senses and the body parts we use. Remember to use your senses to explore the world!"
+    }
+  ]
+}

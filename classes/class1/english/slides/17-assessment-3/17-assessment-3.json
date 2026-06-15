@@ -1,0 +1,145 @@
+{
+  "title": "Assessment 3 Review",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English Assessment 3 review. The deck covers actions (can/can't), telling time, reading comprehension about a clock, and word building. Use a clean, colorful theme with primary blue and accent orange. Slides include: title, actions with pictures, can/can't practice, telling time, reading a riddle, answering questions, word building, summary, and closing. Keep language simple and visual.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 3 Review",
+      "subtitle": "English — Grade 1",
+      "visual": "A happy clock and children jumping",
+      "notes": "Welcome, class! Today we will review what we learned in Assessment 3. We will practice actions, telling time, and reading about a clock."
+    },
+    {
+      "layout": "bullets",
+      "title": "Actions: I Can...",
+      "bullets": [
+        "I can jump.",
+        "I can run.",
+        "I can brush my teeth.",
+        "I can comb my hair.",
+        "I can drink water."
+      ],
+      "visual": "Illustrations of each action: jumping, running, brushing teeth, combing hair, drinking water",
+      "notes": "Let's say and act out these actions. Repeat after me: I can jump. Now you try!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Can and Can't",
+      "columns": [
+        [
+          "He can jump.",
+          "She can run.",
+          "He can brush his teeth."
+        ],
+        [
+          "He can't fly.",
+          "She can't swim.",
+          "He can't read."
+        ]
+      ],
+      "visual": "Pictures showing a boy jumping and a boy not flying, etc.",
+      "notes": "Look at the pictures. Say what each person can or can't do. For example, he can jump, but he can't fly."
+    },
+    {
+      "layout": "section",
+      "title": "Telling Time",
+      "notes": "Now let's practice telling time. Look at the clock and say what time it shows."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Time Is It?",
+      "bullets": [
+        "The clock has two hands.",
+        "The short hand tells the hour.",
+        "The long hand tells the minutes.",
+        "Example: 3 o'clock"
+      ],
+      "visual": "A clock showing 3 o'clock",
+      "notes": "When the long hand points to 12 and the short hand points to 3, it is 3 o'clock. Let's practice with different times."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read and Answer: The Clock",
+      "bullets": [
+        "I am a clock.",
+        "I am on the wall.",
+        "I tell time.",
+        "Boys and girls look at me."
+      ],
+      "visual": "A clock on a wall with children looking at it",
+      "notes": "Let's read this short poem about a clock. Follow along with me."
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer the Questions",
+      "bullets": [
+        "Who am I? → a clock",
+        "I tell... → time",
+        "I am on the... → wall"
+      ],
+      "visual": "The clock poem with answers highlighted",
+      "notes": "Now let's answer the questions. Who is speaking? Yes, a clock. What does it tell? Time. Where is it? On the wall."
+    },
+    {
+      "layout": "two_column",
+      "title": "Make Words",
+      "columns": [
+        [
+          "f",
+          "u",
+          "s",
+          "s"
+        ],
+        [
+          "e",
+          "p",
+          "t",
+          "c"
+        ],
+        [
+          "h",
+          "m",
+          "l",
+          "l"
+        ],
+        [
+          "a",
+          "d",
+          "l",
+          "?"
+        ]
+      ],
+      "visual": "A grid of letters: f u s s / e p t c / h m l l / a d l",
+      "notes": "Use these letters to make words. Can you find 'clock'? Or 'help'? Let's try together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "We can do many actions.",
+        "We use can and can't.",
+        "We can tell time.",
+        "A clock tells time.",
+        "We can make words from letters."
+      ],
+      "visual": "Icons: a running person, a clock, and letter blocks",
+      "notes": "Today we reviewed actions, telling time, reading about a clock, and making words. Great job everyone!"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Work!",
+      "bullets": [
+        "Keep practicing your English!",
+        "You can do it!"
+      ],
+      "notes": "You all did wonderful today. Keep practicing at home. See you next time!"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "The Rainbow",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6F61",
+    "accent": "#4A90E2",
+    "background": "#FFF8E7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'The Rainbow'. Theme uses warm colors (primary #FF6F61, accent #4A90E2, background #FFF8E7). Slides: title, rainbow colors song, colors and objects, traffic lights meaning, color writing activity, recap. Simple language, fun visuals.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "The Rainbow",
+      "subtitle": "English — Grade 1",
+      "visual": "A bright rainbow with clouds",
+      "notes": "Welcome, class! Today we will learn about the rainbow and colors. Let's sing and have fun!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Rainbow Colors Song",
+      "bullets": [
+        "Oh, rainbow, oh rainbow, How lovely are you!",
+        "Purple, red and orange too,",
+        "Yellow, green and blue so true.",
+        "Oh, rainbow, oh rainbow, How lovely are you!"
+      ],
+      "visual": "Children singing under a rainbow",
+      "notes": "Let's sing the rainbow song together. Point to the colors as we sing."
+    },
+    {
+      "layout": "two_column",
+      "title": "Colors and Objects",
+      "columns": [
+        [
+          "black bird",
+          "white rabbit",
+          "green leaf"
+        ],
+        [
+          "blue sky",
+          "yellow banana"
+        ]
+      ],
+      "visual": "Pictures of a black bird, white rabbit, green leaf, blue sky, yellow banana",
+      "notes": "Look at these pictures. What color is the bird? Yes, black! The rabbit is white. The leaf is green. The sky is blue. The banana is yellow."
+    },
+    {
+      "layout": "bullets",
+      "title": "Traffic Lights",
+      "bullets": [
+        "Red light says 'stop'",
+        "Yellow light says 'wait'",
+        "Green light says 'go'"
+      ],
+      "visual": "A traffic light with red, yellow, green",
+      "notes": "Traffic lights help us stay safe. Red means stop, yellow means wait, green means go."
+    },
+    {
+      "layout": "bullets",
+      "title": "Color the Animals and Things",
+      "bullets": [
+        "The crow is black.",
+        "The sheep is white.",
+        "The mango is yellow.",
+        "The apple is red.",
+        "The tree is green."
+      ],
+      "visual": "Outline drawings of crow, sheep, mango, apple, tree",
+      "notes": "Let's write the correct color for each. The crow is black. The sheep is white. The mango is yellow. The apple is red. The tree is green."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read and Answer",
+      "bullets": [
+        "What does red light say? Red light says 'stop'.",
+        "What does yellow light say? Yellow light says 'wait'.",
+        "What does green light say? Green light says 'go'."
+      ],
+      "visual": "Traffic light with labels",
+      "notes": "Let's read and answer. Red light says stop. Yellow light says wait. Green light says go."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned rainbow colors.",
+        "We sang a song.",
+        "We know traffic light colors.",
+        "We colored objects."
+      ],
+      "visual": "Smiling rainbow and stars",
+      "notes": "Today we learned about the rainbow, colors, and traffic lights. You did a wonderful job! Sing the rainbow song at home."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Assessment 7: Places of Worship, Numbers, and Sentences",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 7. The deck covers listening (ticking correct pictures), matching words to places of worship (mosque, monastery, temple, church), reading numbers in words (1-20), and writing sentences about cake, gifts, cold, ring. Use a clean, bright theme with blue primary and orange accent. Slides: title, listening activity, matching places, numbers 1-10, numbers 11-20, sentence writing: cake, sentence writing: gifts, sentence writing: cold, sentence writing: ring, closing summary.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 7",
+      "subtitle": "Places of Worship, Numbers, and Sentences",
+      "visual": "A colorful collage with a mosque, monastery, temple, church, and numbers 1-20.",
+      "notes": "Welcome, class! Today we will review what we learned in Assessment 7. We will listen, match words, read numbers, and write sentences."
+    },
+    {
+      "layout": "bullets",
+      "title": "Listen and Tick",
+      "bullets": [
+        "Listen to your teacher.",
+        "Tick (✓) the correct picture.",
+        "Pay attention to the words.",
+        "Example: If teacher says 'mosque', tick the mosque."
+      ],
+      "visual": "A worksheet showing four pictures (mosque, monastery, temple, church) with a tick mark on one.",
+      "notes": "First, we will do a listening activity. I will say a word, and you will tick the correct picture on your worksheet."
+    },
+    {
+      "layout": "two_column",
+      "title": "Match and Say: Places of Worship",
+      "columns": [
+        [
+          "Mosque",
+          "Monastery",
+          "Temple",
+          "Church"
+        ],
+        [
+          "Picture of mosque",
+          "Picture of monastery",
+          "Picture of temple",
+          "Picture of church"
+        ]
+      ],
+      "visual": "Images of a mosque, monastery, temple, and church arranged in a grid.",
+      "notes": "Now let's match the words to the pictures. Say each word aloud: mosque, monastery, temple, church."
+    },
+    {
+      "layout": "bullets",
+      "title": "Numbers 1 to 10",
+      "bullets": [
+        "1 one",
+        "2 two",
+        "3 three",
+        "4 four",
+        "5 five",
+        "6 six, 7 seven, 8 eight, 9 nine, 10 ten"
+      ],
+      "visual": "A number line from 1 to 10 with the words written below each number.",
+      "notes": "Let's read numbers 1 to 10 in words. Repeat after me: one, two, three..."
+    },
+    {
+      "layout": "bullets",
+      "title": "Numbers 11 to 20",
+      "bullets": [
+        "11 eleven",
+        "12 twelve",
+        "13 thirteen",
+        "14 fourteen",
+        "15 fifteen",
+        "16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty"
+      ],
+      "visual": "A number line from 11 to 20 with the words written below each number.",
+      "notes": "Now numbers 11 to 20. Repeat: eleven, twelve, thirteen..."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences: Cake",
+      "bullets": [
+        "Look at the picture: cake",
+        "Write a sentence about cake.",
+        "Example: I like cake.",
+        "Your turn: ________."
+      ],
+      "visual": "A picture of a birthday cake with candles.",
+      "notes": "We will write sentences. First, look at the picture of cake. Write a sentence about cake. For example, 'I like cake.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences: Gifts",
+      "bullets": [
+        "Look at the picture: gifts",
+        "Write a sentence about gifts.",
+        "Example: I got gifts.",
+        "Your turn: ________."
+      ],
+      "visual": "A picture of wrapped gifts with ribbons.",
+      "notes": "Now look at gifts. Write a sentence. For example, 'I got gifts.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences: Cold",
+      "bullets": [
+        "Look at the picture: cold",
+        "Write a sentence about cold.",
+        "Example: It is cold.",
+        "Your turn: ________."
+      ],
+      "visual": "A picture of a snowy day with a child wearing a scarf and hat.",
+      "notes": "Next, look at the picture for cold. Write a sentence. For example, 'It is cold.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Sentences: Ring",
+      "bullets": [
+        "Look at the picture: ring",
+        "Write a sentence about ring.",
+        "Example: This is a ring.",
+        "Your turn: ________."
+      ],
+      "visual": "A picture of a shiny ring on a finger.",
+      "notes": "Last picture: ring. Write a sentence. For example, 'This is a ring.'"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We listened and ticked pictures.",
+        "We matched places of worship.",
+        "We read numbers 1-20.",
+        "We wrote sentences about cake, gifts, cold, and ring."
+      ],
+      "visual": "A star or a thumbs-up icon.",
+      "notes": "Excellent work today! We practiced listening, matching, reading numbers, and writing sentences. Keep practicing at home!"
+    }
+  ]
+}

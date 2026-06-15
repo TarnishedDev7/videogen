@@ -1,0 +1,128 @@
+{
+  "title": "My Pet",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'My Pet'. Theme: green, orange, light yellow background. Slides: title, animals vocabulary, word search, reading comprehension about a dog, and writing practice. Use simple language and visuals of animals.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "My Pet",
+      "subtitle": "English — Grade 1",
+      "visual": "A child playing with a pet dog",
+      "notes": "Welcome, class! Today we will learn about pets and animals. Let's start by looking at the picture of a pet."
+    },
+    {
+      "layout": "bullets",
+      "title": "Animals We Know",
+      "bullets": [
+        "a buffalo",
+        "a cow",
+        "a goat",
+        "a dog",
+        "a sheep",
+        "a cat"
+      ],
+      "visual": "Pictures of a buffalo, cow, goat, dog, sheep, and cat",
+      "notes": "Let's name these animals. Repeat after me: buffalo, cow, goat, dog, sheep, cat."
+    },
+    {
+      "layout": "two_column",
+      "title": "Find the Animals",
+      "columns": [
+        [
+          "b t r c u z d a f g o a t f s g o a u p i l l c o w s o a m"
+        ],
+        [
+          "Find these words: buffalo, cow, goat, dog, sheep, cat"
+        ]
+      ],
+      "visual": "Word search grid with highlighted animal names",
+      "notes": "Look at the word search. Can you find the names of the animals? Let's find them together."
+    },
+    {
+      "layout": "section",
+      "title": "My Dog",
+      "notes": "Now let's read about a pet dog. The dog's name is Kale."
+    },
+    {
+      "layout": "bullets",
+      "title": "About Kale",
+      "bullets": [
+        "Kale is a pet dog.",
+        "He is black in colour.",
+        "He has long hair on his body.",
+        "He guards our house.",
+        "He runs very fast.",
+        "He loves to play with me."
+      ],
+      "visual": "A black dog with long hair standing near a house",
+      "notes": "Read these sentences about Kale. He is a black dog with long hair. He guards the house and runs fast. He loves to play."
+    },
+    {
+      "layout": "bullets",
+      "title": "Questions About Kale",
+      "bullets": [
+        "Who is Kale?",
+        "What has Kale got on its body?",
+        "What does Kale do?",
+        "What does Kale love to do?"
+      ],
+      "visual": "Question marks with a picture of Kale",
+      "notes": "Let's answer these questions. Who is Kale? (a dog) What does he have? (long hair) What does he do? (guards house) What does he love? (to play)"
+    },
+    {
+      "layout": "two_column",
+      "title": "Write Three Sentences",
+      "columns": [
+        [
+          "1. _________________",
+          "2. _________________",
+          "3. _________________"
+        ],
+        [
+          "Look at the picture of Kale. Write three sentences about it."
+        ]
+      ],
+      "visual": "Picture of Kale the dog",
+      "notes": "Now look at the picture of Kale. Write three sentences about what you see. For example: 'Kale is a black dog.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "Answers",
+      "bullets": [
+        "Kale is a dog.",
+        "Kale has long hair on its body.",
+        "Kale guards the house and loves to play."
+      ],
+      "visual": "Checkmark next to each answer",
+      "notes": "Here are the answers. Check your sentences. Did you write something similar?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Review",
+      "bullets": [
+        "We learned animal names.",
+        "We read about a pet dog named Kale.",
+        "We answered questions.",
+        "We wrote sentences."
+      ],
+      "visual": "A summary icon with a star",
+      "notes": "Great job today! We learned many things about pets and animals."
+    },
+    {
+      "layout": "closing",
+      "title": "Goodbye!",
+      "bullets": [
+        "Pets are our friends.",
+        "Take care of your pets."
+      ],
+      "visual": "A happy child hugging a dog",
+      "notes": "Remember, pets are our friends. They love us and we should love them too. See you next time!"
+    }
+  ]
+}

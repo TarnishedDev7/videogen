@@ -1,0 +1,123 @@
+{
+  "title": "Things in the Classroom",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'Things in the Classroom'. Use a clean, bright theme with blue primary and orange accent. Slides: Title, What is in the Classroom?, Classroom Items, Matching Activity, My Classroom Reading, Comprehension Questions, Complete the Sentences, Vocabulary Review, Recap, Closing. Keep text simple and visuals child-friendly.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Things in the Classroom",
+      "subtitle": "English — Grade 1",
+      "visual": "A bright, colorful classroom with desks, chairs, whiteboard, and a rack.",
+      "notes": "Welcome, class! Today we will learn about things we see in our classroom."
+    },
+    {
+      "layout": "bullets",
+      "title": "What is in the Classroom?",
+      "bullets": [
+        "A classroom has many things.",
+        "We use them every day.",
+        "Let's name them together!"
+      ],
+      "visual": "A collage of classroom objects: table, chair, whiteboard, rack, dustbin.",
+      "notes": "Look around our classroom. What do you see? Let's find out the names of these things."
+    },
+    {
+      "layout": "section",
+      "title": "Classroom Items",
+      "notes": "Now we will learn the names of some common classroom items."
+    },
+    {
+      "layout": "bullets",
+      "title": "Items in the Classroom",
+      "bullets": [
+        "Table",
+        "Chair",
+        "Bench",
+        "Whiteboard",
+        "Rack",
+        "Dustbin"
+      ],
+      "visual": "Each item shown with a simple illustration and label.",
+      "notes": "These are the things we have. Point to each one as I say its name."
+    },
+    {
+      "layout": "bullets",
+      "title": "Matching Activity",
+      "bullets": [
+        "I sit on it. → bench",
+        "I write on it. → table",
+        "I keep my bag on it. → rack",
+        "I keep my shoes in it. → dustbin"
+      ],
+      "visual": "Four pictures: bench, table, rack, dustbin with arrows connecting to sentences.",
+      "notes": "Let's match each sentence to the correct item. For example, 'I sit on it' matches with bench."
+    },
+    {
+      "layout": "bullets",
+      "title": "My Classroom",
+      "bullets": [
+        "This is my classroom.",
+        "There are many things here.",
+        "There is a table.",
+        "There are chairs."
+      ],
+      "visual": "A picture of a simple classroom with a table and chairs.",
+      "notes": "Read along with me: 'This is my classroom. There are many things here. There is a table. There are chairs.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "Comprehension Questions",
+      "bullets": [
+        "1. Is this a classroom?",
+        "2. Is there a table?",
+        "3. Are there chairs?"
+      ],
+      "visual": "A thought bubble with question marks and a classroom scene.",
+      "notes": "Let's answer these questions. Yes, this is a classroom. Yes, there is a table. Yes, there are chairs."
+    },
+    {
+      "layout": "bullets",
+      "title": "Complete the Sentences",
+      "bullets": [
+        "Look at the family picture.",
+        "1. This is ________.",
+        "2. This is ________.",
+        "3. This is ________."
+      ],
+      "visual": "A simple family picture with three people: father, mother, child.",
+      "notes": "Look at the picture. Complete the sentences: This is father, this is mother, this is child."
+    },
+    {
+      "layout": "bullets",
+      "title": "Vocabulary Review",
+      "bullets": [
+        "Classroom",
+        "Table",
+        "Chair",
+        "Bench",
+        "Whiteboard",
+        "Rack",
+        "Dustbin"
+      ],
+      "visual": "A grid of small pictures for each word.",
+      "notes": "Let's review the words we learned today. Say each word after me."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned about things in the classroom.",
+        "We matched sentences to items.",
+        "We read about a classroom.",
+        "We answered questions."
+      ],
+      "notes": "Today we learned the names of things in our classroom and practiced reading and matching. Well done, everyone!"
+    }
+  ]
+}

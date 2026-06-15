@@ -1,0 +1,119 @@
+{
+  "title": "This is a Bag",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English lesson 'This is a Bag'. The theme uses green primary, orange accent, white background, dark text. Slides: Title, Look and Read (Bhanu and Saru), This is / That is (apple, bag, rabbit, tree), What is this? / What is that?, The Cow (national animal), Write Five Words, Write Three Sentences, Summary, Closing. Use simple language and visuals for young learners.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "This is a Bag",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful bag on a desk with an apple next to it",
+      "notes": "Welcome, class! Today we will learn how to talk about things around us using 'this' and 'that'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Look and Read",
+      "bullets": [
+        "Bhanu and Saru are friends.",
+        "They are talking about things.",
+        "Look at the pictures and read."
+      ],
+      "visual": "Two children pointing at objects",
+      "notes": "Let's meet Bhanu and Saru. They are looking at things and talking about them."
+    },
+    {
+      "layout": "two_column",
+      "title": "This is / That is",
+      "columns": [
+        [
+          "This is an apple.",
+          "This is a bag."
+        ],
+        [
+          "That is a rabbit.",
+          "That is a tree."
+        ]
+      ],
+      "visual": "Four pictures: apple, bag, rabbit, tree",
+      "notes": "We use 'this' for things near us and 'that' for things far away. Repeat after me."
+    },
+    {
+      "layout": "bullets",
+      "title": "Questions",
+      "bullets": [
+        "What is this?",
+        "What is that?"
+      ],
+      "visual": "A child pointing to a nearby apple and a distant tree",
+      "notes": "Ask and answer: 'What is this?' 'This is an apple.' 'What is that?' 'That is a tree.'"
+    },
+    {
+      "layout": "section",
+      "title": "The Cow",
+      "notes": "Now let's read about the cow, our national animal."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Cow",
+      "bullets": [
+        "This is a cow.",
+        "The cow eats hay and grass.",
+        "It gives us milk.",
+        "The cow is our national animal."
+      ],
+      "visual": "A cow eating grass",
+      "notes": "Read along: This is a cow. It eats hay and grass. It gives us milk. The cow is our national animal."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Five Words",
+      "bullets": [
+        "1. ________",
+        "2. ________",
+        "3. ________",
+        "4. ________",
+        "5. ________"
+      ],
+      "visual": "A blank list with lines",
+      "notes": "Write five words from the lesson. For example: apple, bag, rabbit, tree, cow."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "1. This is a ________.",
+        "2. The cow eats ________.",
+        "3. It has four ________."
+      ],
+      "visual": "A picture of a cow with labels",
+      "notes": "Complete the sentences: 1. This is a cow. 2. The cow eats grass. 3. It has four legs."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "We use 'this' for things near us.",
+        "We use 'that' for things far away.",
+        "We learned about the cow.",
+        "We practiced writing words and sentences."
+      ],
+      "visual": "A collage of apple, bag, rabbit, tree, cow",
+      "notes": "Great job! Remember: 'this' for near, 'that' for far. You did wonderful work."
+    },
+    {
+      "layout": "closing",
+      "title": "Goodbye!",
+      "bullets": [
+        "Keep practicing at home.",
+        "See you next lesson!"
+      ],
+      "notes": "Today we learned to use 'this' and 'that', read about the cow, and practiced writing. Well done, everyone!"
+    }
+  ]
+}

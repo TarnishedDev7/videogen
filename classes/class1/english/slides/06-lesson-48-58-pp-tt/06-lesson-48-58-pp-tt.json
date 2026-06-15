@@ -1,0 +1,153 @@
+{
+  "title": "Letters Pp to Tt",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a slide deck for Grade 1 English students covering letters Pp through Tt. The theme is bright and child-friendly with blue primary and orange accent colors. Slides include: title, introduction to each letter with pictures, reading and writing practice, word matching, and a closing activity. Each slide should have simple visuals and speaker notes for the teacher.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Letters Pp to Tt",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful collage of objects starting with P, Q, R, S, T (e.g., pen, queen, rabbit, sun, tiger)",
+      "notes": "Welcome, class! Today we will learn the letters P, Q, R, S, and T. Let's say them together: Pp, Qq, Rr, Ss, Tt."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Pp",
+      "bullets": [
+        "Pp says /p/ as in pen",
+        "Words: pen, pencil, pan, pool, cap, jeep",
+        "Read: A long pencil.",
+        "Practice writing Pp"
+      ],
+      "visual": "Image of a pen, pencil, pan, and a jeep",
+      "notes": "Let's focus on the letter Pp. Can you say /p/? Good! Now look at these words: pen, pencil, pan. Let's read the sentence: A long pencil."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Qq",
+      "bullets": [
+        "Qq says /kw/ as in queen",
+        "Words: queen, quill, quilt",
+        "Find Q in the letter grid",
+        "Practice writing Qq"
+      ],
+      "visual": "Image of a queen, a quill, and a quilt",
+      "notes": "Now let's learn Qq. Q is almost always followed by U. Say /kw/. Words: queen, quill, quilt. Let's find Q in the grid."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Rr",
+      "bullets": [
+        "Rr says /r/ as in rat",
+        "Words: rat, rose, rabbit, ring, rice",
+        "Read: Eat rice.",
+        "Practice writing Rr"
+      ],
+      "visual": "Image of a rat, rose, rabbit, ring, and rice",
+      "notes": "Next is Rr. Say /r/. Words: rat, rose, rabbit. Let's read: Eat rice. Can you find the letter R in the maze?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Ss",
+      "bullets": [
+        "Ss says /s/ as in sun",
+        "Words: sun, star, swan, fish, school",
+        "Read: Long nose.",
+        "Practice writing Ss"
+      ],
+      "visual": "Image of a sun, star, swan, fish, and school",
+      "notes": "Now letter Ss. Say /s/. Words: sun, star, swan. Let's read: Long nose. Colour the pictures that start with S."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Tt",
+      "bullets": [
+        "Tt says /t/ as in tiger",
+        "Words: tiger, table, tree, bat, cat",
+        "Read: a tiger",
+        "Practice writing Tt"
+      ],
+      "visual": "Image of a tiger, table, tree, bat, and cat",
+      "notes": "Last letter: Tt. Say /t/. Words: tiger, table, tree. Let's read: a tiger. Listen to the Teddy bear rhyme."
+    },
+    {
+      "layout": "two_column",
+      "title": "Word Matching",
+      "columns": [
+        [
+          "net",
+          "cut",
+          "pet",
+          "bet",
+          "fog",
+          "log",
+          "mad",
+          "man",
+          "map"
+        ],
+        [
+          "cat",
+          "cot",
+          "cat",
+          "pot",
+          "pet",
+          "pat",
+          "log",
+          "lap",
+          "lip"
+        ]
+      ],
+      "visual": "Illustration of matching lines between two columns of words",
+      "notes": "Let's match the words. For example, net matches with cat? No, net matches with? Let's do it together."
+    },
+    {
+      "layout": "two_column",
+      "title": "Missing Letters",
+      "columns": [
+        [
+          "C _ T",
+          "M _ P",
+          "_ AT",
+          "_ OT",
+          "D O _"
+        ],
+        [
+          "A",
+          "A",
+          "C",
+          "P",
+          "G"
+        ]
+      ],
+      "visual": "A chalkboard with incomplete words and letters to fill in",
+      "notes": "Write the missing letter to complete each word. For C _ T, the missing letter is A to make CAT."
+    },
+    {
+      "layout": "bullets",
+      "title": "Word Search",
+      "bullets": [
+        "Find these words: pen, moon, ring, fish, kite, tap",
+        "Look in the letter grid",
+        "Circle each word when you find it"
+      ],
+      "visual": "A word search grid with the target words highlighted",
+      "notes": "Let's find words in the puzzle. Look for pen, moon, ring, fish, kite, tap. Raise your hand when you find one."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned letters Pp, Qq, Rr, Ss, Tt",
+        "We read words and sentences",
+        "We matched and found words"
+      ],
+      "notes": "Excellent work today! We learned the letters P, Q, R, S, T and many words. Practice writing them at home. See you next time!"
+    }
+  ]
+}

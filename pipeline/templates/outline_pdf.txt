@@ -1,27 +1,37 @@
-You are given the raw OCR text of the FIRST FEW PAGES of a school textbook
-(its cover, title page, and printed Table of Contents). The OCR is noisy:
-serial numbers and page numbers are often garbled or missing, columns are
-interleaved, and stray characters appear. The CHAPTER/UNIT TITLES, however, are
-usually readable.
+You are given the raw text (often noisy OCR) of the FIRST FEW PAGES of a school
+textbook — its cover, title page, and printed Table of Contents. The OCR is
+noisy: serial numbers and page numbers are often garbled or missing, columns are
+interleaved, and stray characters appear. The CHAPTER/UNIT/LESSON TITLES,
+however, are usually readable.
 
-Your job: extract the book's metadata and its ordered list of chapters/units.
+Your job: extract the book's metadata and its ordered list of teachable units.
 
 Return ONLY a JSON object with this exact shape:
 {
   "grade": "<grade/class as digits only, e.g. 1, 8, 9; empty string if unknown>",
-  "subject": "<subject name, e.g. Mathematics, Science; empty string if unknown>",
+  "subject": "<subject name, e.g. Mathematics, Science, English; empty if unknown>",
+  "language": "<the language the lessons are written in: English, Nepali, etc.>",
   "units": [
-    {"title": "<clean chapter title>", "page": <printed page number as integer, or null if unreadable>}
+    {"title": "<clean unit title>", "page": <printed page number as integer, or null if unreadable>}
   ]
 }
 
 Rules:
-- List the chapters in the SAME ORDER they appear in the Table of Contents.
+- List the units in the SAME ORDER they appear in the Table of Contents.
+- Keep each title in the BOOK'S OWN LANGUAGE — do NOT translate (a Nepali title
+  stays in Nepali / Devanagari).
 - Clean each title: fix obvious OCR typos, and REMOVE any leading serial number
-  or label (e.g. "1.", "Unit 3", "Chapter 2:"). Keep the title's real words.
+  or label (e.g. "1.", "Unit 3", "Chapter 2:", "Lesson 82 :"). Keep the real words.
+- THEMES vs LESSONS: many books group lessons under theme/section headers that
+  carry a PAGE RANGE (e.g. "Our Environment  177-186"). A theme header is NOT a
+  unit by itself — list the individual lessons under it instead.
+- GROUPED ranges: when many tiny lessons are collapsed into one range with NO
+  individual titles (e.g. "Lesson 1 - 14  1-28", "Lesson 15 - 25 (Aa - Ee)  31-52"),
+  emit that whole group as ONE unit. Use a sensible title (the theme name, or the
+  range label like "Letters Aa-Ee") and the range's FIRST page.
+- Include ASSESSMENTS / reviews / revisions as their own units, in order.
 - Use the printed page number ONLY if you can read it clearly; otherwise null.
   Do NOT guess page numbers — a wrong number is worse than null.
-- Do NOT invent chapters. Include every chapter you can identify, and nothing
-  that isn't a chapter (skip "Contents", "Preface", "S.N.", "Topic", "Page",
-  headers, and decorative lines).
+- Do NOT invent units. Include every real unit, and nothing that isn't one
+  (skip "Contents", "Preface", "Wordlist", "S.N.", "Topic", "Page", and decoration).
 - Output the JSON only — no commentary, no code fences.

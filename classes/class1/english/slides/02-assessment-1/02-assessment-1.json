@@ -1,0 +1,121 @@
+{
+  "title": "Assessment 1",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6B6B",
+    "accent": "#4ECDC4",
+    "background": "#F7FFF7",
+    "text": "#2C3E50"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 1. The theme is colorful and playful with red and teal accents on a light green background. Slides cover greetings (Good morning, Hello, Bye), introducing oneself (Hi! I am Pinki), a song about two apples, and joining dots. Use simple language, large text, and fun visuals like apples and a girl character.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 1",
+      "subtitle": "English — Grade 1",
+      "visual": "A cheerful classroom with a teacher and students waving",
+      "notes": "Welcome, class! Today we will practice greetings, introduce ourselves, sing a song, and join dots. Let's have fun learning English."
+    },
+    {
+      "layout": "bullets",
+      "title": "Listen and Say",
+      "bullets": [
+        "Good morning.",
+        "Good morning teacher.",
+        "Hello!",
+        "Bye!"
+      ],
+      "visual": "A teacher and student saying good morning",
+      "notes": "Listen carefully and repeat after me. First: Good morning. Now: Good morning teacher. Then: Hello! And: Bye!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Point to the Pictures",
+      "columns": [
+        [
+          "Hi! I am Pinki."
+        ],
+        [
+          "Bye!",
+          "Hello!"
+        ]
+      ],
+      "visual": "A girl named Pinki waving, with speech bubbles for Hello and Bye",
+      "notes": "Look at the pictures. Point to Pinki and say: Hi! I am Pinki. Then point to the other pictures and say Bye! and Hello!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Listen and Act",
+      "bullets": [
+        "Wave when you say Hello!",
+        "Wave when you say Bye!",
+        "Point to yourself when you say 'I am...'"
+      ],
+      "visual": "Children acting out greetings: waving and pointing",
+      "notes": "Now let's act! When we say Hello, wave your hand. When we say Bye, wave too. When you say 'I am...', point to yourself."
+    },
+    {
+      "layout": "section",
+      "title": "Let's Sing!",
+      "notes": "Time to sing a fun song about two big apples under a tree."
+    },
+    {
+      "layout": "bullets",
+      "title": "Two Big Apples",
+      "bullets": [
+        "Two big apples",
+        "Under a tree.",
+        "One is for you",
+        "And one is for me."
+      ],
+      "visual": "Two red apples under a green tree",
+      "notes": "Sing along: Two big apples under a tree. One is for you and one is for me. Let's sing together!"
+    },
+    {
+      "layout": "section",
+      "title": "Join the Dots",
+      "notes": "Now we will practice joining dots to make a picture. Follow the numbers in order."
+    },
+    {
+      "layout": "two_column",
+      "title": "Join the Dots Activity",
+      "columns": [
+        [
+          "Start at 1",
+          "Then 2",
+          "Then 3",
+          "Keep going!"
+        ],
+        [
+          "Finish the picture",
+          "Color it!"
+        ]
+      ],
+      "visual": "A dot-to-dot outline of an apple or a tree, with numbers 1 to 10",
+      "notes": "Take your pencil. Start at dot number 1, then draw a line to dot 2, then 3, and so on. When you finish, you will see a picture. Then you can color it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "Say 'Good morning' to a friend.",
+        "Say 'Hello' and wave.",
+        "Say 'Bye' and wave.",
+        "Introduce yourself: 'Hi! I am ...'"
+      ],
+      "visual": "Children practicing greetings in pairs",
+      "notes": "Let's see what we learned. Turn to a partner and say Good morning. Now say Hello and wave. Then say Bye. Finally, introduce yourself: Hi! I am [your name]."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We practiced greetings.",
+        "We introduced ourselves.",
+        "We sang a song.",
+        "We joined dots."
+      ],
+      "notes": "Excellent work today! We learned how to say Good morning, Hello, and Bye. We introduced ourselves as 'I am...'. We sang about two apples and joined dots. Keep practicing at home!"
+    }
+  ]
+}

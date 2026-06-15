@@ -1,0 +1,103 @@
+{
+  "title": "Assessment 10: Likes and Words",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FFC107",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 10. The theme is friendly and colorful with green and yellow. Slides cover: title, asking and answering about likes, reading comprehension about rabbits, rearranging letters to spell fruits/vegetables, and writing sentences. Use simple language and visuals like kids talking, rabbits, and letter tiles.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 10: Likes and Words",
+      "subtitle": "English — Grade 1",
+      "visual": "A group of happy children with speech bubbles showing different likes (apple, milk, painting, dancing)",
+      "notes": "Welcome, students! Today we will practice asking and answering about likes, read a short story, and play with words."
+    },
+    {
+      "layout": "section",
+      "title": "Let's Ask and Answer",
+      "notes": "We will learn how to ask someone what they like and answer with what we like."
+    },
+    {
+      "layout": "bullets",
+      "title": "I like... What do you like?",
+      "bullets": [
+        "I like apples. What do you like?",
+        "I like milk. What do you like?",
+        "I like corn. What do you like?"
+      ],
+      "visual": "A child holding an apple, a glass of milk, and an ear of corn",
+      "notes": "Practice these dialogues with a partner. One says 'I like...' and the other asks 'What do you like?'"
+    },
+    {
+      "layout": "bullets",
+      "title": "I like to... What do you like to do?",
+      "bullets": [
+        "I like to paint. What do you like to do?",
+        "I like dancing. What do you like doing?"
+      ],
+      "visual": "A child painting and another child dancing",
+      "notes": "Now we talk about activities. Remember: 'like to' + verb or 'like' + verb-ing."
+    },
+    {
+      "layout": "section",
+      "title": "Read and Answer",
+      "notes": "Let's read a short story about rabbits and answer questions."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Rabbit Story",
+      "bullets": [
+        "We are rabbits.",
+        "We are friends.",
+        "We live in holes.",
+        "We like to eat carrots.",
+        "We don't like leaves."
+      ],
+      "visual": "Two cute rabbits sitting in a hole with carrots nearby",
+      "notes": "Read the story together. Then we will answer questions about it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Questions About the Rabbits",
+      "bullets": [
+        "Who are they? (They are rabbits.)",
+        "Where do they live? (In holes.)",
+        "What do they like to eat? (Carrots.)",
+        "What don't they like? (Leaves.)"
+      ],
+      "visual": "A picture of a rabbit hole with carrots and leaves",
+      "notes": "Ask students to answer each question. Encourage full sentences."
+    },
+    {
+      "layout": "section",
+      "title": "Word Play: Rearrange Letters",
+      "notes": "Let's unscramble letters to make words for fruits and vegetables."
+    },
+    {
+      "layout": "bullets",
+      "title": "Unscramble the Words",
+      "bullets": [
+        "alppe → apple",
+        "tatomo → tomato",
+        "ccmuuebr → cucumber",
+        "crroat → carrot"
+      ],
+      "visual": "Pictures of an apple, tomato, cucumber, and carrot with scrambled letters above",
+      "notes": "Look at the letters and put them in the right order. Say each word aloud."
+    },
+    {
+      "layout": "closing",
+      "title": "Write Sentences",
+      "bullets": [
+        "Write a sentence for each word: apple, tomato, cucumber, carrot.",
+        "Example: I like apples."
+      ],
+      "visual": "A worksheet with lines for writing sentences next to pictures of the four items",
+      "notes": "Now write one sentence for each word. Use 'I like...' or 'I don't like...' Remember to start with a capital letter and end with a period."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Rice and Curry",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#212121"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'Rice and Curry'. Theme: green and orange, kid-friendly. Slides: title, foods we eat, food words, at a party, what do they eat?, my favorite foods, word scramble, answer questions, summary, closing.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Rice and Curry",
+      "subtitle": "English — Grade 1",
+      "visual": "A plate of rice and curry with a smiling face",
+      "notes": "Welcome, class! Today we will learn about foods we eat, especially rice and curry."
+    },
+    {
+      "layout": "bullets",
+      "title": "Foods We Eat",
+      "bullets": [
+        "We eat foods.",
+        "Foods keep us healthy.",
+        "Rice",
+        "Curry",
+        "Water",
+        "Milk, meat, egg"
+      ],
+      "visual": "Pictures of rice, curry, water, milk, meat, egg arranged in a row",
+      "notes": "We eat different kinds of food. They help us grow and stay healthy."
+    },
+    {
+      "layout": "bullets",
+      "title": "Food Words",
+      "bullets": [
+        "rice",
+        "curry",
+        "water",
+        "milk",
+        "meat",
+        "egg"
+      ],
+      "visual": "Each word with a matching picture",
+      "notes": "Let's practice reading these food words. Point to each one as we say it."
+    },
+    {
+      "layout": "section",
+      "title": "At a Party",
+      "notes": "Now we will read a short story about children at a party."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Do They Eat?",
+      "bullets": [
+        "Dipu eats rice and curry.",
+        "Mina drinks juice.",
+        "Padam eats an egg.",
+        "Sunita drinks milk.",
+        "I like all of them."
+      ],
+      "visual": "Illustration of children at a party with food items",
+      "notes": "Listen to what each child eats. Dipu likes rice and curry. Mina drinks juice. Padam eats an egg. Sunita drinks milk."
+    },
+    {
+      "layout": "two_column",
+      "title": "My Favorite Foods",
+      "columns": [
+        [
+          "Write three sentences about your favorite foods:",
+          "1. _______________________",
+          "2. _______________________",
+          "3. _______________________"
+        ],
+        [
+          "Example:",
+          "I like rice and curry.",
+          "I drink milk.",
+          "I eat eggs."
+        ]
+      ],
+      "visual": "A child writing with a pencil",
+      "notes": "Now it's your turn. Write three sentences about what you like to eat."
+    },
+    {
+      "layout": "bullets",
+      "title": "Word Scramble",
+      "bullets": [
+        "geg → egg",
+        "wetar → water",
+        "maet → meat",
+        "crruy → curry",
+        "rcie → rice",
+        "mlik → milk"
+      ],
+      "visual": "Scrambled letters next to correct words",
+      "notes": "Let's unscramble these food words. Can you match them?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer the Questions",
+      "bullets": [
+        "1. What does Dipu eat?",
+        "   → Rice and curry.",
+        "2. Who drinks water?",
+        "   → (Not mentioned in story)",
+        "3. What does Padam eat?",
+        "   → An egg."
+      ],
+      "visual": "Question marks with children thinking",
+      "notes": "Let's answer questions about the story. Dipu eats rice and curry. Padam eats an egg. Who drinks water? It's not in the story."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "We eat many foods.",
+        "Rice and curry are common.",
+        "Foods keep us healthy.",
+        "Practice reading and writing food words."
+      ],
+      "visual": "A happy child eating a meal",
+      "notes": "Today we learned about foods, especially rice and curry. Remember to eat healthy foods."
+    },
+    {
+      "layout": "closing",
+      "title": "Goodbye!",
+      "bullets": [
+        "Keep learning and stay healthy!"
+      ],
+      "notes": "Great job today! We learned about rice and curry, and other foods. Practice reading and writing at home."
+    }
+  ]
+}

@@ -53,6 +53,11 @@ def load_config(path: Path) -> dict:
         # "raw"     = build slides straight from the PDF text (~70% fewer
         #             tokens, skips Stage 2, no standalone core-content files).
         "slides_source": "content",
+        # OCR / PDF segmentation.
+        "ocr_language": "eng+nep",   # mixed default; degrades to eng if nep pack absent
+        "ocr_dpi": 300,
+        "fallback_pages_per_unit": 16,
+        "outline_pdf_pages": 12,
     }
     if path.exists():
         defaults.update(json.loads(path.read_text(encoding="utf-8")))

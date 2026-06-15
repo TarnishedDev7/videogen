@@ -1,0 +1,131 @@
+{
+  "title": "Assessment 6 – Listening, Speaking, Reading, and Writing",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#1E90FF",
+    "accent": "#FFD700",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 6. The deck covers listening comprehension (tick correct picture), speaking (say where things are), writing (write three sentences about a picture), reading comprehension (read a passage about a reading room and answer questions), and a colouring activity. Use a bright, child-friendly theme with blue primary and gold accent. Slides: Title, Listening, Speaking, Writing, Reading Passage, Comprehension Q1, Comprehension Q2, Comprehension Q3, Comprehension Q4, Closing.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 6",
+      "subtitle": "Listening, Speaking, Reading, and Writing",
+      "visual": "Children in a colourful classroom with books and pictures",
+      "notes": "Welcome to Assessment 6. Today we will practice listening, speaking, reading, and writing. Let's have fun!"
+    },
+    {
+      "layout": "bullets",
+      "title": "1. Listen and Tick",
+      "bullets": [
+        "Your teacher will say a word.",
+        "Look at the pictures.",
+        "Tick (√) the correct picture."
+      ],
+      "visual": "Two pictures side by side (e.g., cat and dog) with a tick under one",
+      "notes": "Listen carefully to your teacher. Then put a tick under the picture that matches the word."
+    },
+    {
+      "layout": "bullets",
+      "title": "2. Say Where Things Are",
+      "bullets": [
+        "Look at a picture.",
+        "Tell where objects are.",
+        "Use words like: on, in, under, next to."
+      ],
+      "visual": "A room with a ball on a table, a cat under a chair, and a book in a bag",
+      "notes": "Practice saying where things are. For example, 'The ball is on the table.'"
+    },
+    {
+      "layout": "bullets",
+      "title": "3. Write Three Sentences",
+      "bullets": [
+        "Look at the picture above.",
+        "Write three sentences about it.",
+        "Describe what you see."
+      ],
+      "visual": "A colourful picture of a park with children playing",
+      "notes": "Use your own words to write three sentences. Tell what is happening in the picture."
+    },
+    {
+      "layout": "bullets",
+      "title": "4. Read and Answer",
+      "bullets": [
+        "Read the passage carefully.",
+        "Then answer the questions.",
+        "Look back at the text for help."
+      ],
+      "visual": "A child reading a book with a thought bubble showing the passage",
+      "notes": "Read the passage about the reading room. Then answer the questions that follow."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Reading Room",
+      "bullets": [
+        "This is my reading room.",
+        "The room is big and colourful.",
+        "There are pictures on the wall.",
+        "There are books in the rack.",
+        "I read story books."
+      ],
+      "visual": "A bright room with bookshelves, pictures on the wall, and a child reading",
+      "notes": "Let's read together. This passage describes a reading room. Point to each sentence as we read."
+    },
+    {
+      "layout": "two_column",
+      "title": "Question a: Is the room big?",
+      "columns": [
+        [
+          "Yes, the room is big."
+        ],
+        [
+          "The passage says: 'The room is big.'"
+        ]
+      ],
+      "visual": "A big room with many books and a smiling child",
+      "notes": "The answer is yes. The passage tells us the room is big."
+    },
+    {
+      "layout": "two_column",
+      "title": "Question b: Where are the pictures?",
+      "columns": [
+        [
+          "The pictures are on the wall."
+        ],
+        [
+          "The passage says: 'There are pictures on the wall.'"
+        ]
+      ],
+      "visual": "A wall with colourful pictures",
+      "notes": "The pictures are on the wall. Look for the sentence in the passage."
+    },
+    {
+      "layout": "two_column",
+      "title": "Question c: Where are the books?",
+      "columns": [
+        [
+          "The books are on a rack."
+        ],
+        [
+          "The passage says: 'There are books in the rack.'"
+        ]
+      ],
+      "visual": "A bookshelf (rack) filled with books",
+      "notes": "The books are on a rack. In the passage, it says 'in the rack'."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We listened and ticked pictures.",
+        "We said where things are.",
+        "We wrote sentences about a picture.",
+        "We read and answered questions about a reading room."
+      ],
+      "visual": "Children cheering with colourful stars",
+      "notes": "Today we practiced many skills. You listened, spoke, wrote, and read. Well done! Now you can colour the picture of the reading room."
+    }
+  ]
+}

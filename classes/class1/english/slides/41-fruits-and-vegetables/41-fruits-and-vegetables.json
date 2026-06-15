@@ -1,0 +1,141 @@
+{
+  "title": "Fruits and Vegetables",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide educational deck for Grade 1 English on the topic 'Fruits and Vegetables'. Use a bright, child-friendly theme with green primary and orange accent colors, light yellow background, and dark text. The deck includes a title slide, a slide on why fruits are good for health, a slide listing common fruits with pictures, a section on the papaya tree, a reading comprehension slide, a writing activity slide, a slide on vegetables, a comparison of fruits and vegetables, a summary, and a closing slide. Keep language simple and age-appropriate.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Fruits and Vegetables",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful basket filled with various fruits and vegetables",
+      "notes": "Welcome, class! Today we will learn about fruits and vegetables. They are delicious and good for our health."
+    },
+    {
+      "layout": "bullets",
+      "title": "Why Are Fruits Good for Us?",
+      "bullets": [
+        "Fruits are good for health.",
+        "They give us energy.",
+        "They help us grow strong.",
+        "There are many different fruits."
+      ],
+      "visual": "A happy child eating an apple",
+      "notes": "Fruits are very important for our body. They make us healthy and strong. Let's learn about some common fruits."
+    },
+    {
+      "layout": "two_column",
+      "title": "Common Fruits",
+      "columns": [
+        [
+          "grapes",
+          "banana",
+          "papaya"
+        ],
+        [
+          "apple",
+          "mango",
+          "coconut"
+        ]
+      ],
+      "visual": "Pictures of each fruit: grapes, banana, papaya, apple, mango, coconut",
+      "notes": "Look at these fruits. Can you name them? We have grapes, banana, papaya, apple, mango, and coconut. They all taste different and are good for you."
+    },
+    {
+      "layout": "section",
+      "title": "The Papaya Tree",
+      "notes": "Now let's read about a special fruit tree - the papaya tree. We will answer some questions about it."
+    },
+    {
+      "layout": "bullets",
+      "title": "About the Papaya Tree",
+      "bullets": [
+        "This is a papaya tree.",
+        "The tree is tall.",
+        "The tree has four papayas.",
+        "Papayas are green and yellow.",
+        "I like papayas."
+      ],
+      "visual": "A tall papaya tree with four papayas hanging",
+      "notes": "Read these sentences about the papaya tree. The tree is tall and has four papayas. Papayas are green and yellow. Do you like papayas?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Answer These Questions",
+      "bullets": [
+        "1. What tree is this?",
+        "2. Is the tree tall?",
+        "3. How many papayas does the tree have?",
+        "4. What colour are papayas?"
+      ],
+      "visual": "The same papaya tree picture",
+      "notes": "Let's answer these questions together. What tree is this? Yes, it's a papaya tree. Is the tree tall? Yes, it is tall. How many papayas? Four. What color? Green and yellow."
+    },
+    {
+      "layout": "two_column",
+      "title": "Write Three Sentences",
+      "columns": [
+        [
+          "Look at the picture.",
+          "Write three sentences about it."
+        ],
+        [
+          "Example: This is a papaya tree.",
+          "The tree is tall.",
+          "It has four papayas."
+        ]
+      ],
+      "visual": "The papaya tree picture",
+      "notes": "Now it's your turn. Look at the picture of the papaya tree and write three sentences about it. You can use the example to help you."
+    },
+    {
+      "layout": "bullets",
+      "title": "Vegetables Are Good Too!",
+      "bullets": [
+        "Vegetables are also good for health.",
+        "They help us stay strong.",
+        "Examples: carrots, broccoli, tomatoes.",
+        "Eat fruits and vegetables every day!"
+      ],
+      "visual": "A plate with a variety of vegetables",
+      "notes": "Just like fruits, vegetables are very healthy. Carrots, broccoli, and tomatoes are some examples. Try to eat both fruits and vegetables every day."
+    },
+    {
+      "layout": "two_column",
+      "title": "Fruits vs Vegetables",
+      "columns": [
+        [
+          "Fruits:",
+          "Sweet or sour",
+          "Eaten raw",
+          "Examples: apple, banana"
+        ],
+        [
+          "Vegetables:",
+          "Less sweet",
+          "Often cooked",
+          "Examples: carrot, broccoli"
+        ]
+      ],
+      "visual": "A split image: left side fruits, right side vegetables",
+      "notes": "Fruits and vegetables are both healthy, but they are different. Fruits are often sweet and eaten raw. Vegetables are less sweet and sometimes cooked. Can you name more examples?"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "Fruits and vegetables are good for health.",
+        "We learned about common fruits.",
+        "We read about the papaya tree.",
+        "We wrote sentences about a picture.",
+        "Remember to eat healthy every day!"
+      ],
+      "notes": "Today we learned that fruits and vegetables are good for us. We named fruits, read about the papaya tree, answered questions, and wrote sentences. Keep eating healthy and practicing your English. See you next time!"
+    }
+  ]
+}

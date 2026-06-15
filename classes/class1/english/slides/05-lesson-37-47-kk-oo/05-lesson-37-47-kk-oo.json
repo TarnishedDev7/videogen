@@ -1,0 +1,118 @@
+{
+  "title": "English Grade 1: Letters Kk to Oo",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6B35",
+    "accent": "#004E89",
+    "background": "#FFF4E6",
+    "text": "#1A1A1A"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English covering letters Kk through Oo. The theme uses warm orange and blue on a light background. Slides include: title, introduction to Kk, words with Kk, letter Ll, words with Ll, letter Mm, words with Mm, letter Nn, letter Oo, and a closing review. Each slide features simple visuals like letter shapes and word illustrations. Speaker notes guide the teacher to say the sounds and words.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Letters Kk to Oo",
+      "subtitle": "English – Grade 1",
+      "visual": "A colorful alphabet chart showing K, L, M, N, O with corresponding pictures (kite, lamp, monkey, nose, orange)",
+      "notes": "Welcome, class! Today we will learn the letters K, L, M, N, and O. Let's say their sounds and words together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Kk",
+      "bullets": [
+        "Kk says /k/ as in kite",
+        "Words: kite, key, kettle",
+        "Other words: kid, bike, chick, jackal, back"
+      ],
+      "visual": "A large uppercase K and lowercase k, with pictures of a kite, key, and kettle",
+      "notes": "Let's practice the K sound. Kite starts with K. Can you say 'kite'? Good! Now say 'key' and 'kettle'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Words with Kk",
+      "bullets": [
+        "Read: kid, bike, chick, jackal, back",
+        "Copy: kid, bike, chick, jackal, back"
+      ],
+      "visual": "Pictures of a kid, a bike, a chick, a jackal, and a back",
+      "notes": "Let's read these words together. Point to each word and say it. Then we will copy them in our notebooks."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Ll",
+      "bullets": [
+        "Ll says /l/ as in lamp",
+        "Words: lamp, leaf, lion",
+        "Other words: leg, ball, hill, flag"
+      ],
+      "visual": "A large uppercase L and lowercase l, with pictures of a lamp, leaf, and lion",
+      "notes": "Now let's learn L. Lamp starts with L. Can you say 'lamp'? Great! Now say 'leaf' and 'lion'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Words with Ll",
+      "bullets": [
+        "Read: leg, ball, hill, leaf, flag",
+        "Copy: leg, ball, hill, leaf, flag"
+      ],
+      "visual": "Pictures of a leg, a ball, a hill, a leaf, and a flag",
+      "notes": "Let's read these L words. Point and say each one. Then we will copy them."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Mm",
+      "bullets": [
+        "Mm says /m/ as in monkey",
+        "Words: man, monkey, mango",
+        "Other words: milk, jam, mill, make"
+      ],
+      "visual": "A large uppercase M and lowercase m, with pictures of a man, monkey, and mango",
+      "notes": "Now letter M. Monkey starts with M. Say 'monkey'! Also 'man' and 'mango'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Words with Mm",
+      "bullets": [
+        "Read: milk, jam, mill, make",
+        "Copy: milk, jam, mill, make"
+      ],
+      "visual": "Pictures of milk, jam, a mill, and a hand making something",
+      "notes": "Let's read these M words. Then copy them. Remember, M makes the /m/ sound."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Nn",
+      "bullets": [
+        "Nn says /n/ as in nose",
+        "Words: nose, nest, nurse",
+        "Other words: nail, man, hen, hand, fan"
+      ],
+      "visual": "A large uppercase N and lowercase n, with pictures of a nose, nest, and nurse",
+      "notes": "Now letter N. Nose starts with N. Say 'nose'! Also 'nest' and 'nurse'."
+    },
+    {
+      "layout": "bullets",
+      "title": "Letter Oo",
+      "bullets": [
+        "Oo says /o/ as in orange",
+        "Words: orange, onion, owl",
+        "Other words: lion, god, doll, book, dog"
+      ],
+      "visual": "A large uppercase O and lowercase o, with pictures of an orange, onion, and owl",
+      "notes": "Last new letter: O. Orange starts with O. Say 'orange'! Also 'onion' and 'owl'."
+    },
+    {
+      "layout": "closing",
+      "title": "Review: Kk to Oo",
+      "bullets": [
+        "Kk: kite, key, kettle",
+        "Ll: lamp, leaf, lion",
+        "Mm: man, monkey, mango",
+        "Nn: nose, nest, nurse",
+        "Oo: orange, onion, owl"
+      ],
+      "visual": "A grid of all five letters with their picture cues",
+      "notes": "Great job today! We learned K, L, M, N, and O. Let's say the sounds one more time: K, L, M, N, O. Keep practicing at home!"
+    }
+  ]
+}

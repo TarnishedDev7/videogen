@@ -1,0 +1,132 @@
+{
+  "title": "English Assessment 2 Review",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a presentation for Grade 1 English students reviewing Assessment 2. The theme is bright and playful with blue and orange accents. Slides cover: title, alphabet review, vocabulary with pictures, word-picture matching, reading words, writing Aa to Zz, and a closing recap. Use simple language and engaging visuals like letters, animals, and objects.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "English Assessment 2",
+      "subtitle": "Grade 1 - Let's Review!",
+      "visual": "A colorful border with letters A-Z and cute animals like a cat and dog.",
+      "notes": "Welcome, everyone! Today we will review what we learned in Assessment 2. We will practice letters, words, and matching pictures."
+    },
+    {
+      "layout": "bullets",
+      "title": "Alphabet Review",
+      "bullets": [
+        "Listen, point and say the letters: Aa, Bb, Cc...",
+        "All 26 letters from A to Z",
+        "Practice saying each letter sound",
+        "Point to the letter when you hear it"
+      ],
+      "visual": "A large alphabet chart with uppercase and lowercase letters.",
+      "notes": "Let's say the alphabet together. Point to each letter as we say it. Can you find the letter 'Ss'? Good!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Vocabulary Words",
+      "columns": [
+        [
+          "Carrot",
+          "Yak",
+          "Rose",
+          "Vase",
+          "Lamp",
+          "Ice-cream"
+        ],
+        [
+          "Duck",
+          "Frog",
+          "Sun",
+          "Radish",
+          "Wolf",
+          "Owl"
+        ]
+      ],
+      "visual": "Pictures of each item: carrot, yak, rose, vase, lamp, ice-cream, duck, frog, sun, radish, wolf, owl.",
+      "notes": "Listen and point to the word I say. For example, 'Carrot' - point to the carrot picture. Let's practice all the words."
+    },
+    {
+      "layout": "two_column",
+      "title": "More Vocabulary",
+      "columns": [
+        [
+          "Well",
+          "Rabbit",
+          "Monkey",
+          "Kettle",
+          "Horse",
+          "Cab"
+        ],
+        [
+          "Elephant",
+          "Xerox",
+          "Leaf",
+          "Vase",
+          "Nest",
+          "Goat"
+        ]
+      ],
+      "visual": "Pictures: well, rabbit, monkey, kettle, horse, cab, elephant, xerox machine, leaf, vase, nest, goat.",
+      "notes": "Here are more words. Point to the picture that matches the word. For 'Rabbit', find the rabbit. Great job!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Match Words with Pictures",
+      "bullets": [
+        "Match 'Leaf' to a picture of a leaf",
+        "Match 'Vase' to a picture of a vase",
+        "Match 'Nest' to a picture of a nest",
+        "Match 'Goat' to a picture of a goat"
+      ],
+      "visual": "Four pictures: leaf, vase, nest, goat. Lines connecting to words.",
+      "notes": "Now we will match words to pictures. Look at the word 'Leaf' - which picture shows a leaf? Yes, the green one! Let's do the same for vase, nest, and goat."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read the Words",
+      "bullets": [
+        "toy, yellow, taxi, water, crow, cab",
+        "train, queen, doll, lion, hen, meal",
+        "jackal, beak, ghee, ink, dice, child",
+        "high, hat"
+      ],
+      "visual": "Word cards with simple illustrations for each word.",
+      "notes": "Let's read these words together. Point to each word and say it aloud. For example, 'toy' - like a toy car. Ready? Let's go!"
+    },
+    {
+      "layout": "section",
+      "title": "Writing Practice: Aa to Zz",
+      "notes": "Now we will practice writing all the letters from A to Z. Remember to start at the top and go down. Let's write uppercase and lowercase."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write from Aa to Zz",
+      "bullets": [
+        "Write uppercase A, then lowercase a",
+        "Continue through the alphabet",
+        "Use proper letter formation",
+        "Practice each letter neatly"
+      ],
+      "visual": "Dotted alphabet lines showing Aa, Bb, Cc... with arrows for stroke order.",
+      "notes": "Take out your pencils. We will write each letter pair: big A and small a. Follow the arrows. Let's start with Aa, then Bb, all the way to Zz."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We reviewed all letters A-Z",
+        "We learned new words and matched them to pictures",
+        "We practiced reading and writing"
+      ],
+      "visual": "A star or trophy with the words 'Well Done!'",
+      "notes": "You did an excellent job today! We reviewed the alphabet, vocabulary, matching, reading, and writing. Keep practicing at home. See you next time!"
+    }
+  ]
+}

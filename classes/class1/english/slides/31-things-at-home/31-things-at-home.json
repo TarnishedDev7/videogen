@@ -1,0 +1,134 @@
+{
+  "title": "Things at Home",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English students on the topic 'Things at Home'. Use a clean, colorful theme with primary blue and accent orange. Slides include: title, talk about the picture, make words (clock, mirror, fan, table, bed), reading room passage, comprehension questions, writing sentences, and a recap. Keep language simple and visuals child-friendly.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Things at Home",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful illustration of a living room with clock, mirror, fan, table, and bed",
+      "notes": "Welcome, students! Today we will learn about things we find at home. Look at the picture and name the objects you see."
+    },
+    {
+      "layout": "bullets",
+      "title": "Talk About the Picture",
+      "bullets": [
+        "What do you see in the picture?",
+        "Point to the clock, mirror, fan, table, and bed.",
+        "Say each word aloud.",
+        "Describe the colors and shapes."
+      ],
+      "visual": "Same picture as title slide with labels for each object",
+      "notes": "Let's look at the picture together. Can you find the clock? The mirror? The fan? The table? The bed? Great job!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Make Words",
+      "columns": [
+        [
+          "cl o ck",
+          "m i r r o r",
+          "f a n",
+          "t a b l e",
+          "b e d"
+        ],
+        [
+          "clock",
+          "mirror",
+          "fan",
+          "table",
+          "bed"
+        ]
+      ],
+      "visual": "Each word with missing letters on left, completed on right. Use images of each object.",
+      "notes": "Now let's spell the words. I will say a word, and you help me fill in the missing letters. For example, c-l-o-c-k spells clock."
+    },
+    {
+      "layout": "section",
+      "title": "My Reading Room",
+      "notes": "Let's read a short passage about a reading room. Follow along as I read."
+    },
+    {
+      "layout": "bullets",
+      "title": "My Reading Room",
+      "bullets": [
+        "This is my reading room.",
+        "The room is big.",
+        "It is very colourful.",
+        "There are pictures on the wall.",
+        "There are books in the rack."
+      ],
+      "visual": "An illustration of a colorful reading room with pictures on the wall and books on a rack",
+      "notes": "Read the sentences with me. Point to the pictures and the books in the image. The room is big and colourful."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read and Answer",
+      "bullets": [
+        "1. Is the room big?",
+        "2. Where are the pictures?",
+        "3. Where are the books?",
+        "4. What do I read?"
+      ],
+      "visual": "A child reading in a colorful room",
+      "notes": "Now let's answer the questions. Is the room big? Yes, it is big. Where are the pictures? On the wall. Where are the books? In the rack. What do I read? Books."
+    },
+    {
+      "layout": "two_column",
+      "title": "Answers",
+      "columns": [
+        [
+          "1. Yes, the room is big.",
+          "2. The pictures are on the wall.",
+          "3. The books are on a rack.",
+          "4. I read books."
+        ],
+        [
+          "Hint: Look at the passage."
+        ]
+      ],
+      "visual": "Check marks next to correct answers",
+      "notes": "Here are the answers. Check your work. The room is big. Pictures are on the wall. Books are on a rack. I read books."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "1. This is my ________.",
+        "2. The room is ________.",
+        "3. There are ________ on the wall."
+      ],
+      "visual": "A blank notebook with pencil",
+      "notes": "Let's write three sentences about your own room. Fill in the blanks. For example: This is my bedroom. The room is small. There are posters on the wall."
+    },
+    {
+      "layout": "bullets",
+      "title": "Things at Home Recap",
+      "bullets": [
+        "We learned words: clock, mirror, fan, table, bed.",
+        "We read about a reading room.",
+        "We answered questions about the room.",
+        "We wrote sentences about our own room."
+      ],
+      "visual": "All five objects (clock, mirror, fan, table, bed) in a row",
+      "notes": "Today we learned many things. We can name objects at home, read a passage, answer questions, and write sentences. Great work!"
+    },
+    {
+      "layout": "closing",
+      "title": "Good Job!",
+      "bullets": [
+        "Practice saying the words at home.",
+        "Read the passage to your family.",
+        "Draw your own reading room."
+      ],
+      "notes": "You did a wonderful job today. Keep practicing the words and reading. Next time we will learn more about things around us."
+    }
+  ]
+}

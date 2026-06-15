@@ -34,7 +34,13 @@ except ImportError as e:  # pragma: no cover
 
 
 def _norm(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    """Casefold + collapse to word characters, Unicode-aware.
+
+    Uses ``\\w`` (not ``[a-z0-9]``) so non-Latin scripts survive — Devanagari
+    titles in Nepali books would otherwise normalise to an empty string and
+    never match in the body. For ASCII text the result is unchanged.
+    """
+    return re.sub(r"[\W_]+", " ", s.casefold(), flags=re.UNICODE).strip()
 
 
 def open_pdf(path):
@@ -86,8 +92,58 @@ def needs_ocr(doc, min_total_chars: int = 200) -> bool:
     return True
 
 
-def enable_ocr(doc, work_dir, language: str = "eng", dpi: int = 300) -> None:
-    """Turn on transparent, cached OCR for `doc`. Raises if Tesseract is missing."""
+_DEVANAGARI = (0x0900, 0x097F)
+_COMMON_EN = {"the", "and", "of", "to", "in", "is", "for", "on", "with", "as",
+              "are", "this", "that", "page", "grade", "book", "name", "an",
+              "at", "it", "or", "be", "by", "we", "you", "they", "school"}
+
+
+def _script_counts(text: str) -> tuple[int, int]:
+    """Return (Devanagari code points, ASCII letters) in `text`."""
+    dev = asc = 0
+    for ch in text:
+        o = ord(ch)
+        if _DEVANAGARI[0] <= o <= _DEVANAGARI[1]:
+            dev += 1
+        elif ch.isascii() and ch.isalpha():
+            asc += 1
+    return dev, asc
+
+
+def text_layer_garbled(doc, sample_pages: int = 6) -> bool:
+    """True if the PDF *has* a text layer but it is unusable gibberish.
+
+    Catches legacy Devanagari font encodings (Preeti/Kantipur etc.) that store
+    Nepali as remapped ASCII bytes: ``get_text()`` returns symbol-heavy nonsense
+    that is not real text, so such books must be OCR'd instead of trusting the
+    layer. Returns False for genuine English (real Latin words) and for genuine
+    Unicode Devanagari (which is perfectly usable).
+    """
+    start = min(doc.page_count // 5, 10)   # sample the body, not cover/TOC
+    sample = "\n".join(doc[p].get_text("text")
+                       for p in range(start, min(start + sample_pages, doc.page_count)))
+    if len(sample.strip()) < 100:
+        return False                       # too little to judge; needs_ocr covers empty
+    dev, asc = _script_counts(sample)
+    if dev >= 0.10 * (dev + asc + 1):
+        return False                       # real Devanagari Unicode -> usable
+    words = re.findall(r"[a-z]{2,}", sample.lower())
+    if len(words) < 30:
+        return False                       # not enough Latin words to call it garbage
+    hit_rate = sum(1 for w in words if w in _COMMON_EN) / len(words)
+    return hit_rate < 0.02                 # real English hits common words far more often
+
+
+def enable_ocr(doc, work_dir, language: str = "eng", dpi: int = 300,
+               force: bool = False) -> None:
+    """Turn on transparent, cached OCR for `doc`. Raises if Tesseract is missing.
+
+    `language` is a Tesseract code, optionally a '+'-joined combo (e.g. "eng",
+    "nep", "eng+nep" for a mixed English/Nepali book). `force=True` OCRs every
+    page even when it already has a text layer — needed to re-OCR a digital PDF
+    in another language. The cache lives in a per-language subfolder so switching
+    languages never serves stale text.
+    """
     tessdata = _locate_tesseract()
     if not tessdata or not os.path.isdir(tessdata):
         raise SystemExit(
@@ -95,10 +151,27 @@ def enable_ocr(doc, work_dir, language: str = "eng", dpi: int = 300) -> None:
             "Install it (Windows):  winget install --id UB-Mannheim.TesseractOCR -e\n"
             "then reopen the terminal and re-run."
         )
-    cdir = Path(work_dir) / "ocr"
+    requested = [l for l in language.split("+") if l]
+    present = [l for l in requested
+               if os.path.exists(os.path.join(tessdata, f"{l}.traineddata"))]
+    if not present:
+        raise SystemExit(
+            f"Tesseract has no language data for: {', '.join(requested) or language} "
+            f"(looked in {tessdata}).\n"
+            "Download the matching <lang>.traineddata from "
+            "https://github.com/tesseract-ocr/tessdata and drop it there.\n"
+            "Nepali is 'nep'; for a mixed book use --ocr-lang eng+nep."
+        )
+    if len(present) < len(requested):
+        dropped = [l for l in requested if l not in present]
+        print(f"    note: no OCR language data for {', '.join(dropped)} -> "
+              f"using '{'+'.join(present)}' (install the pack for better results).")
+    language = "+".join(present)
+    safe_lang = re.sub(r"[^a-z0-9]+", "_", language.lower()).strip("_") or "eng"
+    cdir = Path(work_dir) / "ocr" / safe_lang
     cdir.mkdir(parents=True, exist_ok=True)
     _OCR_STATE[id(doc)] = {"dir": cdir, "lang": language, "dpi": dpi,
-                           "tessdata": tessdata, "mem": {}}
+                           "tessdata": tessdata, "mem": {}, "force": force}
 
 
 def _ocr_page(doc, idx: int, st: dict) -> str:
@@ -121,7 +194,9 @@ def _ocr_page(doc, idx: int, st: dict) -> str:
 def page_text(doc, idx: int) -> str:
     raw = doc[idx].get_text("text")
     st = _OCR_STATE.get(id(doc))
-    if st is None or raw.strip():
+    if st is None:
+        return raw
+    if raw.strip() and not st.get("force"):
         return raw
     return _ocr_page(doc, idx, st)
 
@@ -413,6 +488,42 @@ def front_matter_text(doc, pages: int = 14) -> str:
         out.append(f"[[PAGE {p + 1}]]")
         out.append(page_text(doc, p))
     return "\n".join(out)
+
+
+def toc_payload_text(doc, fallback_pages: int = 12) -> str:
+    """Tight payload for the AI outline: the title page (grade/subject/language)
+    plus the detected Table-of-Contents page and its two neighbours (a TOC often
+    spans 2-3 pages). Falls back to the first `fallback_pages` pages when no TOC
+    header is found. Sends far fewer tokens than all of the front matter.
+    """
+    pages = {0}
+    ci = find_contents_page(doc)
+    if ci is not None:
+        pages.update(p for p in (ci, ci + 1, ci + 2) if p < doc.page_count)
+    else:
+        pages.update(range(min(fallback_pages, doc.page_count)))
+    out = []
+    for p in sorted(pages):
+        out.append(f"[[PAGE {p + 1}]]")
+        out.append(page_text(doc, p))
+    return "\n".join(out)
+
+
+def units_cover_book(units, page_count: int) -> bool:
+    """Sanity-check a parsed outline: does it plausibly span the whole book?
+
+    A correct outline has >= 2 units, starts near the front, and covers most of
+    the pages. A mis-parse (e.g. only the tail of a themed multi-page TOC was
+    read) starts deep into the book or covers little — that fails here and tells
+    the caller to fall up to the AI outline.
+    """
+    if not units or len(units) < 2:
+        return False
+    first = units[0]["start_page"]
+    last = units[-1]["end_page"]
+    if first > 0.25 * page_count:
+        return False
+    return (last - first + 1) >= 0.5 * page_count
 
 
 def locate_titles_in_order(doc, titles: list[str], start_idx: int = 0) -> dict[str, int]:

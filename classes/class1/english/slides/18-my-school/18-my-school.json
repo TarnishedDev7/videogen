@@ -1,0 +1,125 @@
+{
+  "title": "My School",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English lesson 'My School'. The theme uses green primary (#4CAF50), orange accent (#FF9800), white background, and dark text. Slides cover: title, commands (stand up, make a line, go out, come here, go there, sit down, look up), family vocabulary (father, mother, sister, brother), matching commands to words, and a closing summary. Use simple language and visuals like children following commands or family pictures.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "My School",
+      "subtitle": "English — Grade 1",
+      "visual": "A cheerful classroom with children at desks and a teacher",
+      "notes": "Welcome to our lesson 'My School'. Today we will learn some commands and words about family."
+    },
+    {
+      "layout": "bullets",
+      "title": "Commands We Use in School",
+      "bullets": [
+        "Stand up.",
+        "Make a line.",
+        "Go out.",
+        "Come here.",
+        "Go there.",
+        "Sit down.",
+        "Look up."
+      ],
+      "visual": "Children demonstrating each command (e.g., standing, lining up)",
+      "notes": "These are commands you hear at school. Let's practice each one. Stand up, make a line, go out, come here, go there, sit down, look up."
+    },
+    {
+      "layout": "section",
+      "title": "Let's Practice Commands",
+      "notes": "Now we will look at pictures and read the commands. Point to the picture and say the command."
+    },
+    {
+      "layout": "two_column",
+      "title": "Come Here / Go There",
+      "columns": [
+        [
+          "Come here."
+        ],
+        [
+          "Go there."
+        ]
+      ],
+      "visual": "Two pictures: one showing a child being called to come near, another showing a child pointing to a distant place",
+      "notes": "Look at the pictures. 'Come here' means move towards me. 'Go there' means move away to a place."
+    },
+    {
+      "layout": "bullets",
+      "title": "More Commands",
+      "bullets": [
+        "Sit down.",
+        "Look up.",
+        "Stand up.",
+        "Make a line."
+      ],
+      "visual": "Illustrations of children sitting, looking up, standing, and forming a line",
+      "notes": "Let's review more commands. Sit down, look up, stand up, make a line. Can you do them?"
+    },
+    {
+      "layout": "section",
+      "title": "My Family",
+      "notes": "Now let's learn about family members. Everyone has a family."
+    },
+    {
+      "layout": "bullets",
+      "title": "Family Members",
+      "bullets": [
+        "This is my father.",
+        "This is my mother.",
+        "This is my sister.",
+        "This is my brother."
+      ],
+      "visual": "A family portrait with father, mother, sister, brother labeled",
+      "notes": "These are words for family. Father is your dad, mother is your mom, sister is a girl sibling, brother is a boy sibling."
+    },
+    {
+      "layout": "two_column",
+      "title": "Match and Write",
+      "columns": [
+        [
+          "Stand",
+          "Sit",
+          "Go",
+          "Come"
+        ],
+        [
+          "there",
+          "here",
+          "up",
+          "down"
+        ]
+      ],
+      "visual": "Lines connecting words: Stand-down, Sit-up, Go-there, Come-here",
+      "notes": "Match the words. Stand goes with down, sit with up, go with there, come with here."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "Point to your father.",
+        "Point to your mother.",
+        "Say 'Sit down'.",
+        "Say 'Come here'."
+      ],
+      "visual": "A teacher pointing to a family picture and giving commands",
+      "notes": "Let's see if you remember. Point to your father, mother. Say 'Sit down' and 'Come here'."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned commands: stand, sit, go, come.",
+        "We learned family words: father, mother, sister, brother.",
+        "Practice at home!"
+      ],
+      "notes": "Today we learned commands and family words. Practice with your family. Goodbye!"
+    }
+  ]
+}

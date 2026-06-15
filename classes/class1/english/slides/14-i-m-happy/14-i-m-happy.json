@@ -1,0 +1,127 @@
+{
+  "title": "I'm Happy",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FFC107",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'I'm Happy'. The theme is cheerful and colorful with green primary and yellow accent. Slides cover emotions (happy, sad, angry, crying), a story about Sunita and her doll, comprehension questions, and a word-making activity. Use simple language and visuals like pictures of children expressing emotions.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "I'm Happy",
+      "subtitle": "English — Grade 1",
+      "visual": "A cheerful child smiling",
+      "notes": "Welcome, class! Today we will learn about feelings and read a story about Sunita and her doll."
+    },
+    {
+      "layout": "bullets",
+      "title": "Feelings",
+      "bullets": [
+        "Happy",
+        "Sad",
+        "Angry",
+        "Crying"
+      ],
+      "visual": "Four pictures: happy face, sad face, angry face, crying face",
+      "notes": "Let's look at these pictures. Can you show me a happy face? A sad face? An angry face? A crying face?"
+    },
+    {
+      "layout": "section",
+      "title": "Story: Sunita's Doll",
+      "notes": "Now we will read a short story about a girl named Sunita and her doll."
+    },
+    {
+      "layout": "bullets",
+      "title": "The Doll Says 'Hello'",
+      "bullets": [
+        "Sunita has a doll.",
+        "The doll says 'Hello'.",
+        "Sunita is happy."
+      ],
+      "visual": "A girl holding a doll that says 'Hello'",
+      "notes": "Sunita has a doll. The doll says 'Hello'. How does Sunita feel? She is happy!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Comprehension Questions",
+      "columns": [
+        [
+          "1. Sunita has a ___.",
+          "a. book",
+          "b. doll",
+          "c. ball"
+        ],
+        [
+          "2. The doll says ___.",
+          "a. hello",
+          "b. hi",
+          "c. bye"
+        ]
+      ],
+      "visual": "Sunita and her doll",
+      "notes": "Let's answer the questions. Number 1: Sunita has a doll. Number 2: The doll says hello."
+    },
+    {
+      "layout": "two_column",
+      "title": "Question 3",
+      "columns": [
+        [
+          "3. Sunita is ___.",
+          "a. sad",
+          "b. happy",
+          "c. angry"
+        ]
+      ],
+      "visual": "Sunita smiling",
+      "notes": "Number 3: Sunita is happy. She is not sad or angry."
+    },
+    {
+      "layout": "bullets",
+      "title": "Make Words",
+      "bullets": [
+        "f u n",
+        "s a d",
+        "h a p p y",
+        "a n g r y",
+        "c r y"
+      ],
+      "visual": "Scrambled letters: f, u, n; s, a, d; h, a, p, p, y; a, n, g, r, y; c, r, y",
+      "notes": "Let's make words from these letters. What word can you make with f-u-n? Fun! With s-a-d? Sad! With h-a-p-p-y? Happy! With a-n-g-r-y? Angry! With c-r-y? Cry!"
+    },
+    {
+      "layout": "bullets",
+      "title": "More Words",
+      "bullets": [
+        "s h e",
+        "h e",
+        "d o l l",
+        "h e l l o"
+      ],
+      "visual": "Letters: s, h, e; h, e; d, o, l, l; h, e, l, l, o",
+      "notes": "Can you make these words? She, he, doll, hello."
+    },
+    {
+      "layout": "bullets",
+      "title": "Summary",
+      "bullets": [
+        "We learned feelings: happy, sad, angry, crying.",
+        "We read about Sunita and her doll.",
+        "Sunita is happy because her doll says 'Hello'."
+      ],
+      "visual": "A collage of emotions and Sunita with doll",
+      "notes": "Today we learned about feelings. We read that Sunita is happy because her doll says hello. Remember, it's good to express your feelings!"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "Keep practicing your feelings words.",
+        "Read the story again at home."
+      ],
+      "notes": "You did a wonderful job today! Practice making words and talking about feelings. See you next time!"
+    }
+  ]
+}

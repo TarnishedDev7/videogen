@@ -1,0 +1,118 @@
+{
+  "title": "Communication Technology and Market",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 English students about Communication Technology and Market. The theme is bright and friendly with green and orange accents. Slides include: title, jobs of people (farmer, teacher, porter, doctor, driver), communication tools, market, and a closing summary. Use simple language and pictures.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Communication Technology and Market",
+      "subtitle": "English — Grade 1",
+      "visual": "A collage of a farmer, teacher, porter, doctor, driver, and a mobile phone",
+      "notes": "Welcome to today's lesson. We will learn about different jobs, how people communicate, and what a market is."
+    },
+    {
+      "layout": "bullets",
+      "title": "People and Their Jobs",
+      "bullets": [
+        "Ramu is a farmer. He grows crops.",
+        "Sunita is a teacher. She teaches in a school.",
+        "Dal is a porter. He carries goods.",
+        "Prema is a doctor. She works in a hospital.",
+        "Binod is a driver. He drives a bus."
+      ],
+      "visual": "Pictures of a farmer, teacher, porter, doctor, and driver",
+      "notes": "Let's meet Ramu, Sunita, Dal, Prema, and Binod. Each one has a different job. Can you tell what each person does?"
+    },
+    {
+      "layout": "section",
+      "title": "Communication Technology",
+      "notes": "Now we will talk about how people share information and talk to each other using technology."
+    },
+    {
+      "layout": "bullets",
+      "title": "Ways to Communicate",
+      "bullets": [
+        "Telephone: talk to someone far away",
+        "Mobile phone: call or send messages",
+        "Internet: video calls, emails",
+        "Radio: listen to news and music",
+        "Television: watch shows and news"
+      ],
+      "visual": "Icons of a telephone, mobile phone, computer, radio, and TV",
+      "notes": "Communication technology helps us talk to people who are not near us. We can use phones, the internet, radio, and TV."
+    },
+    {
+      "layout": "bullets",
+      "title": "How Technology Helps",
+      "bullets": [
+        "Talk to family and friends far away",
+        "Learn new things from videos",
+        "Get news from around the world",
+        "Send messages quickly"
+      ],
+      "visual": "A child video calling grandparents on a tablet",
+      "notes": "With communication technology, we can stay connected with loved ones and learn about the world."
+    },
+    {
+      "layout": "section",
+      "title": "The Market",
+      "notes": "A market is a place where people buy and sell things. Let's learn about it."
+    },
+    {
+      "layout": "bullets",
+      "title": "What is a Market?",
+      "bullets": [
+        "A place to buy and sell goods",
+        "Farmers sell crops",
+        "Shopkeepers sell clothes, toys, food",
+        "People go to market to shop"
+      ],
+      "visual": "A colorful market scene with stalls and people shopping",
+      "notes": "In a market, you can find many things. Farmers sell vegetables, and shopkeepers sell toys and clothes."
+    },
+    {
+      "layout": "two_column",
+      "title": "Jobs and the Market",
+      "columns": [
+        [
+          "Farmer grows crops",
+          "Porter carries goods",
+          "Driver transports goods"
+        ],
+        [
+          "Crops sold at market",
+          "Goods reach shops",
+          "Goods reach market"
+        ]
+      ],
+      "visual": "Arrows connecting farmer to market, porter to shop, driver to market",
+      "notes": "Many jobs help bring goods to the market. Farmers grow food, porters carry it, and drivers transport it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Review: What We Learned",
+      "bullets": [
+        "Different people have different jobs",
+        "Communication technology helps us talk and learn",
+        "A market is where we buy and sell things",
+        "Workers help bring goods to market"
+      ],
+      "visual": "Icons of a farmer, phone, and market stall",
+      "notes": "Let's remember: we learned about jobs, communication tools, and the market. All these are important in our daily life."
+    },
+    {
+      "layout": "closing",
+      "title": "Thank You!",
+      "bullets": [
+        "Keep learning and exploring!"
+      ],
+      "notes": "Great job today! We learned about people's jobs, how we communicate, and what a market is. See you next time!"
+    }
+  ]
+}

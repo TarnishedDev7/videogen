@@ -1,0 +1,136 @@
+{
+  "title": "I Can Jump",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#FF6B35",
+    "accent": "#004E89",
+    "background": "#FFF4E6",
+    "text": "#1A1A1A"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English lesson 'I Can Jump'. The theme uses orange primary, blue accent, warm background. Slides: title, 'can' and 'can't' examples, monkey story, comprehension questions, writing activity, recap, and closing. Use simple language, bright visuals of children and animals doing actions.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "I Can Jump",
+      "subtitle": "English — Grade 1",
+      "visual": "A cartoon child jumping with a smile, bright background",
+      "notes": "Welcome, class! Today we will learn how to talk about things we can and can't do. Look at the title: 'I Can Jump'. Let's read it together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Can and Can't",
+      "bullets": [
+        "I can jump.",
+        "I can climb.",
+        "I can't fly.",
+        "I can't dig."
+      ],
+      "visual": "Four panels: child jumping, child climbing, child with wings crossed out, child with shovel crossed out",
+      "notes": "Let's look at these pictures. Read with me: 'I can jump. I can climb. I can't fly. I can't dig.' Can means you are able to do something. Can't means you are not able to do it."
+    },
+    {
+      "layout": "two_column",
+      "title": "Hari and Sunita",
+      "columns": [
+        [
+          "Hari can sing.",
+          "He can't dance."
+        ],
+        [
+          "Sunita can read.",
+          "She can't draw."
+        ]
+      ],
+      "visual": "Two children: boy singing, girl reading, with check and cross marks",
+      "notes": "Here are Hari and Sunita. Hari can sing but he can't dance. Sunita can read but she can't draw. What can you do? What can't you do?"
+    },
+    {
+      "layout": "section",
+      "title": "The Monkey",
+      "notes": "Now let's read about a monkey. This monkey can do some things and can't do others."
+    },
+    {
+      "layout": "bullets",
+      "title": "About the Monkey",
+      "bullets": [
+        "This is a monkey.",
+        "It has a long tail.",
+        "It can jump.",
+        "It can't swim."
+      ],
+      "visual": "A cartoon monkey with a long tail, jumping, and a crossed-out swimming pool",
+      "notes": "Look at the monkey. It has a long tail. It can jump, but it can't swim. Can you jump? Can you swim?"
+    },
+    {
+      "layout": "bullets",
+      "title": "Comprehension Questions",
+      "bullets": [
+        "1. This is a ______.",
+        "   a. cat   b. bird   c. monkey",
+        "2. It has a long ______.",
+        "   a. tail   b. ear   c. nose",
+        "3. It can ______.",
+        "   a. sleep   b. jump   c. walk"
+      ],
+      "visual": "Three multiple-choice questions with pictures: monkey, tail, jumping monkey",
+      "notes": "Let's answer these questions together. Number 1: This is a...? Yes, a monkey. Number 2: It has a long...? Tail. Number 3: It can...? Jump. Good job!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Can or Can't?",
+      "columns": [
+        [
+          "walk",
+          "fly",
+          "read",
+          "drive",
+          "jump",
+          "cook"
+        ],
+        [
+          "I can",
+          "I can't",
+          "I can",
+          "I can't",
+          "I can",
+          "I can't"
+        ]
+      ],
+      "visual": "Icons for each action: walking, flying, reading, driving, jumping, cooking",
+      "notes": "Let's practice. For each word, say 'I can' or 'I can't'. Walk: I can walk. Fly: I can't fly. Read: I can read. Drive: I can't drive. Jump: I can jump. Cook: I can't cook. Great!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Write What You Can and Can't Do",
+      "bullets": [
+        "I can ________.",
+        "I can't ________.",
+        "I can ________.",
+        "I can't ________."
+      ],
+      "visual": "A child writing at a desk with thought bubbles showing actions",
+      "notes": "Now it's your turn. Write two things you can do and two things you can't do. For example: I can run. I can't fly. Share with a friend."
+    },
+    {
+      "layout": "bullets",
+      "title": "Recap",
+      "bullets": [
+        "We use 'can' to say we are able.",
+        "We use 'can't' to say we are not able.",
+        "Example: I can jump. I can't fly.",
+        "The monkey can jump but can't swim."
+      ],
+      "visual": "Summary icons: thumbs up for can, thumbs down for can't, monkey jumping",
+      "notes": "Let's remember: 'can' means you can do something. 'can't' means you cannot. We learned about Hari, Sunita, and the monkey. Practice at home!"
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "You learned to say what you can and can't do."
+      ],
+      "visual": "Children cheering with 'I Can' signs",
+      "notes": "Today we learned about 'can' and 'can't'. We read about Hari, Sunita, and a monkey. We answered questions and wrote our own sentences. Keep practicing! See you next time."
+    }
+  ]
+}

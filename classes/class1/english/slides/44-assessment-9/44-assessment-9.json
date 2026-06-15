@@ -1,0 +1,109 @@
+{
+  "title": "Assessment 9",
+  "subtitle": "English — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFDE7",
+    "text": "#212121"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 English Assessment 9. The deck covers listening and writing words, describing a picture, reading a short passage about a pumpkin, and answering questions about it. Use a bright, child-friendly theme with green and orange accents. Slides: Title, Listen and Write, Look and Say, Read and Answer (1), Read and Answer (2), Pumpkin's Introduction, Questions about Pumpkin, Write Three Sentences, Check Your Understanding, Closing.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Assessment 9",
+      "subtitle": "English — Grade 1",
+      "visual": "A colorful pumpkin with a happy face, surrounded by leaves",
+      "notes": "Welcome, class! Today we will do our assessment. Let's have fun learning together."
+    },
+    {
+      "layout": "section",
+      "title": "Listen and Write",
+      "notes": "First, listen carefully to your teacher. Then write the words you hear. This helps you practice spelling."
+    },
+    {
+      "layout": "bullets",
+      "title": "Look at the Picture",
+      "bullets": [
+        "Look at the picture carefully.",
+        "Say what you see.",
+        "Describe the colors and shapes.",
+        "Tell what is happening."
+      ],
+      "visual": "A simple scene with a tree, a sun, and a house",
+      "notes": "Now look at the picture on the next page. Tell your partner what you see. Use full sentences."
+    },
+    {
+      "layout": "section",
+      "title": "Read and Answer",
+      "notes": "We will read a short story about a pumpkin. Then you will answer questions about it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Read the Story",
+      "bullets": [
+        "Hi everyone! I am a pumpkin.",
+        "I am round in shape.",
+        "I am green and yellow in colour.",
+        "I am a vegetable.",
+        "People like me a lot."
+      ],
+      "visual": "A big pumpkin with a smiling face, green and yellow patches",
+      "notes": "Let's read together. Point to each word as we read. The pumpkin is talking to us!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Questions about the Pumpkin",
+      "columns": [
+        [
+          "a. What is it?",
+          "b. What shape is it?"
+        ],
+        [
+          "c. What colour is it?",
+          "d. Is it a vegetable or a fruit?"
+        ]
+      ],
+      "visual": "Four question marks in different colors",
+      "notes": "Now answer these questions. Write the answers in your notebook. Raise your hand if you need help."
+    },
+    {
+      "layout": "bullets",
+      "title": "Write Three Sentences",
+      "bullets": [
+        "Write three sentences about the picture.",
+        "Use the words: pumpkin, round, green, yellow, vegetable.",
+        "Example: The pumpkin is round.",
+        "Example: It is green and yellow.",
+        "Example: It is a vegetable."
+      ],
+      "visual": "A blank notebook with a pencil beside it",
+      "notes": "Now write three sentences about the pumpkin picture. Use the words we learned. Try to write neatly."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "I can listen and write words.",
+        "I can look at a picture and describe it.",
+        "I can read a short story.",
+        "I can answer questions about a story.",
+        "I can write sentences about a picture."
+      ],
+      "visual": "A checklist with green checkmarks",
+      "notes": "Let's check what we learned today. Raise your hand if you can do each one."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "You listened and wrote words.",
+        "You described a picture.",
+        "You read about a pumpkin.",
+        "You answered questions.",
+        "You wrote three sentences."
+      ],
+      "notes": "You did a wonderful job today! Remember to practice reading and writing at home. See you next time!"
+    }
+  ]
+}
