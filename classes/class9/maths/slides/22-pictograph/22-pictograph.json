@@ -1,0 +1,133 @@
+{
+  "title": "Pictograph",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 Mathematics on Pictographs. Use a bright, child-friendly theme with green primary and orange accent. Slides: Title, What is a Pictograph?, Reading a Pictograph: Favorite Fruits, Practice: Fruits Pictograph, Practice: Animals Pictograph, How Many? Counting with Pictographs, Comparing Quantities, Total and Order, Check Your Understanding, and Summary. Include simple visuals like fruit and animal icons.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Pictograph",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "A colorful pictograph showing fruits (banana, apple, mango, pineapple, orange) with icons",
+      "notes": "Hello class! Today we are going to learn about pictographs. A pictograph is a way to show information using pictures. Let's see how it works!"
+    },
+    {
+      "layout": "bullets",
+      "title": "What is a Pictograph?",
+      "bullets": [
+        "A pictograph uses pictures to show numbers",
+        "Each picture stands for one item",
+        "We count the pictures to find the number",
+        "Pictographs help us compare things easily"
+      ],
+      "visual": "Simple pictograph with 3 apples and 2 bananas",
+      "notes": "A pictograph is like a picture graph. Each picture represents one thing. For example, if we have three apple pictures, that means three apples. We can quickly see which group has more."
+    },
+    {
+      "layout": "section",
+      "title": "Reading a Pictograph: Favorite Fruits",
+      "notes": "Let's look at a pictograph that shows fruits that Sita's friends like. We will answer questions about it."
+    },
+    {
+      "layout": "two_column",
+      "title": "Fruits Pictograph",
+      "columns": [
+        [
+          "Pineapple: 4",
+          "Banana: 5",
+          "Mango: 3"
+        ],
+        [
+          "Apple: 6",
+          "Orange: 2"
+        ]
+      ],
+      "visual": "Pictograph with rows of fruit icons: pineapple (4), banana (5), mango (3), apple (6), orange (2)",
+      "notes": "Look at this pictograph. Each fruit has a row of pictures. Count the pictures to find how many students like each fruit. For example, pineapple has 4 pictures, so 4 students like pineapple."
+    },
+    {
+      "layout": "bullets",
+      "title": "Practice: Fruits Pictograph",
+      "bullets": [
+        "How many pineapples? 4",
+        "How many bananas? 5",
+        "Which fruit is greatest? Apple (6)",
+        "How many types of fruits? 5",
+        "Which is more: banana or orange? Banana"
+      ],
+      "visual": "Same fruits pictograph with questions",
+      "notes": "Let's answer together. Count the pineapples: 4. Bananas: 5. The fruit with the most pictures is apple with 6. There are 5 different fruits. Banana has 5, orange has 2, so banana is more."
+    },
+    {
+      "layout": "two_column",
+      "title": "Animals Pictograph",
+      "columns": [
+        [
+          "Tiger: 3",
+          "Cow: 5",
+          "Monkey: 4"
+        ],
+        [
+          "Dog: 6",
+          "Elephant: 2",
+          "Cat: 4"
+        ]
+      ],
+      "visual": "Pictograph with animal icons: tiger (3), cow (5), monkey (4), dog (6), elephant (2), cat (4)",
+      "notes": "Now let's look at an animal pictograph. Each animal has a number of pictures. We can ask: How many tigers? 3. Which animal is greatest? Dog with 6. Which two are equal? Monkey and cat both have 4."
+    },
+    {
+      "layout": "bullets",
+      "title": "How Many? Counting with Pictographs",
+      "bullets": [
+        "Count each picture as one",
+        "Write the number next to the picture",
+        "Add all numbers to find total",
+        "Example: Total animals = 3+5+4+6+2+4 = 24"
+      ],
+      "visual": "Step-by-step counting on the animals pictograph",
+      "notes": "To find the total number of animals, we count all the pictures. For tigers: 3, cows: 5, monkeys: 4, dogs: 6, elephants: 2, cats: 4. Add them: 3+5=8, +4=12, +6=18, +2=20, +4=24. So there are 24 animals."
+    },
+    {
+      "layout": "bullets",
+      "title": "Comparing Quantities",
+      "bullets": [
+        "More: the row with more pictures",
+        "Less: the row with fewer pictures",
+        "Equal: rows with the same number",
+        "Example: Banana (5) > Orange (2)"
+      ],
+      "visual": "Comparison arrows between fruit rows",
+      "notes": "We can compare two items. Which is more, banana or orange? Banana has 5 pictures, orange has 2, so banana is more. Which is less, orange or apple? Orange has 2, apple has 6, so orange is less."
+    },
+    {
+      "layout": "bullets",
+      "title": "Check Your Understanding",
+      "bullets": [
+        "How many pineapples in this pictograph?",
+        "Which fruit has the most?",
+        "Which animal has the least?",
+        "How many animals in total?",
+        "Name animals in ascending order"
+      ],
+      "visual": "Simple pictograph with 3 fruits and 4 animals",
+      "notes": "Let's see what you learned. I will show a pictograph and ask questions. Raise your hand to answer. Remember to count each picture carefully."
+    },
+    {
+      "layout": "closing",
+      "title": "Summary",
+      "bullets": [
+        "A pictograph uses pictures to show data",
+        "Count pictures to find numbers",
+        "Compare rows to find more, less, or equal",
+        "Add all pictures to find total"
+      ],
+      "notes": "Great job today! We learned that a pictograph is a fun way to show information using pictures. We practiced counting, comparing, and finding totals. Keep practicing with pictographs at home!"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+You are given the raw OCR text of the FIRST FEW PAGES of a school textbook
+(its cover, title page, and printed Table of Contents). The OCR is noisy:
+serial numbers and page numbers are often garbled or missing, columns are
+interleaved, and stray characters appear. The CHAPTER/UNIT TITLES, however, are
+usually readable.
+
+Your job: extract the book's metadata and its ordered list of chapters/units.
+
+Return ONLY a JSON object with this exact shape:
+{
+  "grade": "<grade/class as digits only, e.g. 1, 8, 9; empty string if unknown>",
+  "subject": "<subject name, e.g. Mathematics, Science; empty string if unknown>",
+  "units": [
+    {"title": "<clean chapter title>", "page": <printed page number as integer, or null if unreadable>}
+  ]
+}
+
+Rules:
+- List the chapters in the SAME ORDER they appear in the Table of Contents.
+- Clean each title: fix obvious OCR typos, and REMOVE any leading serial number
+  or label (e.g. "1.", "Unit 3", "Chapter 2:"). Keep the title's real words.
+- Use the printed page number ONLY if you can read it clearly; otherwise null.
+  Do NOT guess page numbers — a wrong number is worse than null.
+- Do NOT invent chapters. Include every chapter you can identify, and nothing
+  that isn't a chapter (skip "Contents", "Preface", "S.N.", "Topic", "Page",
+  headers, and decorative lines).
+- Output the JSON only — no commentary, no code fences.

@@ -1,0 +1,3 @@
+# Two dependencies; everything else is the Python standard library.
+pymupdf>=1.24        # extract text + structure from the textbook PDF
+python-pptx>=0.6.23  # render slide decks to .pptx

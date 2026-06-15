@@ -1,0 +1,13 @@
+# secrets
+.env
+pipeline/.env
+
+# python
+__pycache__/
+*.pyc
+
+# pipeline working cache
+**/_work/
+
+# source PDFs (large binaries)
+*.pdf

@@ -1,0 +1,148 @@
+{
+  "title": "Ordinal Numbers",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 Mathematics on Ordinal Numbers. Use a bright, child-friendly theme with green primary and orange accent. Slides: Title, What Are Ordinal Numbers?, First and Last, Position from Entrance, Position from Exit, Practice: Mark the Animal, Review: Counting and Numbers, Odd and Even Numbers, Number Names, Summary. Keep language simple and visuals playful (animals, pencils, numbers).",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Ordinal Numbers",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "A row of five colorful animals (cat, dog, rabbit, bird, fish) with ordinal labels below them (1st, 2nd, 3rd, 4th, 5th).",
+      "notes": "Welcome, class! Today we are going to learn about ordinal numbers. Ordinal numbers tell us the position or order of things. Let's look at these animals and see which one is first, second, third, fourth, and fifth."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Are Ordinal Numbers?",
+      "bullets": [
+        "Ordinal numbers show order or position.",
+        "They answer 'Which one?' in a line.",
+        "First, second, third, fourth, fifth...",
+        "We use them every day: first place, second in line."
+      ],
+      "visual": "A number line with ordinal words: 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th, 9th, 10th.",
+      "notes": "Ordinal numbers are different from counting numbers. Counting numbers tell 'how many', but ordinal numbers tell 'which position'. For example, in a race, the winner is first, then second, then third."
+    },
+    {
+      "layout": "two_column",
+      "title": "First and Last",
+      "columns": [
+        [
+          "First means number 1 in order.",
+          "The first animal from the entrance is the one closest to the door.",
+          "Example: If the entrance is on the left, the first animal is the leftmost."
+        ],
+        [
+          "Last means the final one in order.",
+          "The fifth animal from the entrance is the last if there are five.",
+          "Example: The animal farthest from the door is last."
+        ]
+      ],
+      "visual": "A row of five animals with an arrow showing 'entrance' on the left. The first animal is circled, and the last animal is starred.",
+      "notes": "Let's talk about first and last. First is the one at the beginning. Last is the one at the end. Look at this row of animals. The entrance is here on the left. Which animal is first? Yes, the cat. Which is last? The fish."
+    },
+    {
+      "layout": "bullets",
+      "title": "Position from Entrance",
+      "bullets": [
+        "The first animal from the entrance is the closest to the door.",
+        "The second animal is next to the first.",
+        "The third animal is after the second.",
+        "The fourth animal is after the third.",
+        "The fifth animal is the last from the entrance."
+      ],
+      "visual": "A row of five animals (cat, dog, rabbit, bird, fish) with labels: 1st, 2nd, 3rd, 4th, 5th from the entrance (left side).",
+      "notes": "Now let's practice. Look at these animals. The entrance is on the left. The first animal is the cat. The second is the dog. The third is the rabbit. The fourth is the bird. The fifth is the fish. Can you point to the third animal? Good!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Position from Exit",
+      "columns": [
+        [
+          "If we count from the exit, the order reverses.",
+          "The first animal from the exit is the one closest to the exit door.",
+          "Example: The fish is first from the exit if the exit is on the right."
+        ],
+        [
+          "The third animal from the exit is three steps from the exit.",
+          "We count from the exit side.",
+          "Practice: Find the fourth animal from the exit."
+        ]
+      ],
+      "visual": "A row of five animals with an arrow showing 'exit' on the right. The animal nearest the exit is labeled '1st from exit'.",
+      "notes": "Sometimes we count from the exit instead of the entrance. If the exit is on the right, then the first animal from the exit is the fish. The second is the bird. The third is the rabbit. So the third animal from the exit is the rabbit. Let's try together."
+    },
+    {
+      "layout": "bullets",
+      "title": "Practice: Mark the Animal",
+      "bullets": [
+        "Mark the fifth animal from the entrance.",
+        "Mark the fourth animal from the exit.",
+        "Count carefully from the correct side.",
+        "Use a checkmark or circle."
+      ],
+      "visual": "A row of five animals with an entrance arrow on the left and an exit arrow on the right. The fifth from entrance (fish) and fourth from exit (dog) are highlighted.",
+      "notes": "Let's practice marking animals. On your worksheet, you have a row of animals. First, mark the fifth animal from the entrance. Remember, the entrance is on the left. Count: 1st cat, 2nd dog, 3rd rabbit, 4th bird, 5th fish. So mark the fish. Next, mark the fourth animal from the exit. Exit is on the right. Count from the right: 1st fish, 2nd bird, 3rd rabbit, 4th dog. So mark the dog."
+    },
+    {
+      "layout": "bullets",
+      "title": "Review: Counting and Numbers",
+      "bullets": [
+        "10 and 2 makes 12.",
+        "10 and 7 makes 17.",
+        "What comes just before 10? 9.",
+        "Circle the bigger number: 8 or 5? 8.",
+        "Circle the smallest number: 3, 7, 2? 2."
+      ],
+      "visual": "A number line from 0 to 20 with numbers highlighted for the examples.",
+      "notes": "Let's review some counting skills. 10 and 2 makes 12. 10 and 7 makes 17. What number comes just before 10? Yes, 9. Which is bigger, 8 or 5? 8. Which is the smallest among 3, 7, and 2? 2. Great job!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Odd and Even Numbers",
+      "columns": [
+        [
+          "Odd numbers: 1, 3, 5, 7, 9...",
+          "They cannot be split into two equal groups.",
+          "Example: 3 is odd."
+        ],
+        [
+          "Even numbers: 2, 4, 6, 8, 10...",
+          "They can be split into two equal groups.",
+          "Example: 4 is even."
+        ]
+      ],
+      "visual": "Two groups of objects: odd numbers shown with one extra object, even numbers shown in pairs.",
+      "notes": "Now let's talk about odd and even numbers. Odd numbers like 1, 3, 5 have one left over when you try to make pairs. Even numbers like 2, 4, 6 can be paired up perfectly. Look at these pictures. Can you tell if 7 is odd or even? Yes, odd."
+    },
+    {
+      "layout": "bullets",
+      "title": "Number Names",
+      "bullets": [
+        "Write the number name for 15: fifteen.",
+        "Write the number name for 20: twenty.",
+        "Write the numeral for 'eleven': 11.",
+        "Write the numeral for 'eighteen': 18."
+      ],
+      "visual": "A chart with numerals and their corresponding number names (1-20).",
+      "notes": "Let's practice number names. The number 15 is written as 'fifteen'. 20 is 'twenty'. Now, what numeral is 'eleven'? Yes, 11. And 'eighteen' is 18. Good work!"
+    },
+    {
+      "layout": "closing",
+      "title": "Summary",
+      "bullets": [
+        "Ordinal numbers tell position: first, second, third...",
+        "We can count from entrance or exit.",
+        "We reviewed counting, odd/even, and number names.",
+        "Keep practicing with animals and objects around you!"
+      ],
+      "visual": "",
+      "notes": "Today we learned about ordinal numbers. Remember, ordinal numbers show order. We practiced finding the first, second, third, fourth, and fifth animals from the entrance and exit. We also reviewed counting, odd and even numbers, and number names. Great job, everyone! Keep practicing at home."
+    }
+  ]
+}

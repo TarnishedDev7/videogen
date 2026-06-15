@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile pipeline/deepseek.py pipeline/helpers.py pipeline/run.py)",
+      "Bash(python pipeline/run.py class8 --dry-run)",
+      "WebSearch",
+      "WebFetch(domain:api-docs.deepseek.com)",
+      "Bash(python -c \"import fitz; print\\('pymupdf', fitz.__doc__\\)\")"
+    ]
+  }
+}

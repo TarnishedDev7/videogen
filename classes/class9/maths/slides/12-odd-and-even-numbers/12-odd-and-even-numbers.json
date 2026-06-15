@@ -1,0 +1,126 @@
+{
+  "title": "Odd and Even Numbers",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#4CAF50",
+    "accent": "#FF9800",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 students on odd and even numbers. Use a bright, friendly theme with green and orange. Slides: Title, Let's Discuss (grouping objects), Making Groups of 2, Even Numbers, Odd Numbers, Separating Odd and Even (vertical line), Separating Odd and Even (horizontal line), Practice: Write in Boxes, Summary, Closing. Keep language simple and visuals playful.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Odd and Even Numbers",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "Two groups of cute animals: one group in pairs (even) and one group with one left out (odd).",
+      "notes": "Welcome, class! Today we will learn about odd and even numbers. Let's have fun with numbers!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Discuss!",
+      "bullets": [
+        "Can you make groups of 2?",
+        "Some objects pair up nicely.",
+        "Some objects have one left over.",
+        "That's the difference between even and odd!"
+      ],
+      "visual": "Illustration of objects (like apples) being grouped in pairs, with one extra apple in one group.",
+      "notes": "Let's look at these objects. When we try to make groups of two, sometimes all objects are paired, and sometimes one is left. That tells us if the number is even or odd."
+    },
+    {
+      "layout": "two_column",
+      "title": "Making Groups of 2",
+      "columns": [
+        [
+          "Group A: All paired",
+          "No leftovers",
+          "This is EVEN"
+        ],
+        [
+          "Group B: One leftover",
+          "Not all paired",
+          "This is ODD"
+        ]
+      ],
+      "visual": "Left column: 4 stars in two pairs. Right column: 5 stars, two pairs and one single star.",
+      "notes": "Look at these stars. In the first group, every star has a partner. That's an even number. In the second group, one star is left without a partner. That's an odd number."
+    },
+    {
+      "layout": "section",
+      "title": "Even Numbers",
+      "notes": "Even numbers are numbers that can be split into groups of two with nothing left over. For example, 2, 4, 6, 8, 10 are even."
+    },
+    {
+      "layout": "bullets",
+      "title": "Even Numbers",
+      "bullets": [
+        "Can be divided into pairs.",
+        "No leftovers when grouping by 2.",
+        "End with 0, 2, 4, 6, or 8.",
+        "Examples: 2, 4, 6, 8, 10"
+      ],
+      "visual": "Number line with even numbers highlighted in green, and pairs of dots under each even number.",
+      "notes": "Even numbers always have a partner. Look at the number line: every even number ends with 0, 2, 4, 6, or 8. Can you think of more even numbers?"
+    },
+    {
+      "layout": "section",
+      "title": "Odd Numbers",
+      "notes": "Odd numbers cannot be split into groups of two without one leftover. For example, 1, 3, 5, 7, 9 are odd."
+    },
+    {
+      "layout": "bullets",
+      "title": "Odd Numbers",
+      "bullets": [
+        "Cannot be divided into pairs.",
+        "Always one leftover when grouping by 2.",
+        "End with 1, 3, 5, 7, or 9.",
+        "Examples: 1, 3, 5, 7, 9"
+      ],
+      "visual": "Number line with odd numbers highlighted in orange, and pairs of dots with one extra dot for each odd number.",
+      "notes": "Odd numbers always have one leftover. Look at the number line: every odd number ends with 1, 3, 5, 7, or 9. Can you name some odd numbers?"
+    },
+    {
+      "layout": "two_column",
+      "title": "Separating Odd and Even (Vertical Line)",
+      "columns": [
+        [
+          "Even: Numbers on both sides are equal.",
+          "Example: 4 | 4"
+        ],
+        [
+          "Odd: Numbers on both sides are not equal.",
+          "Example: 3 | 4"
+        ]
+      ],
+      "visual": "A vertical line splitting a set of objects. Left side shows equal groups for even, right side shows unequal groups for odd.",
+      "notes": "If you draw a vertical line through a group, even numbers have the same amount on both sides. Odd numbers have different amounts on each side."
+    },
+    {
+      "layout": "two_column",
+      "title": "Separating Odd and Even (Horizontal Line)",
+      "columns": [
+        [
+          "Even: Numbers above and below are equal.",
+          "Example: 4 above, 4 below"
+        ],
+        [
+          "Odd: Numbers above and below are not equal.",
+          "Example: 3 above, 4 below"
+        ]
+      ],
+      "visual": "A horizontal line splitting a set of objects. Top and bottom groups are equal for even, unequal for odd.",
+      "notes": "Similarly, with a horizontal line, even numbers have the same number above and below. Odd numbers have different numbers above and below."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "Even numbers: can be paired, end with 0,2,4,6,8",
+        "Odd numbers: one leftover, end with 1,3,5,7,9",
+        "You can use grouping or lines to check!"
+      ],
+      "notes": "Today we learned that even numbers can be grouped in pairs with no leftovers, while odd numbers always have one leftover. We also saw how vertical and horizontal lines can help us tell if a number is even or odd. Keep practicing at home!"
+    }
+  ]
+}

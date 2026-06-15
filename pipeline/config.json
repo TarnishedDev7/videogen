@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-v4-flash",
+  "disable_thinking": true,
+  "base_url": "https://api.deepseek.com",
+  "request_timeout_seconds": 240,
+  "max_retries": 5,
+
+  "outline_candidate_batch": 800,
+  "outline_temperature": 0.0,
+
+  "clean_chunk_tokens": 40000,
+  "clean_temperature": 0.2,
+  "clean_max_output_tokens": 16384,
+
+  "slides_temperature": 0.5,
+  "slides_max_output_tokens": 16384,
+  "target_slide_count": 10,
+
+  "slides_source": "content",
+
+  "ocr_language": "eng",
+  "ocr_dpi": 300,
+  "fallback_pages_per_unit": 16,
+  "outline_pdf_pages": 14
+}

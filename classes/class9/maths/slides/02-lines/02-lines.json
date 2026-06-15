@@ -1,0 +1,137 @@
+{
+  "title": "Lines",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#1E90FF",
+    "accent": "#FF6347",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide presentation for Grade 1 Mathematics on the topic 'Lines'. Use a clean, colorful theme with blue and red accents. The slides should cover: title, what lines are, straight vs curved lines, identifying straight lines, identifying curved lines, coloring activity, drawing lines by joining dots, drawing with a straight edge, drawing without a straight edge, and a closing summary. Use simple language and visuals like ropes, lines, and dot-to-dot activities.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Lines",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "A stretched rope (straight) and a loose rope (curved) side by side",
+      "notes": "Today we are going to learn about lines. Look at the picture: a stretched rope is straight, and a loose rope is curved. Lines can be straight or curved."
+    },
+    {
+      "layout": "bullets",
+      "title": "What Are Lines?",
+      "bullets": [
+        "A line is a path that can be straight or curved.",
+        "A straight line goes in the same direction.",
+        "A curved line bends or turns.",
+        "We see lines everywhere!"
+      ],
+      "visual": "Examples of straight and curved lines in everyday objects (e.g., ruler, road, snake)",
+      "notes": "Lines are all around us. A straight line does not bend. A curved line bends. Can you think of something that has a straight line? A ruler! Something curved? A snake!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Straight vs Curved Lines",
+      "columns": [
+        [
+          "Straight Lines:",
+          "Go straight without bending.",
+          "Example: edge of a book."
+        ],
+        [
+          "Curved Lines:",
+          "Bend or turn.",
+          "Example: a smile."
+        ]
+      ],
+      "visual": "Left column: a straight horizontal line; Right column: a wavy curved line",
+      "notes": "Let's compare. Straight lines are like the edge of a book. Curved lines are like a smile. They look different."
+    },
+    {
+      "layout": "bullets",
+      "title": "Identify Straight Lines",
+      "bullets": [
+        "Look at these lines.",
+        "Tick (✓) the straight line.",
+        "Which one is straight?",
+        "The first one is straight!"
+      ],
+      "visual": "Three lines: one straight, one curved, one zigzag; the straight one is ticked",
+      "notes": "Now let's practice. Which of these lines is straight? That's right, the first one. We put a tick next to it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Identify Curved Lines",
+      "bullets": [
+        "Look at these lines.",
+        "Tick (✓) the curved line.",
+        "Which one is curved?",
+        "The second one is curved!"
+      ],
+      "visual": "Three lines: one straight, one curved, one zigzag; the curved one is ticked",
+      "notes": "Now find the curved line. Yes, the second one bends, so it is curved. Good job!"
+    },
+    {
+      "layout": "two_column",
+      "title": "Colour Activity",
+      "columns": [
+        [
+          "Colour straight lines BLUE.",
+          "Example: a straight line colored blue."
+        ],
+        [
+          "Colour curved lines RED.",
+          "Example: a curved line colored red."
+        ]
+      ],
+      "visual": "A worksheet with several lines: some straight, some curved; one straight is blue, one curved is red",
+      "notes": "Let's do a colouring activity. Use blue for straight lines and red for curved lines. This helps us remember."
+    },
+    {
+      "layout": "bullets",
+      "title": "Drawing Lines by Joining Dots",
+      "bullets": [
+        "Connect two dots to make a line.",
+        "Use a pencil.",
+        "Try to make it straight or curved.",
+        "Practice makes perfect!"
+      ],
+      "visual": "Two dots with a straight line drawn between them, and two dots with a curved line drawn between them",
+      "notes": "Now we will draw lines by joining dots. Put your pencil on one dot and draw to the other. You can make a straight line or a curved line."
+    },
+    {
+      "layout": "bullets",
+      "title": "Drawing with a Straight Edge",
+      "bullets": [
+        "Use a ruler or book edge.",
+        "Place it between two dots.",
+        "Draw along the edge.",
+        "You get a straight line!"
+      ],
+      "visual": "A child using a ruler to draw a line between two dots",
+      "notes": "To draw a perfect straight line, you can use a straight edge like a ruler. Put the ruler between the dots and draw along it."
+    },
+    {
+      "layout": "bullets",
+      "title": "Drawing Without a Straight Edge",
+      "bullets": [
+        "Draw freehand.",
+        "Your line may be curved or wobbly.",
+        "That's okay!",
+        "Practice to make it straighter."
+      ],
+      "visual": "A child drawing a wobbly line between two dots without a ruler",
+      "notes": "If you don't have a ruler, you can draw freehand. Your line might be a little curved or wobbly. With practice, you can draw straighter lines."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned about straight and curved lines.",
+        "We identified, colored, and drew lines.",
+        "Lines are everywhere!",
+        "Keep practicing!"
+      ],
+      "notes": "Today we learned that lines can be straight or curved. We practiced identifying them, coloring them, and drawing them. Remember, lines are all around us. Keep practicing and have fun!"
+    }
+  ]
+}

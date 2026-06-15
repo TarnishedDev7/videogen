@@ -1,0 +1,143 @@
+{
+  "title": "Length",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#4A90D9",
+    "accent": "#F5A623",
+    "background": "#FFFFFF",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 Mathematics on the topic 'Length'. Use a clean, bright theme with blue primary and yellow accent. Slides: Title, Comparing Wires, Using a Rope, Measuring with Span, Measuring with Cubit, Classroom Objects, Wall and Door, Bench, Longer/Shorter, Closing. Use simple language and visuals like children comparing wires, rope, spans, cubits, and classroom objects.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Length",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "Two children comparing the length of a red and blue wire stretched straight, with a question mark above them.",
+      "notes": "Welcome, class! Today we are going to learn about length. We will find out how to compare and measure how long or short things are."
+    },
+    {
+      "layout": "bullets",
+      "title": "Comparing Two Wires",
+      "bullets": [
+        "There is a red wire and a blue wire.",
+        "Which wire is longer?",
+        "First, stretch both wires straight.",
+        "Then, keep them together side by side.",
+        "Now we can see: the red wire is longer than the blue wire."
+      ],
+      "visual": "Two wires side by side, red and blue, with the red one visibly longer and labeled 'longer'.",
+      "notes": "To compare lengths, we need to straighten the objects and place them next to each other. This helps us see which one is longer or shorter."
+    },
+    {
+      "layout": "bullets",
+      "title": "Using a Rope to Compare",
+      "bullets": [
+        "We can use a rope to measure length.",
+        "Trace the rope along the object on the board.",
+        "Compare the rope lengths for different objects.",
+        "Example: water bottle, key, and fathom."
+      ],
+      "visual": "A teacher using a rope to trace the height of a water bottle on a blackboard, with a key and a fathom marked.",
+      "notes": "A rope is a flexible tool. We can place it along an object, mark the length, and then compare it with other objects' rope lengths."
+    },
+    {
+      "layout": "bullets",
+      "title": "Measuring with Span",
+      "bullets": [
+        "A span is the distance from thumb to little finger.",
+        "We can measure length using spans.",
+        "How many spans long is the board?",
+        "Count the spans and write the number."
+      ],
+      "visual": "A child's hand measuring a board, with arrows showing thumb to little finger, and a number line of spans along the board.",
+      "notes": "Your hand can be a measuring tool! Stretch your hand wide – that's one span. Now measure the board by placing your hand end to end and counting."
+    },
+    {
+      "layout": "bullets",
+      "title": "Measuring with Cubit",
+      "bullets": [
+        "A cubit is the length from elbow to fingertip.",
+        "We can measure length using cubits.",
+        "How many cubits long is the board?",
+        "Count the cubits and write the number."
+      ],
+      "visual": "A child measuring a board using their arm from elbow to fingertip, with cubit marks along the board.",
+      "notes": "Another body measurement is the cubit. Bend your arm and measure from your elbow to the tip of your middle finger. That's one cubit."
+    },
+    {
+      "layout": "two_column",
+      "title": "Measuring Classroom Objects",
+      "columns": [
+        [
+          "Object: Board",
+          "Length in spans: ___",
+          "Length in cubits: ___"
+        ],
+        [
+          "Object: Door",
+          "Length in spans: ___",
+          "Length in cubits: ___"
+        ]
+      ],
+      "visual": "Two children measuring a board and a door with their hands and arms, with blank spaces for numbers.",
+      "notes": "Let's practice! Measure the board and the door using spans and cubits. Write down your answers. Remember to start at one end and go to the other."
+    },
+    {
+      "layout": "two_column",
+      "title": "More Objects to Measure",
+      "columns": [
+        [
+          "Object: Wall of classroom",
+          "Length: ___ spans"
+        ],
+        [
+          "Object: Breadth of door",
+          "Length: ___ spans"
+        ]
+      ],
+      "visual": "A child measuring the classroom wall with spans, and another measuring the width of a door.",
+      "notes": "Now measure the wall and the door's width. Use spans. How many spans long is the wall? How many spans wide is the door?"
+    },
+    {
+      "layout": "two_column",
+      "title": "Bench and Other Objects",
+      "columns": [
+        [
+          "Object: Bench",
+          "Length: ___ cubits"
+        ],
+        [
+          "Object: Your desk",
+          "Length: ___ spans"
+        ]
+      ],
+      "visual": "A child measuring a bench using cubits, and another measuring a desk using spans.",
+      "notes": "Measure the bench using cubits. Then measure your desk using spans. Compare your answers with a friend."
+    },
+    {
+      "layout": "bullets",
+      "title": "Longer or Shorter?",
+      "bullets": [
+        "Use spans to find longer and shorter objects.",
+        "Which object is longer: the book or the pencil?",
+        "Use cubits to find longer and shorter objects.",
+        "Which is longer: the table or the chair?"
+      ],
+      "visual": "Two sets of objects: a book and pencil with span marks, and a table and chair with cubit marks, with 'longer' and 'shorter' labels.",
+      "notes": "Now we can compare! Measure two objects with the same unit (span or cubit). The one with more spans or cubits is longer. The one with fewer is shorter."
+    },
+    {
+      "layout": "closing",
+      "title": "Great Job!",
+      "bullets": [
+        "We learned to compare lengths by placing objects side by side.",
+        "We used a rope to measure and compare.",
+        "We measured using spans and cubits.",
+        "We found longer and shorter objects."
+      ],
+      "visual": "A happy child with a measuring tape and a thumbs-up, surrounded by objects like a pencil, book, and rope.",
+      "notes": "Today we explored length. We compared wires, used a rope, and measured with our hands. Keep practicing at home – measure your toys and furniture using spans and cubits!"
+    }
+  ]
+}

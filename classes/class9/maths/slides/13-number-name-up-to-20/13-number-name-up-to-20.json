@@ -1,0 +1,161 @@
+{
+  "title": "Number Names up to 20",
+  "subtitle": "Mathematics — Grade 1",
+  "theme": {
+    "primary": "#FF6F00",
+    "accent": "#FFB74D",
+    "background": "#FFF8E1",
+    "text": "#333333"
+  },
+  "master_prompt": "Create a 10-slide deck for Grade 1 Mathematics on number names up to 20. Use a bright, warm theme (orange and yellow) with simple, child-friendly visuals. The slides should cover: title, why learn number names, objectives, numbers 1-10 names, numbers 11-20 names, practice: write names from numerals, practice: write numerals from names, memory tips, summary, and closing. Use concrete examples and fun illustrations like animals or objects.",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Number Names up to 20",
+      "subtitle": "Mathematics — Grade 1",
+      "visual": "A big number 20 with stars and a happy child holding a sign that says 'Let's learn!'",
+      "notes": "Welcome, class! Today we will learn how to read and write number names from one to twenty."
+    },
+    {
+      "layout": "bullets",
+      "title": "Why Learn Number Names?",
+      "bullets": [
+        "To read words like 'five apples'",
+        "To write numbers in sentences",
+        "To understand math problems",
+        "To tell someone how many you have"
+      ],
+      "visual": "A child counting apples and pointing to the word 'five'",
+      "notes": "Knowing number names helps us in everyday life, like when we count toys or read a story."
+    },
+    {
+      "layout": "bullets",
+      "title": "Our Goals Today",
+      "bullets": [
+        "Read number names from 1 to 20",
+        "Write number names for numerals",
+        "Write numerals for number names",
+        "Practice with fun activities"
+      ],
+      "visual": "A checklist with stars next to each goal",
+      "notes": "By the end of this lesson, you will be able to match numbers and their names correctly."
+    },
+    {
+      "layout": "two_column",
+      "title": "Number Names 1 to 10",
+      "columns": [
+        [
+          "1 - one",
+          "2 - two",
+          "3 - three",
+          "4 - four",
+          "5 - five"
+        ],
+        [
+          "6 - six",
+          "7 - seven",
+          "8 - eight",
+          "9 - nine",
+          "10 - ten"
+        ]
+      ],
+      "visual": "Each number with a corresponding number of dots or objects (e.g., 3 stars for three)",
+      "notes": "Let's say them together: one, two, three, four, five, six, seven, eight, nine, ten."
+    },
+    {
+      "layout": "two_column",
+      "title": "Number Names 11 to 20",
+      "columns": [
+        [
+          "11 - eleven",
+          "12 - twelve",
+          "13 - thirteen",
+          "14 - fourteen",
+          "15 - fifteen"
+        ],
+        [
+          "16 - sixteen",
+          "17 - seventeen",
+          "18 - eighteen",
+          "19 - nineteen",
+          "20 - twenty"
+        ]
+      ],
+      "visual": "A number line from 11 to 20 with the number names written below",
+      "notes": "Now let's learn the tricky ones: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+    },
+    {
+      "layout": "two_column",
+      "title": "Practice: Write the Name",
+      "bullets": [],
+      "columns": [
+        [
+          "3 → three",
+          "7 → seven",
+          "12 → twelve"
+        ],
+        [
+          "15 → fifteen",
+          "20 → twenty",
+          "9 → nine"
+        ]
+      ],
+      "visual": "A worksheet-style layout with numerals on left and blank lines for names",
+      "notes": "Look at the numeral and write its name. For example, 3 is three. Try the others."
+    },
+    {
+      "layout": "two_column",
+      "title": "Practice: Write the Numeral",
+      "bullets": [],
+      "columns": [
+        [
+          "one → 1",
+          "eight → 8",
+          "thirteen → 13"
+        ],
+        [
+          "sixteen → 16",
+          "four → 4",
+          "twenty → 20"
+        ]
+      ],
+      "visual": "A worksheet with number names on left and blank spaces for numerals",
+      "notes": "Now look at the word and write the numeral. For example, one is 1. Let's do more."
+    },
+    {
+      "layout": "bullets",
+      "title": "Tips to Remember",
+      "bullets": [
+        "Numbers 1-10 have special names",
+        "Numbers 13-19 end with 'teen'",
+        "11 and 12 are different",
+        "20 is twenty (not two-ty)"
+      ],
+      "visual": "A cartoon light bulb with the tips written around it",
+      "notes": "Remember: most numbers from 13 to 19 end with 'teen', but 11 and 12 are special. Practice makes perfect!"
+    },
+    {
+      "layout": "bullets",
+      "title": "Let's Review!",
+      "bullets": [
+        "We learned number names 1 to 20",
+        "We can read and write them",
+        "We practiced with numerals and words",
+        "Great job, everyone!"
+      ],
+      "visual": "A group of children cheering with a banner that says 'Well done!'",
+      "notes": "Let's quickly go over what we learned today. You all did a fantastic job!"
+    },
+    {
+      "layout": "closing",
+      "title": "You Did It!",
+      "bullets": [
+        "Keep practicing number names at home",
+        "Try writing them in your notebook",
+        "Show your family what you learned"
+      ],
+      "visual": "A trophy with the number 20 and stars",
+      "notes": "Today we learned to read and write number names from one to twenty. Practice with your family and have fun with numbers!"
+    }
+  ]
+}
